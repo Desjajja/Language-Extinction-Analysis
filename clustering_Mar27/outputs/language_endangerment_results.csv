@@ -1,0 +1,2680 @@
+wals_code,Name,family,genus,macroarea,endangerment_score,endangerment_level
+aab,Arapesh (Abu),Torricelli,Kombio-Arapesh,,0.4,Vulnerable
+aar,Aari,Afro-Asiatic,South Omotic,Africa,0.65,Endangered
+aba,Abau,Sepik,Upper Sepik,Papunesia,0.55,Endangered
+abb,Arabic (Chadian),Afro-Asiatic,Semitic,Africa,0.25,Safe
+abd,Abidji,Niger-Congo,Kwa,Africa,0.25,Safe
+abe,Arabic (Beirut),Afro-Asiatic,Semitic,Eurasia,0.25,Safe
+abh,Arabic (Bahrain),Afro-Asiatic,Semitic,Eurasia,0.25,Safe
+abi,Abipón,Guaicuruan,South Guaicuruan,South America,0.4,Vulnerable
+abk,Abkhaz,Northwest Caucasian,Northwest Caucasian,Eurasia,0.3,Vulnerable
+abm,Alabama,Muskogean,Muskogean,North America,0.1,Safe
+abn,Arabana,Pama-Nyungan,Central Pama-Nyungan,Australia,0.0,
+abo,Arbore,Afro-Asiatic,Lowland East Cushitic,Africa,0.15,Safe
+abu,Abun,West Papuan,North-Central Bird's Head,Papunesia,0.55,Endangered
+abv,Abui,Timor-Alor-Pantar,Greater Alor,Papunesia,0.55,Endangered
+abw,Abenaki (Western),Algic,Algonquian,North America,0.1,Safe
+abz,Abaza,Northwest Caucasian,Northwest Caucasian,Eurasia,0.25,Safe
+ace,Acehnese,Austronesian,Malayo-Sumbawan,Eurasia,0.25,Safe
+acg,Achagua,Arawakan,Inland Northern Arawakan,South America,0.0,
+ach,Aché,Tupian,Tupi-Guaraní,South America,0.1,Safe
+aci,Achí,Mayan,Mayan,North America,0.1,Safe
+acl,Acholi,Eastern Sudanic,Nilotic,Africa,0.15,Safe
+acm,Achumawi,Hokan,Palaihnihan,North America,0.4,Vulnerable
+acn,Achang,Sino-Tibetan,Burmese-Lolo,Eurasia,0.25,Safe
+aco,Acoma,Keresan,Keresan,North America,0.75,Endangered
+acu,Achuar,Jivaroan,Jivaroan,South America,0.5,Vulnerable
+ada,Adamorobe Sign Language,other,Sign Languages,Africa,0.25,Safe
+adg,Adang,Timor-Alor-Pantar,Greater Alor,Papunesia,0.55,Endangered
+adi,Adioukrou,Niger-Congo,Kwa,Africa,0.15,Safe
+adk,Andoke,Andoke,Andoke,South America,0.6,Endangered
+adn,Adynyamathanha,Pama-Nyungan,Central Pama-Nyungan,Australia,0.1,Safe
+adt,Adyghe (Temirgoy),Northwest Caucasian,Northwest Caucasian,Eurasia,0.25,Safe
+ady,Adyghe (Abzakh),Northwest Caucasian,Northwest Caucasian,Eurasia,0.15,Safe
+adz,Adzera,Austronesian,Oceanic,Papunesia,0.15,Safe
+aea,Aleut (Eastern),Eskimo-Aleut,Aleut,North America,0.5,Vulnerable
+aeg,Arabic (Egyptian),Afro-Asiatic,Semitic,Africa,0.3,Vulnerable
+ael,Arabic (Eastern Libyan),Afro-Asiatic,Semitic,Africa,0.25,Safe
+afr,Afrikaans,Indo-European,Germanic,Africa,0.25,Safe
+aga,Agarabi,Trans-New Guinea,Eastern Highlands,Papunesia,0.15,Safe
+agb,Leggbó,Niger-Congo,Cross River,Africa,0.15,Safe
+agc,Agta (Central),Austronesian,Greater Central Philippine,Papunesia,0.25,Safe
+agd,Agta (Dupaningan),Austronesian,Greater Central Philippine,Papunesia,0.25,Safe
+agh,Aghem,Niger-Congo,Bantoid,Africa,0.25,Safe
+agl,Aghul,Nakh-Daghestanian,Lezgic,Eurasia,0.25,Safe
+agm,Angami,Sino-Tibetan,Kuki-Chin,Eurasia,0.15,Safe
+ago,Angolar,other,Creoles and Pidgins,Africa,0.25,Safe
+agr,Aguaruna,Jivaroan,Jivaroan,South America,0.5,Vulnerable
+agt,Anguthimri,Pama-Nyungan,Northern Pama-Nyungan,Australia,0.0,
+agu,Aguacatec,Mayan,Mayan,North America,0.1,Safe
+agw,Alagwa,Afro-Asiatic,Southern Cushitic,Africa,0.25,Safe
+aho,Arapaho,Algic,Algonquian,North America,0.1,Safe
+ahs,Arabic (Bani-Hassan),Afro-Asiatic,Semitic,Africa,0.25,Safe
+aht,Ahtna,Na-Dene,Athapaskan,North America,0.25,Safe
+ahu,Aghu,Trans-New Guinea,Awju-Dumut,Papunesia,0.25,Safe
+aik,Aikaná,Aikaná,Aikaná,South America,0.5,Vulnerable
+ain,Ainu,Ainu,Ainu,Eurasia,0.55,Endangered
+aiz,Aizi,Niger-Congo,Kru,Africa,0.35,Vulnerable
+aja,Aja,Central Sudanic,Kresh,Africa,0.55,Endangered
+ajg,Ajagbe,Niger-Congo,Kwa,Africa,0.25,Safe
+aji,Ajië,Austronesian,Oceanic,Papunesia,0.25,Safe
+aka,Aka,Niger-Congo,Bantoid,Africa,0.25,Safe
+akb,Aka-Biada,Great Andamanese,Great Andamanese,Eurasia,0.25,Safe
+akc,Aka-Cari,Great Andamanese,Great Andamanese,Eurasia,0.25,Safe
+akh,Akha,Sino-Tibetan,Burmese-Lolo,Eurasia,0.15,Safe
+akk,Aka-Kede,Great Andamanese,Great Andamanese,Eurasia,0.25,Safe
+akl,Aklanon,Austronesian,Greater Central Philippine,Papunesia,0.25,Safe
+akm,Arakanese (Marma),Sino-Tibetan,Burmese-Lolo,Eurasia,0.25,Safe
+akn,Akan,Niger-Congo,Kwa,Africa,0.25,Safe
+ako,Arabic (Kormakiti),Afro-Asiatic,Semitic,Eurasia,0.25,Safe
+akr,Arikara,Caddoan,Caddoan,North America,0.1,Safe
+akw,Akawaio,Cariban,Cariban,South America,0.2,Safe
+ala,Alamblak,Sepik,Sepik Hill,Papunesia,0.65,Endangered
+alb,Albanian,Indo-European,Albanian,Eurasia,0.65,Endangered
+alc,Allentiac,Huarpe,Huarpe,South America,0.5,Vulnerable
+ald,Alladian,Niger-Congo,Kwa,Africa,0.35,Vulnerable
+ale,Aleut,Eskimo-Aleut,Aleut,North America,0.4,Vulnerable
+alg,Algonquin,Algic,Algonquian,North America,0.1,Safe
+alk,Arop-Lokep,Austronesian,Oceanic,Papunesia,0.15,Safe
+all,Ala'ala,Austronesian,Oceanic,Papunesia,0.15,Safe
+aln,Alune,Austronesian,Central Malayo-Polynesian,Papunesia,0.15,Safe
+als,Alsea,Oregon Coast,Alsea,North America,0.5,Vulnerable
+alt,Alsatian,Indo-European,Germanic,Eurasia,0.25,Safe
+alu,Alutor,Chukotko-Kamchatkan,Northern Chukotko-Kamchatkan,Eurasia,0.65,Endangered
+alw,Alawa,Mangarrayi-Maran,Alawa,Australia,0.5,Vulnerable
+alx,Alas,Austronesian,Northwest Sumatra-Barrier Islands,Papunesia,0.25,Safe
+aly,Alyawarra,Pama-Nyungan,Central Pama-Nyungan,Australia,0.0,
+ama,Amara,Austronesian,Oceanic,Papunesia,0.15,Safe
+amb,Ambulas,Sepik,Middle Sepik,Papunesia,0.15,Safe
+amc,Amahuaca,Panoan,Panoan,South America,0.1,Safe
+amd,Amdo,Sino-Tibetan,Bodic,Eurasia,0.25,Safe
+ame,Amele,Trans-New Guinea,Madang,Papunesia,0.15,Safe
+amh,Amharic,Afro-Asiatic,Semitic,Africa,0.4,Vulnerable
+ami,Amis,Austronesian,East Formosan,Papunesia,0.65,Endangered
+amk,Amarakaeri,Harakmbet,Harakmbet,South America,0.5,Vulnerable
+aml,Ambae (Lolovoli Northeast),Austronesian,Oceanic,Papunesia,0.15,Safe
+amm,Ama,Left May,Left May,Papunesia,0.65,Endangered
+amn,Amanab,Border,Border,Papunesia,0.15,Safe
+amo,Amo,Niger-Congo,Kainji,Africa,0.75,Endangered
+amp,Arrernte (Mparntwe),Pama-Nyungan,Central Pama-Nyungan,Australia,0.15,Safe
+amq,Ambai,Austronesian,South Halmahera - West New Guinea,Papunesia,0.15,Safe
+amr,Arabic (Moroccan),Afro-Asiatic,Semitic,Africa,0.25,Safe
+ams,Arabic (Modern Standard),Afro-Asiatic,Semitic,Eurasia,0.25,Safe
+amt,Amdo (Themchen),Sino-Tibetan,Bodic,Eurasia,0.25,Safe
+amu,Amuesha,Arawakan,Yanesha',South America,0.5,Vulnerable
+amx,Anamuxra,Trans-New Guinea,Madang,Papunesia,0.25,Safe
+amz,Amuzgo,Oto-Manguean,Amuzgoan,North America,0.7,Endangered
+ana,Araona,Tacanan,Tacanan,South America,0.5,Vulnerable
+anc,Angas,Afro-Asiatic,West Chadic,Africa,0.5,Vulnerable
+ane,Anêm,Anêm,Anêm,Papunesia,0.55,Endangered
+ang,Anggor,Senagi,Senagi,Papunesia,0.55,Endangered
+ani,//Ani,Khoe-Kwadi,Khoe-Kwadi,Africa,0.4,Vulnerable
+anj,Anejom,Austronesian,Oceanic,Papunesia,0.25,Safe
+anl,Arabic (North Levantine Spoken),Afro-Asiatic,Semitic,Eurasia,0.25,Safe
+ann,Anindilyakwa,Gunwinyguan,Anindilyakwa,Australia,0.5,Vulnerable
+ano,Anong,Sino-Tibetan,Nungish,Eurasia,0.55,Endangered
+ant,Angaatiha,Trans-New Guinea,Angan,Papunesia,0.25,Safe
+anu,Anufo,Niger-Congo,Kwa,Africa,0.15,Safe
+anx,Andi,Nakh-Daghestanian,Avar-Andic-Tsezic,Eurasia,0.25,Safe
+any,Anywa,Eastern Sudanic,Nilotic,Africa,0.25,Safe
+ao,Ao,Sino-Tibetan,Kuki-Chin,Eurasia,0.25,Safe
+aoj,Mufian,Torricelli,Kombio-Arapesh,Papunesia,0.55,Endangered
+apa,Arabic (Palestinian),Afro-Asiatic,Semitic,Eurasia,0.25,Safe
+apc,Apache (Chiricahua),Na-Dene,Athapaskan,North America,0.1,Safe
+ape,Ampeeli,Trans-New Guinea,Angan,Papunesia,0.25,Safe
+api,Apinayé,Macro-Ge,Ge-Kaingang,South America,0.1,Safe
+apj,Apache (Jicarilla),Na-Dene,Athapaskan,North America,0.1,Safe
+apk,A-Pucikwar,Great Andamanese,Great Andamanese,Eurasia,0.25,Safe
+apl,Apalaí,Cariban,Cariban,South America,0.1,Safe
+apt,Apatani,Sino-Tibetan,Tani,Eurasia,0.15,Safe
+apu,Apurinã,Arawakan,Purus,South America,0.4,Vulnerable
+apw,Apache (Western),Na-Dene,Athapaskan,North America,0.0,
+ara,Arawak,Arawakan,Caribbean Arawakan,South America,0.4,Vulnerable
+arb,Arabela,Zaparoan,Zaparoan,South America,0.5,Vulnerable
+arc,Archi,Nakh-Daghestanian,Lezgic,Eurasia,0.3,Vulnerable
+ard,Arandai,Marind,South Bird's Head,Papunesia,0.65,Endangered
+arg,Arabic (Gulf),Afro-Asiatic,Semitic,Eurasia,0.15,Safe
+arh,Arabic (Hijazi),Afro-Asiatic,Semitic,Eurasia,0.25,Safe
+ari,Aribwatsa,Austronesian,Oceanic,Papunesia,0.15,Safe
+arj,Arabic (Kuwaiti),Afro-Asiatic,Semitic,Eurasia,0.15,Safe
+ark,Araki,Austronesian,Oceanic,Papunesia,0.25,Safe
+arl,Arabic (Lebanese),Afro-Asiatic,Semitic,Eurasia,0.25,Safe
+arm,Armenian (Eastern),Indo-European,Armenian,Eurasia,0.8,Severely Endangered
+arn,Arabic (Borno Nigerian),Afro-Asiatic,Semitic,Africa,0.25,Safe
+aro,Arosi,Austronesian,Oceanic,Papunesia,0.15,Safe
+arp,Arapesh (Mountain),Torricelli,Kombio-Arapesh,Papunesia,0.65,Endangered
+arq,Arabic (Iraqi),Afro-Asiatic,Semitic,Eurasia,0.15,Safe
+arr,Arrernte,Pama-Nyungan,Central Pama-Nyungan,Australia,0.1,Safe
+ars,Arabic (San'ani),Afro-Asiatic,Semitic,Eurasia,0.25,Safe
+arv,Arabic (Negev),Afro-Asiatic,Semitic,Eurasia,0.25,Safe
+arw,Armenian (Western),Indo-European,Armenian,Eurasia,0.55,Endangered
+arx,'Are'are,Austronesian,Oceanic,Papunesia,0.25,Safe
+arz,Armenian (Iranian),Indo-European,Armenian,Eurasia,0.65,Endangered
+ash,Adyghe (Shapsugh),Northwest Caucasian,Northwest Caucasian,Eurasia,0.25,Safe
+asl,American Sign Language,other,Sign Languages,North America,0.1,Safe
+asm,Asmat,Trans-New Guinea,Asmat-Kamoro,Papunesia,0.55,Endangered
+aso,Altai (Southern),Altaic,Turkic,Eurasia,0.25,Safe
+ass,Assamese,Indo-European,Indic,Eurasia,0.15,Safe
+ast,Asturian,Indo-European,Romance,Eurasia,0.25,Safe
+asu,Asuriní,Tupian,Tupi-Guaraní,South America,0.1,Safe
+asy,Arabic (Syrian),Afro-Asiatic,Semitic,Eurasia,0.25,Safe
+ata,Atayal,Austronesian,Atayalic,Papunesia,0.65,Endangered
+atb,Aralle-Tabulahan,Austronesian,South Sulawesi,Papunesia,0.25,Safe
+atc,Atchin,Austronesian,Oceanic,Papunesia,0.25,Safe
+ath,Athpare,Sino-Tibetan,Mahakiranti,Eurasia,0.15,Safe
+ati,Atikamekw,Algic,Algonquian,North America,0.1,Safe
+atk,Atakapa,Atakapa,Atakapa,North America,0.5,Vulnerable
+atm,Atacameño,Kunza,Kunza,South America,0.4,Vulnerable
+atq,Alutiiq,Eskimo-Aleut,Eskimo,North America,0.1,Safe
+ats,Atsugewi,Hokan,Palaihnihan,North America,0.5,Vulnerable
+atu,Arabic (Tunisian),Afro-Asiatic,Semitic,Africa,0.25,Safe
+au,Au,Torricelli,Wapei-Palei,Papunesia,0.15,Safe
+aul,Aulua,Austronesian,Oceanic,Papunesia,0.25,Safe
+aus,Auslan,other,Sign Languages,Australia,0.1,Safe
+auy,Auyana,Trans-New Guinea,Eastern Highlands,Papunesia,0.25,Safe
+ava,Avar,Nakh-Daghestanian,Avar-Andic-Tsezic,Eurasia,0.3,Vulnerable
+avk,Avikam,Niger-Congo,Kwa,Africa,0.15,Safe
+avo,Avokaya,Central Sudanic,Moru-Ma'di,Africa,0.25,Safe
+avt,Avatime,Niger-Congo,Kwa,Africa,0.25,Safe
+awa,Awa,Trans-New Guinea,Eastern Highlands,Papunesia,0.15,Safe
+awd,Awadhi,Indo-European,Indic,Eurasia,0.25,Safe
+awe,Arrernte (Western),Pama-Nyungan,Central Pama-Nyungan,Australia,0.1,Safe
+awi,Aekyom,Awin-Pare,Awin-Pare,Papunesia,0.55,Endangered
+awk,Akwa,Niger-Congo,Kainji,Africa,0.65,Endangered
+awn,Awngi,Afro-Asiatic,Central Cushitic,Africa,0.9,Severely Endangered
+awp,Awa Pit,Barbacoan,Barbacoan,South America,0.4,Vulnerable
+awt,Awtuw,Sepik,Ram,Papunesia,0.55,Endangered
+awy,Awyi,Border,Border,Papunesia,0.15,Safe
+axv,Akhvakh,Nakh-Daghestanian,Avar-Andic-Tsezic,Eurasia,0.25,Safe
+ayi,Anyi,Niger-Congo,Kwa,Africa,0.15,Safe
+aym,Aymara (Central),Aymaran,Aymaran,South America,0.55,Endangered
+ayn,Aynu,Altaic,Turkic,Eurasia,0.25,Safe
+ayo,Ayomán,Jirajaran,Jirajaran,,0.5,Vulnerable
+ayr,Ayoreo,Zamucoan,Zamucoan,South America,0.4,Vulnerable
+ayw,Ayiwo,Austronesian,Oceanic,Papunesia,0.15,Safe
+aze,Azerbaijani,Altaic,Turkic,Eurasia,0.25,Safe
+azi,Azari (Iranian),Altaic,Turkic,Eurasia,0.15,Safe
+baa,Barai,Trans-New Guinea,Koiarian,Papunesia,0.15,Safe
+bab,Babungo,Niger-Congo,Bantoid,Africa,0.15,Safe
+bac,Bachamal,Anson Bay,Anson Bay,Australia,0.5,Vulnerable
+bad,Bade,Afro-Asiatic,West Chadic,Africa,0.25,Safe
+bae,Baré,Arawakan,Inland Northern Arawakan,South America,0.0,
+baf,Bafut,Niger-Congo,Bantoid,Africa,0.15,Safe
+bag,Bagirmi,Central Sudanic,Bongo-Bagirmi,Africa,0.5,Vulnerable
+bah,Xiriana,Arawakan,Bahuanic,,0.5,Vulnerable
+bai,Bai,Sino-Tibetan,Bai,Eurasia,0.75,Endangered
+baj,Bajau (Sama),Austronesian,Sama-Bajaw,Papunesia,0.4,Vulnerable
+bak,Baka (in Cameroon),Niger-Congo,Ubangi,Africa,0.15,Safe
+bal,Balinese,Austronesian,Malayo-Sumbawan,Papunesia,0.25,Safe
+bam,Bambara,Mande,Western Mande,Africa,0.25,Safe
+ban,Bana,Afro-Asiatic,Biu-Mandara,Africa,0.25,Safe
+bao,Bao'an,Altaic,Mongolic,Eurasia,0.15,Safe
+baq,Baure,Arawakan,Bolivia-Parana,South America,0.5,Vulnerable
+bar,Bari,Eastern Sudanic,Nilotic,Africa,0.15,Safe
+bas,Basaá,Niger-Congo,Bantoid,Africa,0.15,Safe
+bat,Batak,Austronesian,Greater Central Philippine,Papunesia,0.25,Safe
+bau,Bau,Trans-New Guinea,Madang,Papunesia,0.25,Safe
+baw,Bawm,Sino-Tibetan,Kuki-Chin,Eurasia,0.15,Safe
+bbf,Bobo Madaré (Northern),Mande,Western Mande,Africa,0.45000000000000007,Vulnerable
+bbl,Babole,Niger-Congo,Bantoid,Africa,0.15,Safe
+bbm,Bambam,Austronesian,South Sulawesi,Papunesia,0.25,Safe
+bbu,Barambu,Niger-Congo,Ubangi,Africa,0.25,Safe
+bbw,Bininj Gun-Wok,Gunwinyguan,Gunwinygic,Australia,0.5,Vulnerable
+bca,Bandjalang (Casino),Pama-Nyungan,Southeastern Pama-Nyungan,Australia,0.1,Safe
+bch,Berber (Chaouia),Afro-Asiatic,Berber,Africa,0.25,Safe
+bco,Bella Coola,Salishan,Bella Coola,North America,0.65,Endangered
+bdc,Berbice Dutch Creole,other,Creoles and Pidgins,South America,0.1,Safe
+bdg,Badaga,Dravidian,Southern Dravidian,Eurasia,0.25,Safe
+bdk,Budukh,Nakh-Daghestanian,Lezgic,Eurasia,0.25,Safe
+bdm,Badimaya,Pama-Nyungan,Western Pama-Nyungan,Australia,0.0,
+bdu,Budu,Niger-Congo,Bantoid,Africa,0.15,Safe
+bdw,Baham,West Bomberai,West Bomberai,Papunesia,0.55,Endangered
+beb,Benabena,Trans-New Guinea,Eastern Highlands,Papunesia,0.25,Safe
+bec,Bengali (Chittagong),Indo-European,Indic,Eurasia,0.25,Safe
+bee,Beembe,Niger-Congo,Bantoid,Africa,0.25,Safe
+beg,Begak-Ida'an,Austronesian,North Borneo,Papunesia,0.25,Safe
+bej,Beja,Afro-Asiatic,Beja,Africa,0.55,Endangered
+bel,Belhare,Sino-Tibetan,Mahakiranti,Eurasia,0.25,Safe
+bem,Bemba,Niger-Congo,Bantoid,Africa,0.25,Safe
+ben,Bengali,Indo-European,Indic,Eurasia,0.4,Vulnerable
+beo,Beothuk,Beothuk,Beothuk,North America,0.5,Vulnerable
+ber,Berta,Berta,Berta,Africa,0.55,Endangered
+bet,Bété,Niger-Congo,Kru,Africa,0.45000000000000007,Vulnerable
+bez,Bezhta,Nakh-Daghestanian,Avar-Andic-Tsezic,Eurasia,0.25,Safe
+bfd,Biafada,Niger-Congo,Northern Atlantic,Africa,0.25,Safe
+bfg,Berber (Figuig),Afro-Asiatic,Berber,,0.1,Safe
+bfi,Bafia,Niger-Congo,Bantoid,Africa,0.25,Safe
+bga,Benga,Niger-Congo,Bantoid,Africa,0.25,Safe
+bgg,Banggai,Austronesian,Celebic,Papunesia,0.25,Safe
+bgi,Bagri,Indo-European,Indic,Eurasia,0.25,Safe
+bgl,Buglere,Chibchan,Guaymiic,North America,0.5,Vulnerable
+bgm,Bangime,Bangime,Bangime,Africa,0.55,Endangered
+bgn,Bugun,Sino-Tibetan,Western Arunachal,Eurasia,0.65,Endangered
+bgo,Bongo,Central Sudanic,Bongo-Bagirmi,Africa,0.15,Safe
+bgr,Bagiro,Central Sudanic,Bongo-Bagirmi,Africa,0.15,Safe
+bgs,Baga Sitemu,Niger-Congo,Mel,Africa,0.15,Safe
+bgv,Bagvalal,Nakh-Daghestanian,Avar-Andic-Tsezic,Eurasia,0.25,Safe
+bgz,Banggi,Austronesian,North Borneo,Papunesia,0.15,Safe
+bhi,Bhili,Indo-European,Indic,Eurasia,0.25,Safe
+bhn,Bahinemo,Sepik,Sepik Hill,Papunesia,0.65,Endangered
+bho,Bhojpuri,Indo-European,Indic,Eurasia,0.15,Safe
+bhu,Bhumij,Austro-Asiatic,Munda,Eurasia,0.15,Safe
+bia,Bira,Niger-Congo,Bantoid,Africa,0.15,Safe
+bid,Bidiya,Afro-Asiatic,East Chadic,Africa,0.15,Safe
+big,Binga,Central Sudanic,Bongo-Bagirmi,Africa,0.25,Safe
+bii,Biri,Pama-Nyungan,Northern Pama-Nyungan,Australia,0.0,
+bik,Biak,Austronesian,South Halmahera - West New Guinea,Papunesia,0.15,Safe
+bil,Bilua,Solomons East Papuan,Bilua,Papunesia,0.65,Endangered
+bim,Bima,Austronesian,Central Malayo-Polynesian,Papunesia,0.25,Safe
+bin,Binandere,Trans-New Guinea,Binanderean,Papunesia,0.15,Safe
+bio,Nai,Kwomtari-Baibai,Kwomtari,Papunesia,0.65,Endangered
+biq,Bilaan (Koronadal),Austronesian,Bilic,Papunesia,0.65,Endangered
+bir,Birom,Niger-Congo,Platoid,Africa,0.35,Vulnerable
+bis,Bisa,Mande,Eastern Mande,Africa,0.25,Safe
+bit,Biatah,Austronesian,Land Dayak,Papunesia,0.65,Endangered
+biu,Bisu,Sino-Tibetan,Burmese-Lolo,Eurasia,0.15,Safe
+bjs,Sama (Southern),Austronesian,Sama-Bajaw,Papunesia,0.25,Safe
+bka,Baka (in South Sudan),Central Sudanic,Bongo-Bagirmi,Africa,0.15,Safe
+bkb,Betta Kurumba,Dravidian,Southern Dravidian,Eurasia,0.15,Safe
+bkd,Binukid,Austronesian,Greater Central Philippine,Papunesia,0.25,Safe
+bki,Bakairí,Cariban,Cariban,South America,0.2,Safe
+bkl,Bikol,Austronesian,Greater Central Philippine,Papunesia,0.25,Safe
+bkn,Bakundu,Niger-Congo,Bantoid,Africa,0.25,Safe
+bkr,Batak (Karo),Austronesian,Northwest Sumatra-Barrier Islands,Papunesia,0.35,Vulnerable
+bkt,Brokskat,Indo-European,Indic,Eurasia,0.15,Safe
+bku,Bakueri,Niger-Congo,Bantoid,Africa,0.15,Safe
+bla,Blackfoot,Algic,Algonquian,North America,0.1,Safe
+blc,Baluchi,Indo-European,Iranian,Eurasia,0.25,Safe
+ble,Baule,Niger-Congo,Kwa,Africa,0.15,Safe
+blg,Balangao,Austronesian,Northern Luzon,Papunesia,0.25,Safe
+blj,Baale,Eastern Sudanic,Surmic,Africa,0.25,Safe
+blk,Balantak,Austronesian,Celebic,Papunesia,0.25,Safe
+bln,Bilin,Afro-Asiatic,Central Cushitic,Africa,0.65,Endangered
+blq,Bole,Afro-Asiatic,West Chadic,Africa,0.25,Safe
+blr,Belorussian,Indo-European,Slavic,Eurasia,0.25,Safe
+blt,Balti,Sino-Tibetan,Bodic,Eurasia,0.15,Safe
+blu,Bena-Lulua,Niger-Congo,Bantoid,Africa,0.25,Safe
+blx,Biloxi,Siouan,Core Siouan,North America,0.0,
+bly,Balyku,Pama-Nyungan,Western Pama-Nyungan,Australia,0.1,Safe
+blz,Balanta,Niger-Congo,Northern Atlantic,Africa,0.15,Safe
+bma,Berber (Middle Atlas),Afro-Asiatic,Berber,Africa,0.4,Vulnerable
+bmb,Bimoba,Niger-Congo,Gur,Africa,0.15,Safe
+bmn,Bamun,Niger-Congo,Bantoid,Africa,0.25,Safe
+bmr,Burum,Trans-New Guinea,Finisterre-Huon,Papunesia,0.25,Safe
+bmz,Berber (Mzab),Afro-Asiatic,Berber,Africa,0.25,Safe
+bna,Banawá,Arauan,Arauan,South America,0.1,Safe
+bnb,Bunuba,Bunuban,Bunuban,Australia,0.5,Vulnerable
+bnd,Bandi,Mande,Western Mande,Africa,0.25,Safe
+bng,Qaget,Baining-Taulil,Baining,Papunesia,0.65,Endangered
+bni,Bini,Niger-Congo,Edoid,Africa,0.15,Safe
+bnj,Bandjalang,Pama-Nyungan,Southeastern Pama-Nyungan,Australia,0.1,Safe
+bnk,Bankon,Niger-Congo,Bantoid,Africa,0.15,Safe
+bnl,Banggarla,Pama-Nyungan,Central Pama-Nyungan,Australia,0.1,Safe
+bnm,Binumarien,Trans-New Guinea,Eastern Highlands,Papunesia,0.25,Safe
+bnn,Banoni,Austronesian,Oceanic,Papunesia,0.15,Safe
+bno,Waimaha,Tucanoan,Tucanoan,South America,0.1,Safe
+bnq,Beng,Mande,Eastern Mande,Africa,0.25,Safe
+bnr,Bilinarra,Pama-Nyungan,Western Pama-Nyungan,Australia,0.1,Safe
+bnt,Bantik,Austronesian,Sangiric,Papunesia,0.65,Endangered
+bnu,Bularnu,Pama-Nyungan,Western Pama-Nyungan,Australia,0.1,Safe
+bnw,Baniwa,Arawakan,Alto-Orinoco,South America,0.5,Vulnerable
+boa,Boazi,Marind,Marind Proper,Papunesia,0.55,Endangered
+bob,Bobangi,Niger-Congo,Bantoid,Africa,0.15,Safe
+bod,Bodo,Sino-Tibetan,Bodo-Garo,Eurasia,0.25,Safe
+boi,Boiken,Sepik,Middle Sepik,Papunesia,0.25,Safe
+boj,Bori,Sino-Tibetan,Tani,Eurasia,0.25,Safe
+bok,Boko,Mande,Eastern Mande,Africa,0.15,Safe
+bol,Bolia,Niger-Congo,Bantoid,Africa,0.15,Safe
+bon,Bongu,Trans-New Guinea,Madang,Papunesia,0.15,Safe
+boq,Bokar,Sino-Tibetan,Tani,Eurasia,0.15,Safe
+bor,Bora,Huitotoan,Boran,South America,0.5,Vulnerable
+bos,Bosnian,Indo-European,Slavic,Eurasia,0.25,Safe
+bou,Berber (Wargla),Afro-Asiatic,Berber,Africa,0.25,Safe
+boz,Bozo (Tigemaxo),Mande,Western Mande,Africa,0.25,Safe
+bpa,Bura-Pabir,Afro-Asiatic,Biu-Mandara,Africa,0.25,Safe
+bpb,Bahnar,Austro-Asiatic,Bahnaric,Eurasia,0.25,Safe
+bqb,Basque (Bidasoa Valley),Basque,Basque,Eurasia,0.25,Safe
+bqg,Basque (Gernica),Basque,Basque,Eurasia,0.25,Safe
+bqh,Basque (Hondarribia),Basque,Basque,Eurasia,0.25,Safe
+bqi,Basque (Basaburua and Imoz),Basque,Basque,Eurasia,0.25,Safe
+bql,Basque (Lekeitio),Basque,Basque,Eurasia,0.25,Safe
+bqn,Basque (Northern High Navarrese),Basque,Basque,Eurasia,0.25,Safe
+bqo,Basque (Oñati),Basque,Basque,Eurasia,0.25,Safe
+bqr,Basque (Roncalese),Basque,Basque,Eurasia,0.25,Safe
+bqs,Basque (Sakana),Basque,Basque,Eurasia,0.25,Safe
+bqz,Basque (Zeberio),Basque,Basque,Eurasia,0.25,Safe
+bra,Brao,Austro-Asiatic,Bahnaric,Eurasia,0.25,Safe
+brb,Bariba,Niger-Congo,Gur,Africa,0.45000000000000007,Vulnerable
+brc,Boruca,Chibchan,Talamanca,North America,0.5,Vulnerable
+brd,Bardi,Nyulnyulan,Nyulnyulan,Australia,0.1,Safe
+bre,Breton,Indo-European,Celtic,Eurasia,0.25,Safe
+brf,Berber (Rif),Afro-Asiatic,Berber,Africa,0.15,Safe
+brh,Brahui,Dravidian,Northern Dravidian,Eurasia,0.65,Endangered
+bri,Bribri,Chibchan,Talamanca,North America,0.4,Vulnerable
+brj,Burji,Afro-Asiatic,Lowland East Cushitic,Africa,0.25,Safe
+brk,Berik,Tor-Orya,Tor,Papunesia,0.65,Endangered
+brl,Baragaunle,Sino-Tibetan,Bodic,Eurasia,0.15,Safe
+brm,Burmese,Sino-Tibetan,Burmese-Lolo,Eurasia,0.5,Vulnerable
+brn,Burunge,Afro-Asiatic,Southern Cushitic,Africa,0.15,Safe
+bro,Broken,other,Creoles and Pidgins,Australia,0.1,Safe
+brp,Barupu,Skou,Warapu,Papunesia,0.55,Endangered
+brr,Bororo,Bororoan,Bororoan,South America,0.6,Endangered
+brs,Barasano,Tucanoan,Tucanoan,South America,0.1,Safe
+bru,Bru (Eastern),Austro-Asiatic,Katuic,Eurasia,0.65,Endangered
+brw,Bru (Western),Austro-Asiatic,Katuic,Eurasia,0.75,Endangered
+bry,Baruya,Trans-New Guinea,Angan,Papunesia,0.25,Safe
+brz,Birri,Central Sudanic,Bongo-Bagirmi,Africa,0.25,Safe
+bse,Berber (Ayt Seghrouchen Middle Atlas),Afro-Asiatic,Berber,Africa,0.25,Safe
+bsh,Bushoong,Niger-Congo,Bantoid,Africa,0.15,Safe
+bsi,Berber (Siwa),Afro-Asiatic,Berber,Africa,0.25,Safe
+bsk,Bashkir,Altaic,Turkic,Eurasia,0.5,Vulnerable
+bsl,British Sign Language,other,Sign Languages,Eurasia,0.25,Safe
+bsm,Bislama,other,Creoles and Pidgins,Papunesia,0.25,Safe
+bso,Basque (Souletin),Basque,Basque,Eurasia,0.25,Safe
+bsq,Basque,Basque,Basque,Eurasia,0.15,Safe
+bsr,Basari,Niger-Congo,Northern Atlantic,Africa,0.25,Safe
+bth,Bathari,Afro-Asiatic,Semitic,Eurasia,0.25,Safe
+bti,Betoi,Betoi,Betoi,South America,0.4,Vulnerable
+btk,Bontok,Austronesian,Northern Luzon,Papunesia,0.25,Safe
+bto,Batak (Toba),Austronesian,Northwest Sumatra-Barrier Islands,Papunesia,0.25,Safe
+bua,Burarra,Mangrida,Burarran,Australia,0.4,Vulnerable
+bub,Bubi,Niger-Congo,Bantoid,Africa,0.15,Safe
+bud,Buduma,Afro-Asiatic,Biu-Mandara,Africa,0.15,Safe
+bug,Bugis,Austronesian,South Sulawesi,Papunesia,0.15,Safe
+bui,Buli (in Indonesia),Austronesian,South Halmahera - West New Guinea,Papunesia,0.25,Safe
+buj,Bujeba,Niger-Congo,Bantoid,Africa,0.25,Safe
+buk,Bukusu,Niger-Congo,Bantoid,Africa,0.25,Safe
+bul,Bulgarian,Indo-European,Slavic,Eurasia,0.15,Safe
+bum,Buma,Austronesian,Oceanic,Papunesia,0.15,Safe
+bun,Buin,East Bougainville,East Bougainville,Papunesia,0.65,Endangered
+bur,Burushaski,Burushaski,Burushaski,Eurasia,0.7000000000000001,Endangered
+bus,Busa,Mande,Eastern Mande,Africa,0.15,Safe
+but,Buriat,Altaic,Mongolic,Eurasia,0.15,Safe
+buu,Buru,Austronesian,Central Malayo-Polynesian,Papunesia,0.15,Safe
+buw,Bulu,Niger-Congo,Bantoid,Africa,0.25,Safe
+buy,Buli (in Ghana),Niger-Congo,Gur,Africa,0.15,Safe
+bvi,Bali-Vitu,Austronesian,Oceanic,Papunesia,0.15,Safe
+bwa,Bandjalang (Waalubal),Pama-Nyungan,Southeastern Pama-Nyungan,Australia,0.1,Safe
+bwc,Bajau (West Coast),Austronesian,Sama-Bajaw,Papunesia,0.25,Safe
+bxj,Bayungu,Pama-Nyungan,Western Pama-Nyungan,Australia,0.1,Safe
+bya,Byansi,Sino-Tibetan,Bodic,Eurasia,0.25,Safe
+bys,Bayso,Afro-Asiatic,Lowland East Cushitic,Africa,0.25,Safe
+byu,Bandjalang (Yugumbir),Pama-Nyungan,Southeastern Pama-Nyungan,Australia,0.1,Safe
+bzi,Bauzi,East Geelvink Bay,East Geelvink Bay,Papunesia,0.55,Endangered
+cab,Cabécar,Chibchan,Talamanca,North America,0.5,Vulnerable
+cac,Cacua,Cacua-Nukak,Cacua-Nukak,South America,0.5,Vulnerable
+cad,Caddo,Caddoan,Caddoan,North America,0.1,Safe
+cah,Cahuilla,Uto-Aztecan,California Uto-Aztecan,North America,0.0,
+cai,Chai,Eastern Sudanic,Surmic,Africa,0.25,Safe
+cak,Cakchiquel,Mayan,Mayan,North America,0.1,Safe
+cam,Camsá,Camsá,Camsá,South America,0.5,Vulnerable
+can,Candoshi,Candoshi,Candoshi,South America,0.4,Vulnerable
+cap,Capanahua,Panoan,Panoan,South America,0.1,Safe
+car,Carib,Cariban,Cariban,South America,0.0,
+cas,Cashibo,Panoan,Panoan,South America,0.0,
+cat,Catio,Choco,Choco,South America,0.1,Safe
+cav,Cavineña,Tacanan,Tacanan,South America,0.5,Vulnerable
+cax,Campa (Axininca),Arawakan,Pre-Andine Arawakan,South America,0.5,Vulnerable
+cay,Cayapa,Barbacoan,Barbacoan,South America,0.4,Vulnerable
+cba,Chumash (Barbareño),Chumash,Chumash,North America,0.5,Vulnerable
+cbo,Chácobo,Panoan,Panoan,South America,0.1,Safe
+cch,Chocho,Oto-Manguean,Popolocan,North America,0.1,Safe
+cck,Chickasaw,Muskogean,Muskogean,North America,0.1,Safe
+ccm,Chinantec (Comaltepec),Oto-Manguean,Chinantecan,North America,0.1,Safe
+cco,Chasta Costa,Na-Dene,Athapaskan,North America,0.1,Safe
+ccp,Cocopa,Hokan,Yuman,North America,0.1,Safe
+cct,Choctaw,Muskogean,Muskogean,North America,0.0,
+cde,Carib (De'kwana),Cariban,Cariban,South America,0.0,
+cea,Cree (Swampy),Algic,Algonquian,North America,0.1,Safe
+ceb,Cebuano,Austronesian,Greater Central Philippine,Papunesia,0.25,Safe
+cec,Chicomuceltec,Mayan,Mayan,North America,0.1,Safe
+cem,Cèmuhî,Austronesian,Oceanic,Papunesia,0.25,Safe
+cga,Chaga,Niger-Congo,Bantoid,Africa,0.15,Safe
+cha,Chamorro,Austronesian,Chamorro,Papunesia,0.65,Endangered
+chb,Chambri,Lower Sepik-Ramu,Lower Sepik,Papunesia,0.55,Endangered
+chc,Chechen,Nakh-Daghestanian,Nakh,Eurasia,0.55,Endangered
+chd,Chaudangsi,Sino-Tibetan,Bodic,Eurasia,0.15,Safe
+che,Cherokee,Iroquoian,Southern Iroquoian,North America,0.5,Vulnerable
+chg,Chang,Sino-Tibetan,Northern Naga,Eurasia,0.15,Safe
+chh,Chaha,Afro-Asiatic,Semitic,Africa,0.15,Safe
+chi,Chimariko,Hokan,Chimariko,North America,0.5,Vulnerable
+chj,Chuj,Mayan,Mayan,North America,0.1,Safe
+chk,Chukchi,Chukotko-Kamchatkan,Northern Chukotko-Kamchatkan,Eurasia,0.65,Endangered
+chl,Chehalis (Upper),Salishan,Tsamosan,North America,0.65,Endangered
+chm,Chamalal,Nakh-Daghestanian,Avar-Andic-Tsezic,Eurasia,0.25,Safe
+chn,Chantyal,Sino-Tibetan,Bodic,Eurasia,0.25,Safe
+cho,Chontal (Highland),Tequistlatecan,Tequistlatecan,North America,0.5,Vulnerable
+chp,Chipewyan,Na-Dene,Athapaskan,North America,0.15,Safe
+chq,Chinantec (Quiotepec),Oto-Manguean,Chinantecan,North America,0.44999999999999996,Vulnerable
+chr,Chrau,Austro-Asiatic,Bahnaric,Eurasia,0.15,Safe
+chs,Chin (Siyin),Sino-Tibetan,Kuki-Chin,Eurasia,0.25,Safe
+cht,Chatino (Nopala),Oto-Manguean,Zapotecan,North America,0.1,Safe
+chu,Nivacle,Matacoan,Matacoan,South America,0.5,Vulnerable
+chv,Chuvash,Altaic,Turkic,Eurasia,0.25,Safe
+chw,Cham (Western),Austronesian,Malayo-Sumbawan,Eurasia,0.25,Safe
+chx,Chontal (Huamelultec Oaxaca),Tequistlatecan,Tequistlatecan,North America,0.5,Vulnerable
+chy,Chayahuita,Cahuapanan,Cahuapanan,South America,0.5,Vulnerable
+chz,Chaozhou,Sino-Tibetan,Chinese,Eurasia,0.25,Safe
+cic,Chichewa,Niger-Congo,Bantoid,Africa,0.15,Safe
+cil,CiLuba,Niger-Congo,Bantoid,Africa,0.25,Safe
+cin,Chumash (Ineseño),Chumash,Chumash,North America,0.5,Vulnerable
+cjo,Chichimeca-Jonaz,Oto-Manguean,Chichimec,North America,0.5,Vulnerable
+ckh,Cheke Holo,Austronesian,Oceanic,Papunesia,0.25,Safe
+ckl,Chinook (Lower),Penutian,Chinookan,North America,0.5,Vulnerable
+ckr,Canela-Krahô,Macro-Ge,Ge-Kaingang,South America,0.1,Safe
+cku,Chinook (Upper),Penutian,Chinookan,North America,0.5,Vulnerable
+cla,Clallam,Salishan,Central Salish,North America,0.1,Safe
+clc,Colac,Pama-Nyungan,Southeastern Pama-Nyungan,Australia,0.1,Safe
+cld,Chaldean (Modern),Afro-Asiatic,Semitic,Eurasia,0.25,Safe
+cle,Chinantec (Lealao),Oto-Manguean,Chinantecan,North America,0.2,Safe
+cln,Cholón,Cholon,Cholon,South America,0.4,Vulnerable
+cly,Chulym,Altaic,Turkic,Eurasia,0.25,Safe
+cma,Chimila,Chibchan,Chimila,South America,0.5,Vulnerable
+cmc,Comecrudo,Comecrudan,Comecrudan,North America,0.5,Vulnerable
+cme,Cham (Eastern),Austronesian,Malayo-Sumbawan,Eurasia,0.15,Safe
+cmh,Chemehuevi,Uto-Aztecan,Numic,North America,0.1,Safe
+cmk,Chemakum,Chimakuan,Chimakuan,North America,0.5,Vulnerable
+cml,Camling,Sino-Tibetan,Mahakiranti,Eurasia,0.15,Safe
+cmn,Comanche,Uto-Aztecan,Numic,North America,0.0,
+cmr,Chin (Mara),Sino-Tibetan,Kuki-Chin,Eurasia,0.25,Safe
+cmx,Comox,Salishan,Central Salish,North America,0.1,Safe
+cmy,Chontal Maya,Mayan,Mayan,North America,0.0,
+cnl,Canela,Macro-Ge,Ge-Kaingang,South America,0.1,Safe
+cnm,Canamarí,Katukinan,Katukinan,South America,0.5,Vulnerable
+cnt,Cantonese,Sino-Tibetan,Chinese,Eurasia,0.35,Vulnerable
+coa,Coahuilteco,Coahuiltecan,Coahuiltecan,North America,0.4,Vulnerable
+coc,Cocama,Tupian,Tupi-Guaraní,South America,0.0,
+coe,Coeur d'Alene,Salishan,Interior Salish,North America,0.1,Safe
+cof,Cofán,Cofán,Cofán,South America,0.65,Endangered
+cog,Cogui,Chibchan,Arhuacic,South America,0.5,Vulnerable
+coi,Chortí,Mayan,Mayan,North America,0.1,Safe
+col,Chol,Mayan,Mayan,North America,0.1,Safe
+com,Comorian,Niger-Congo,Bantoid,Africa,0.25,Safe
+coo,Coos (Hanis),Oregon Coast,Coosan,North America,0.65,Endangered
+cop,Coptic,Afro-Asiatic,Egyptian-Coptic,Africa,0.55,Endangered
+cor,Cora,Uto-Aztecan,Corachol,North America,0.5,Vulnerable
+cos,Rumsien,Penutian,Costanoan,North America,0.5,Vulnerable
+cpa,Campa Pajonal Asheninca,Arawakan,Pre-Andine Arawakan,South America,0.5,Vulnerable
+cpl,Chinantec (Palantla),Oto-Manguean,Chinantecan,North America,0.1,Safe
+cpn,Chepang,Sino-Tibetan,Mahakiranti,Eurasia,0.15,Safe
+cpw,Chippewa (Red Lake and Pillager),Algic,Algonquian,North America,0.1,Safe
+cpy,Chipaya,Uru-Chipaya,Uru-Chipaya,South America,0.4,Vulnerable
+cqt,Chiquitano,Chiquito,Chiquito,South America,0.5,Vulnerable
+cre,Cree (Plains),Algic,Algonquian,North America,0.1,Safe
+crg,Chiriguano,Tupian,Tupi-Guaraní,South America,0.1,Safe
+crh,Chru,Austronesian,Malayo-Sumbawan,Eurasia,0.25,Safe
+cri,Crimean Tatar,Altaic,Turkic,Eurasia,0.25,Safe
+crj,Carijona,Cariban,Cariban,South America,0.1,Safe
+crk,Creek,Muskogean,Muskogean,North America,0.1,Safe
+crl,Carolinian,Austronesian,Oceanic,Papunesia,0.25,Safe
+crn,Cornish,Indo-European,Celtic,Eurasia,0.15,Safe
+cro,Crow,Siouan,Core Siouan,North America,0.0,
+crp,Carapana,Tucanoan,Tucanoan,South America,0.1,Safe
+crq,Carrier,Na-Dene,Athapaskan,North America,0.1,Safe
+crt,Chorote,Matacoan,Matacoan,South America,0.5,Vulnerable
+csc,Chinantec (Sochiapan),Oto-Manguean,Chinantecan,North America,0.1,Safe
+csf,Chinantec (San Felipe Usila),Oto-Manguean,Chinantecan,North America,0.1,Safe
+csh,Cashinahua,Panoan,Panoan,South America,0.1,Safe
+csk,Diola-Kasa,Niger-Congo,Northern Atlantic,Africa,0.25,Safe
+csl,Chinese Sign Language,other,Sign Languages,Eurasia,0.25,Safe
+cso,Chatino (Sierra Occidental),Oto-Manguean,Zapotecan,North America,0.2,Safe
+ctc,Cuicatec,Oto-Manguean,Mixtecan,North America,0.1,Safe
+cte,Chinantec (Tepetotutla),Oto-Manguean,Chinantecan,North America,0.1,Safe
+cti,Chin (Tiddim),Sino-Tibetan,Kuki-Chin,Eurasia,0.35,Vulnerable
+ctl,Catalan,Indo-European,Romance,Eurasia,0.25,Safe
+ctm,Chitimacha,Chitimacha,Chitimacha,North America,0.4,Vulnerable
+ctt,Chatino (Tataltepec),Oto-Manguean,Zapotecan,North America,0.1,Safe
+ctw,Catawba,Siouan,Catawban,North America,0.4,Vulnerable
+cua,Cua,Austro-Asiatic,Bahnaric,Eurasia,0.15,Safe
+cub,Cubeo,Tucanoan,Tucanoan,South America,0.1,Safe
+cuc,Cuica,Timote-Cuica,Timote-Cuica,South America,0.4,Vulnerable
+cui,Cuiba,Guahiban,Guahiban,South America,0.0,
+cul,Culina,Arauan,Arauan,South America,0.1,Safe
+cum,Chumburung,Niger-Congo,Kwa,Africa,0.25,Safe
+cup,Cupeño,Uto-Aztecan,California Uto-Aztecan,North America,0.0,
+cur,Curripaco,Arawakan,Inland Northern Arawakan,South America,0.1,Safe
+cut,Cuitlatec,Cuitlatec,Cuitlatec,North America,0.5,Vulnerable
+cuu,Chuukese,Austronesian,Oceanic,Papunesia,0.25,Safe
+cvc,Chavacano,other,Creoles and Pidgins,Papunesia,0.25,Safe
+cve,Chuave,Trans-New Guinea,Chimbu,Papunesia,0.25,Safe
+cwe,Columbia-Wenatchi,Salishan,Interior Salish,North America,0.1,Safe
+cya,Chatino (Yaitepec),Oto-Manguean,Zapotecan,North America,0.1,Safe
+cyg,Cayuga,Iroquoian,Northern Iroquoian,North America,0.1,Safe
+cyn,Cheyenne,Algic,Algonquian,North America,0.1,Safe
+cyv,Cayuvava,Cayuvava,Cayuvava,South America,0.6,Endangered
+cze,Czech,Indo-European,Slavic,Eurasia,0.15,Safe
+daa,Da'a,Austronesian,Celebic,Papunesia,0.25,Safe
+dab,Daba,Afro-Asiatic,Biu-Mandara,Africa,0.25,Safe
+dad,Dadibi,Teberan-Pawaian,Teberan,Papunesia,0.65,Endangered
+dag,Daga,Dagan,Dagan,Papunesia,0.55,Endangered
+dah,Dahalo,Afro-Asiatic,Dahalo,Africa,0.8,Severely Endangered
+dak,Dakota,Siouan,Core Siouan,North America,0.1,Safe
+dam,Damana,Chibchan,Arhuacic,South America,0.5,Vulnerable
+dan,Dan,Mande,Eastern Mande,Africa,0.35,Vulnerable
+dar,Darai,Indo-European,Indic,Eurasia,0.4,Vulnerable
+dat,Datooga,Eastern Sudanic,Nilotic,Africa,0.25,Safe
+daw,Dâw,Nadahup,Nadahup,South America,0.4,Vulnerable
+day,Day,Niger-Congo,Adamawa,Africa,0.15,Safe
+dbd,Dabida,Niger-Congo,Bantoid,Africa,0.25,Safe
+dbr,Dutch (Brabantic),Indo-European,Germanic,Eurasia,0.25,Safe
+dbw,Dan (Blowo),Mande,Eastern Mande,Africa,0.25,Safe
+dca,Dumagat (Casiguran),Austronesian,Northern Luzon,Papunesia,0.25,Safe
+dda,Dhuwal (Dätiwuy),Pama-Nyungan,Western Pama-Nyungan,Australia,0.1,Safe
+ddf,Daju (Dar Fur),Eastern Sudanic,Daju,Africa,0.65,Endangered
+ddj,Dadjriwalé,Niger-Congo,Kru,Africa,0.25,Safe
+dds,Donno So,Dogon,Dogon,Africa,0.55,Endangered
+def,Defaka,Ijoid,Ijoid,Africa,0.65,Endangered
+deg,Degema,Niger-Congo,Edoid,Africa,0.15,Safe
+den,Dení,Arauan,Arauan,South America,0.1,Safe
+der,Dla (Proper),Senagi,Senagi,Papunesia,0.55,Endangered
+des,Desano,Tucanoan,Tucanoan,South America,0.0,
+det,Deti,Khoe-Kwadi,Khoe-Kwadi,Africa,0.4,Vulnerable
+deu,Deuri,Sino-Tibetan,Bodo-Garo,Eurasia,0.15,Safe
+dga,Dagaare,Niger-Congo,Gur,Africa,0.15,Safe
+dgb,Dagbani,Niger-Congo,Gur,Africa,0.15,Safe
+dge,Deutsche Gebärdensprache,other,Sign Languages,Eurasia,0.25,Safe
+dgi,Dogri,Indo-European,Indic,Eurasia,0.25,Safe
+dgo,Dongo,Niger-Congo,Ubangi,Africa,0.25,Safe
+dgr,Dagur,Altaic,Mongolic,Eurasia,0.25,Safe
+dgx,Degexit'an,Na-Dene,Athapaskan,North America,0.1,Safe
+dha,Dhaasanac,Afro-Asiatic,Lowland East Cushitic,Africa,0.15,Safe
+dhb,Dharumbal,Pama-Nyungan,Northern Pama-Nyungan,Australia,0.0,
+dhi,Dhivehi,Indo-European,Indic,Eurasia,0.25,Safe
+dhl,Dhalandji,Pama-Nyungan,Western Pama-Nyungan,Australia,0.1,Safe
+dhm,Dhimal,Sino-Tibetan,Dhimalic,Eurasia,0.55,Endangered
+dhr,Dhargari,Pama-Nyungan,Western Pama-Nyungan,Australia,0.1,Safe
+dhu,Dhurga,Pama-Nyungan,Southeastern Pama-Nyungan,Australia,0.1,Safe
+dhw,Dharawal,Pama-Nyungan,Southeastern Pama-Nyungan,Australia,0.1,Safe
+did,Didinga,Eastern Sudanic,Surmic,Africa,0.25,Safe
+die,Diegueño (Mesa Grande),Hokan,Yuman,North America,0.0,
+dig,Digaro,Sino-Tibetan,Digaroan,Eurasia,0.55,Endangered
+dim,Dime,Afro-Asiatic,South Omotic,Africa,0.55,Endangered
+din,Dinka,Eastern Sudanic,Nilotic,Africa,0.45000000000000007,Vulnerable
+dio,Diola-Fogny,Niger-Congo,Northern Atlantic,Africa,0.25,Safe
+diy,Diyari,Pama-Nyungan,Central Pama-Nyungan,Australia,0.0,
+diz,Dizi,Afro-Asiatic,Dizoid,Africa,0.75,Endangered
+dja,Djabugay,Pama-Nyungan,Northern Pama-Nyungan,Australia,0.0,
+dji,Djingili,Mirndi,Djingili,Australia,0.4,Vulnerable
+djm,Djambarrpuyngu,Pama-Nyungan,Western Pama-Nyungan,Australia,0.1,Safe
+djn,Djinang,Pama-Nyungan,Western Pama-Nyungan,Australia,0.1,Safe
+djp,Djapu,Pama-Nyungan,Western Pama-Nyungan,Australia,0.0,
+djr,Djaru,Pama-Nyungan,Western Pama-Nyungan,Australia,0.1,Safe
+dli,Dutch (Limburg),Indo-European,Germanic,Eurasia,0.25,Safe
+dlm,Dla (Menggwa),Senagi,Senagi,Papunesia,0.65,Endangered
+dma,Duma,Niger-Congo,Bantoid,Africa,0.15,Safe
+dmi,Dumi,Sino-Tibetan,Mahakiranti,Eurasia,0.25,Safe
+dmk,Dumaki,Indo-European,Indic,Eurasia,0.25,Safe
+dms,Dimasa,Sino-Tibetan,Bodo-Garo,Eurasia,0.25,Safe
+dng,Ding,Niger-Congo,Bantoid,Africa,0.25,Safe
+dni,Dani (Lower Grand Valley),Trans-New Guinea,Dani,Papunesia,0.65,Endangered
+dnw,Dangaléat (Western),Afro-Asiatic,East Chadic,Africa,0.35,Vulnerable
+dob,Dobel,Austronesian,Central Malayo-Polynesian,Papunesia,0.25,Safe
+dok,Doko,Niger-Congo,Bantoid,Africa,0.15,Safe
+dol,Dolgan,Altaic,Turkic,Eurasia,0.25,Safe
+dom,Domari,Indo-European,Indic,Eurasia,0.25,Safe
+don,Dong (Southern),Tai-Kadai,Kam-Tai,Eurasia,0.15,Safe
+dou,Doutai,Lakes Plain,Lakes Plain,Papunesia,0.25,Safe
+doy,Doyayo,Niger-Congo,Adamawa,Africa,0.35,Vulnerable
+dre,Drehu,Austronesian,Oceanic,Papunesia,0.5,Vulnerable
+drg,Dargwa,Nakh-Daghestanian,Lak-Dargwa,Eurasia,0.55,Endangered
+dri,Dari,Indo-European,Iranian,Eurasia,0.25,Safe
+drm,Darma,Sino-Tibetan,Bodic,Eurasia,0.15,Safe
+dsh,Danish,Indo-European,Germanic,Eurasia,0.15,Safe
+dts,Toro So,Dogon,Dogon,Africa,0.75,Endangered
+dua,Duala,Niger-Congo,Bantoid,Africa,0.15,Safe
+dug,Dullay (Gollango),Afro-Asiatic,Lowland East Cushitic,Africa,0.25,Safe
+duk,Duka,Niger-Congo,Kainji,Africa,0.55,Endangered
+dul,Dulong,Sino-Tibetan,Nungish,Eurasia,0.65,Endangered
+dum,Dumo,Skou,Western Skou,Papunesia,0.75,Endangered
+dun,Duna,Trans-New Guinea,Duna,Papunesia,0.55,Endangered
+dut,Dutch,Indo-European,Germanic,Eurasia,0.25,Safe
+duz,Dutch (Zeeuws),Indo-European,Germanic,Eurasia,0.25,Safe
+dyi,Dyirbal,Pama-Nyungan,Northern Pama-Nyungan,Australia,0.1,Safe
+dym,Dyimini,Niger-Congo,Gur,Africa,0.25,Safe
+dyu,Dyula,Mande,Western Mande,Africa,0.25,Safe
+ebi,Ebira,Niger-Congo,Nupoid,Africa,0.55,Endangered
+edo,Edolo,Bosavi,Bosavi,Papunesia,0.55,Endangered
+efi,Efik,Niger-Congo,Cross River,Africa,0.35,Vulnerable
+ega,Ega,Niger-Congo,Kwa,Africa,0.15,Safe
+egn,Engenni,Niger-Congo,Edoid,Africa,0.15,Safe
+eip,Eipo,Trans-New Guinea,Mek,Papunesia,0.55,Endangered
+eja,Ejagham,Niger-Congo,Bantoid,Africa,0.45000000000000007,Vulnerable
+eka,Ekari,Trans-New Guinea,Wissel Lakes-Kemandoga,Papunesia,0.55,Endangered
+eko,Ekoti,Niger-Congo,Bantoid,Africa,0.15,Safe
+els,Elseng,Morwap,Morwap,Papunesia,0.65,Endangered
+emb,Emberá (Northern),Choco,Choco,South America,0.1,Safe
+emc,Embera Chami,Choco,Choco,South America,0.1,Safe
+eme,Émérillon,Tupian,Tupi-Guaraní,South America,0.0,
+eml,Embaloh,Austronesian,South Sulawesi,Papunesia,0.25,Safe
+emm,Emmi,Western Daly,Wagaydy,Australia,0.5,Vulnerable
+ena,Enga,Trans-New Guinea,Engan,Papunesia,0.65,Endangered
+ene,Enets,Uralic,Samoyedic,Eurasia,0.15,Safe
+eng,English,Indo-European,Germanic,Eurasia,0.25,Safe
+eno,Enggano,Austronesian,Enggano,Papunesia,0.55,Endangered
+eny,Enya,Niger-Congo,Bantoid,Africa,0.25,Safe
+epe,Epena Pedee,Choco,Choco,South America,0.1,Safe
+erk,Efate (South),Austronesian,Oceanic,Papunesia,0.15,Safe
+err,Erromangan,Austronesian,Oceanic,Papunesia,0.15,Safe
+ese,Ese Ejja,Tacanan,Tacanan,South America,0.4,Vulnerable
+esm,Esmeraldeño,Tacame,Tacame,South America,0.5,Vulnerable
+ess,Esselen,Esselen,Esselen,North America,0.5,Vulnerable
+est,Estonian,Uralic,Finnic,Eurasia,0.15,Safe
+ets,Etsako,Niger-Congo,Edoid,Africa,0.25,Safe
+eud,Eudeve,Uto-Aztecan,Cahita,North America,0.4,Vulnerable
+eve,Evenki,Altaic,Tungusic,Eurasia,0.15,Safe
+evn,Even,Altaic,Tungusic,Eurasia,0.15,Safe
+ewa,Ewe (Anglo),Niger-Congo,Kwa,Africa,0.25,Safe
+ewe,Ewe,Niger-Congo,Kwa,Africa,0.4,Vulnerable
+ewo,Ewondo,Niger-Congo,Bantoid,Africa,0.5,Vulnerable
+eya,Eyak,Na-Dene,Eyak,North America,0.65,Endangered
+far,Faroese,Indo-European,Germanic,Eurasia,0.25,Safe
+fas,Fasu,Trans-New Guinea,Fasu,Papunesia,0.65,Endangered
+fbf,Fula (Burkina Faso),Niger-Congo,Northern Atlantic,Africa,0.25,Safe
+fea,Frisian (Eastern),Indo-European,Germanic,Eurasia,0.25,Safe
+fef,Fe'fe',Niger-Congo,Bantoid,Africa,0.45000000000000007,Vulnerable
+fgo,Fulani (Gombe),Niger-Congo,Northern Atlantic,Africa,0.25,Safe
+fgu,Fula (Guinean),Niger-Congo,Northern Atlantic,Africa,0.25,Safe
+fij,Fijian,Austronesian,Oceanic,Papunesia,0.25,Safe
+fin,Finnish,Uralic,Finnic,Eurasia,0.25,Safe
+fio,Fiote,Niger-Congo,Bantoid,Africa,0.25,Safe
+fiw,Fijian (Wayan),Austronesian,Oceanic,Papunesia,0.25,Safe
+fli,Ful (Liptako),Niger-Congo,Northern Atlantic,Africa,0.25,Safe
+fma,Fula (Mauritanian),Niger-Congo,Northern Atlantic,Africa,0.25,Safe
+fni,Fula (Nigerian),Niger-Congo,Northern Atlantic,Africa,0.25,Safe
+fno,Frisian (North),Indo-European,Germanic,Eurasia,0.25,Safe
+foe,Foe,Trans-New Guinea,Kutubuan,Papunesia,0.55,Endangered
+fon,Fongbe,Niger-Congo,Kwa,Africa,0.15,Safe
+for,Fore,Trans-New Guinea,Eastern Highlands,Papunesia,0.15,Safe
+fox,Fox,Algic,Algonquian,North America,0.1,Safe
+fqs,Momu,Kwomtari-Baibai,Fas,Papunesia,0.55,Endangered
+frd,Fordata,Austronesian,Central Malayo-Polynesian,Papunesia,0.25,Safe
+fre,French,Indo-European,Romance,Eurasia,0.25,Safe
+fri,Frisian,Indo-European,Germanic,Eurasia,0.25,Safe
+frw,Frisian (Western),Indo-European,Germanic,Eurasia,0.25,Safe
+fsl,Finnish Sign Language,other,Sign Languages,Eurasia,0.25,Safe
+fua,Fula (Cameroonian),Niger-Congo,Northern Atlantic,Africa,0.15,Safe
+fue,Futuna (East),Austronesian,Oceanic,Papunesia,0.25,Safe
+ful,Fulniô,Yatê,Yatê,South America,0.6,Endangered
+fum,Fulfulde (Maasina),Niger-Congo,Northern Atlantic,Africa,0.25,Safe
+fur,Fur,Fur,Fur,Africa,0.55,Endangered
+fus,Fula (Senegal),Niger-Congo,Northern Atlantic,Africa,0.25,Safe
+fut,Futuna-Aniwa,Austronesian,Oceanic,Papunesia,0.15,Safe
+fuz,Fuzhou,Sino-Tibetan,Chinese,Eurasia,0.45000000000000007,Vulnerable
+fye,Fyem,Niger-Congo,Platoid,Africa,0.3,Vulnerable
+ga,Gã,Niger-Congo,Kwa,Africa,0.5,Vulnerable
+gaa,Gaagudju,Gaagudju,Gaagudju,Australia,0.5,Vulnerable
+gad,Gade,Niger-Congo,Nupoid,Africa,0.65,Endangered
+gae,Gaelic (Scots),Indo-European,Celtic,Eurasia,0.25,Safe
+gag,Gagauz,Altaic,Turkic,Eurasia,0.25,Safe
+gah,Gahuku,Trans-New Guinea,Eastern Highlands,Papunesia,0.15,Safe
+gal,Galo,Sino-Tibetan,Tani,Eurasia,0.15,Safe
+gam,Gamo,Afro-Asiatic,North Omotic,Africa,0.15,Safe
+gan,Great Andamanese,Great Andamanese,Great Andamanese,Eurasia,0.25,Safe
+gap,Gapapaiwa,Austronesian,Oceanic,Papunesia,0.15,Safe
+gar,Garo,Sino-Tibetan,Bodo-Garo,Eurasia,0.15,Safe
+gau,German (Upper Austrian),Indo-European,Germanic,Eurasia,0.25,Safe
+gav,Gavião,Tupian,Monde,South America,0.5,Vulnerable
+gay,Gayo,Austronesian,Northwest Sumatra-Barrier Islands,Papunesia,0.25,Safe
+gba,German (Bavarian),Indo-European,Germanic,Eurasia,0.25,Safe
+gbb,Gbeya Bossangoa,Niger-Congo,Gbaya-Manza-Ngbaka,Africa,0.8,Severely Endangered
+gbc,Guinea Bissau Crioulo,other,Creoles and Pidgins,Africa,0.25,Safe
+gbe,German (Bern),Indo-European,Germanic,Eurasia,0.25,Safe
+gbk,Gbaya Kara,Niger-Congo,Gbaya-Manza-Ngbaka,Africa,0.55,Endangered
+gbl,German (Berlin),Indo-European,Germanic,Eurasia,0.25,Safe
+gcy,Greek (Cypriot),Indo-European,Greek,Eurasia,0.65,Endangered
+gdb,Gutob,Austro-Asiatic,Munda,Eurasia,0.25,Safe
+gdf,Guduf,Afro-Asiatic,Biu-Mandara,Africa,0.25,Safe
+gdi,Godié,Niger-Congo,Kru,Africa,0.25,Safe
+gdk,Gadaba (Kondekor),Dravidian,Central Dravidian,Eurasia,0.65,Endangered
+gdl,Guadeloupe Creole,other,Creoles and Pidgins,North America,0.1,Safe
+gdr,Gidar,Afro-Asiatic,Biu-Mandara,Africa,0.25,Safe
+gds,Gadsup,Trans-New Guinea,Eastern Highlands,Papunesia,0.25,Safe
+gel,Gela,Austronesian,Oceanic,Papunesia,0.25,Safe
+geo,Georgian,Kartvelian,Kartvelian,Eurasia,0.7000000000000001,Endangered
+ger,German,Indo-European,Germanic,Eurasia,0.35,Vulnerable
+gfr,Guianese French Creole,other,Creoles and Pidgins,South America,0.1,Safe
+ggd,Gugadj,Pama-Nyungan,Northern Pama-Nyungan,Australia,0.1,Safe
+ggu,Gureng Gureng,Pama-Nyungan,Southeastern Pama-Nyungan,Australia,0.1,Safe
+gha,German (Hannover),Indo-European,Germanic,Eurasia,0.25,Safe
+ghb,Guahibo,Guahiban,Guahiban,South America,0.1,Safe
+gho,Ghotuo,Niger-Congo,Edoid,Africa,0.25,Safe
+ghr,Bunan,Sino-Tibetan,Bodic,Eurasia,0.15,Safe
+gid,Gidabal,Pama-Nyungan,Southeastern Pama-Nyungan,Australia,0.1,Safe
+gil,Gilaki,Indo-European,Iranian,Eurasia,0.25,Safe
+gim,Gimira,Afro-Asiatic,North Omotic,Africa,0.15,Safe
+gir,Gula Iro,Niger-Congo,Adamawa,Africa,0.25,Safe
+git,Gitksan,Penutian,Tsimshianic,North America,0.5,Vulnerable
+giz,Giziga,Afro-Asiatic,Biu-Mandara,Africa,0.25,Safe
+gji,Gurindji,Pama-Nyungan,Western Pama-Nyungan,Australia,0.1,Safe
+gjj,Guajajara,Tupian,Tupi-Guaraní,South America,0.1,Safe
+gku,Gününa Küne,Chon,Puelche,South America,0.5,Vulnerable
+gla,Gelao,Tai-Kadai,Kadai,Eurasia,0.9,Severely Endangered
+glc,Galician,Indo-European,Romance,Eurasia,0.25,Safe
+gll,Galela,West Papuan,North Halmaheran,Papunesia,0.25,Safe
+gln,Golin,Trans-New Guinea,Chimbu,Papunesia,0.15,Safe
+glp,Gaalpu,Pama-Nyungan,Western Pama-Nyungan,Australia,0.1,Safe
+gma,German (Mansfeldisch),Indo-European,Germanic,Eurasia,0.25,Safe
+gmb,Guambiano,Barbacoan,Barbacoan,South America,0.5,Vulnerable
+gml,Gamilaraay,Pama-Nyungan,Southeastern Pama-Nyungan,Australia,0.1,Safe
+gmt,Gumatj,Pama-Nyungan,Western Pama-Nyungan,Australia,0.1,Safe
+gmw,Gumawana,Austronesian,Oceanic,Papunesia,0.15,Safe
+gmz,Gumuz,Gumuz,Gumuz,Africa,0.55,Endangered
+gna,Guana,Mascoian,Mascoian,South America,0.5,Vulnerable
+gnb,Gunbalang,Gunwinyguan,Gunwinygic,Australia,0.4,Vulnerable
+gnd,Ga'anda,Afro-Asiatic,Biu-Mandara,Africa,0.25,Safe
+gnn,Gunin,Worrorran,Worrorran,Australia,0.5,Vulnerable
+gno,Guanano,Tucanoan,Tucanoan,South America,0.1,Safe
+gny,Gunya,Pama-Nyungan,Northern Pama-Nyungan,Australia,0.1,Safe
+goa,Goajiro,Arawakan,Caribbean Arawakan,South America,0.5,Vulnerable
+god,Godoberi,Nakh-Daghestanian,Avar-Andic-Tsezic,Eurasia,0.25,Safe
+goe,Goemai,Afro-Asiatic,West Chadic,Africa,0.15,Safe
+gog,Gogodala,Gogodala-Suki,Gogodala,Papunesia,0.55,Endangered
+goj,Gojri,Indo-European,Indic,Eurasia,0.25,Safe
+gok,Gokana,Niger-Congo,Cross River,Africa,0.15,Safe
+gol,Gola,Niger-Congo,Mel,Africa,0.25,Safe
+gon,Gondi,Dravidian,South-Central Dravidian,Eurasia,0.15,Safe
+goo,Gooniyandi,Bunuban,Bunuban,Australia,0.5,Vulnerable
+gor,Gorowa,Afro-Asiatic,Southern Cushitic,Africa,0.25,Safe
+gos,German (Ostschweiz),Indo-European,Germanic,Eurasia,0.25,Safe
+gpz,German (Appenzell),Indo-European,Germanic,Eurasia,0.25,Safe
+grb,Grebo,Niger-Congo,Kru,Africa,0.35,Vulnerable
+gre,Greenlandic (East),Eskimo-Aleut,Eskimo,Eurasia,0.25,Safe
+grf,Garífuna,Arawakan,Caribbean Arawakan,North America,0.5,Vulnerable
+grg,Gurr-goni,Mangrida,Burarran,Australia,0.5,Vulnerable
+grj,Guarijío,Uto-Aztecan,Tarahumaran,North America,0.5,Vulnerable
+grk,Greek (Modern),Indo-European,Greek,Eurasia,0.65,Endangered
+grm,Gurma,Niger-Congo,Gur,Africa,0.25,Safe
+grn,Gurenne,Niger-Congo,Gur,Africa,0.25,Safe
+gro,Guro,Mande,Eastern Mande,Africa,0.25,Safe
+grp,German (Ripuarian),Indo-European,Germanic,Eurasia,0.25,Safe
+grr,Garrwa,Garrwan,Garrwan,Australia,0.5,Vulnerable
+grs,Garus,Trans-New Guinea,Madang,Papunesia,0.25,Safe
+grt,Gorontalo,Austronesian,Greater Central Philippine,Papunesia,0.25,Safe
+grw,Greenlandic (West),Eskimo-Aleut,Eskimo,Eurasia,0.15,Safe
+gsl,Greek Sign Language,other,Sign Languages,Eurasia,0.25,Safe
+gso,Greenlandic (South),Eskimo-Aleut,Eskimo,Eurasia,0.25,Safe
+gtg,German (Thurgau),Indo-European,Germanic,Eurasia,0.25,Safe
+gth,German (Thuringian),Indo-European,Germanic,Eurasia,0.25,Safe
+gti,German (Timisoara),Indo-European,Germanic,Eurasia,0.25,Safe
+gto,Guató,Guató,Guató,South America,0.5,Vulnerable
+gua,Guaraní,Tupian,Tupi-Guaraní,South America,0.0,
+gud,Gude,Afro-Asiatic,Biu-Mandara,Africa,0.25,Safe
+gue,Guere,Niger-Congo,Kru,Africa,0.25,Safe
+guf,Gupapuyngu,Pama-Nyungan,Western Pama-Nyungan,Australia,0.1,Safe
+gug,Gugada,Pama-Nyungan,Western Pama-Nyungan,Australia,0.0,
+guh,Guhu-Samane,Trans-New Guinea,Binanderean,Papunesia,0.15,Safe
+guj,Gujarati,Indo-European,Indic,Eurasia,0.15,Safe
+gul,Gula (in Central African Republic),Central Sudanic,Bongo-Bagirmi,Africa,0.15,Safe
+gum,Gumbaynggir,Pama-Nyungan,Southeastern Pama-Nyungan,Australia,0.1,Safe
+gun,Gunu,Niger-Congo,Bantoid,Africa,0.25,Safe
+guq,Guaque,Cariban,Cariban,South America,0.1,Safe
+gur,Gurung,Sino-Tibetan,Bodic,Eurasia,0.15,Safe
+gus,Gusii,Niger-Congo,Bantoid,Africa,0.25,Safe
+gut,Gurma (Togo),Niger-Congo,Gur,Africa,0.25,Safe
+guu,Guugu Yimidhirr,Pama-Nyungan,Northern Pama-Nyungan,Australia,0.0,
+guw,Gungbe,Niger-Congo,Kwa,Africa,0.15,Safe
+gvi,German (Viennese),Indo-European,Germanic,Eurasia,0.25,Safe
+gwa,Gwari,Niger-Congo,Nupoid,Africa,0.75,Endangered
+gwe,German (Westphalian),Indo-European,Germanic,Eurasia,0.25,Safe
+gwo,Gworok,Niger-Congo,Platoid,Africa,0.15,Safe
+gyb,Guayabero,Guahiban,Guahiban,South America,0.1,Safe
+gyc,Gyarong (Cogtse),Sino-Tibetan,rGyalrong,Eurasia,0.65,Endangered
+gzu,German (Zurich),Indo-European,Germanic,Eurasia,0.25,Safe
+had,Hadza,Hadza,Hadza,Africa,0.8,Severely Endangered
+hai,Haida,Haida,Haida,North America,0.55,Endangered
+hak,Hakka,Sino-Tibetan,Chinese,Eurasia,0.25,Safe
+hal,Halia,Austronesian,Oceanic,Papunesia,0.15,Safe
+ham,Hamtai,Trans-New Guinea,Angan,Papunesia,0.25,Safe
+han,Hani,Sino-Tibetan,Burmese-Lolo,Eurasia,0.25,Safe
+har,Haruai,Piawi,Piawi,Papunesia,0.65,Endangered
+hat,Hatam,West Papuan,Hatam,Papunesia,0.55,Endangered
+hau,Hausa,Afro-Asiatic,West Chadic,Africa,0.3,Vulnerable
+hav,Havasupai,Hokan,Yuman,North America,0.1,Safe
+haw,Hawaiian,Austronesian,Oceanic,Papunesia,0.25,Safe
+hay,Hayu,Sino-Tibetan,Mahakiranti,Eurasia,0.15,Safe
+hba,Hebrew (Modern Ashkenazic),Afro-Asiatic,Semitic,Eurasia,0.25,Safe
+hcr,Haitian Creole,other,Creoles and Pidgins,North America,0.1,Safe
+hdi,Hdi,Afro-Asiatic,Biu-Mandara,Africa,0.25,Safe
+heb,Hebrew (Modern),Afro-Asiatic,Semitic,Eurasia,0.15,Safe
+heh,Hehe,Niger-Congo,Bantoid,Africa,0.15,Safe
+hei,Heiltsuk,Wakashan,Northern Wakashan,North America,0.5,Vulnerable
+hem,Hemba,Niger-Congo,Bantoid,Africa,0.15,Safe
+her,Herero,Niger-Congo,Bantoid,Africa,0.25,Safe
+hhu,Hanga Hundi,Sepik,Middle Sepik,Papunesia,0.15,Safe
+hia,Hianacoto,Cariban,Cariban,South America,0.1,Safe
+hid,Hidatsa,Siouan,Core Siouan,North America,0.0,
+hil,Hiligaynon,Austronesian,Greater Central Philippine,Papunesia,0.25,Safe
+hin,Hindi,Indo-European,Indic,Eurasia,0.3,Vulnerable
+hix,Hixkaryana,Cariban,Cariban,South America,0.1,Safe
+hks,Hong Kong Sign Language,other,Sign Languages,Eurasia,0.25,Safe
+hlb,Halbi,Indo-European,Indic,Eurasia,0.25,Safe
+hli,Halkomelem (Island),Salishan,Central Salish,North America,0.1,Safe
+hln,Halang,Austro-Asiatic,Bahnaric,Eurasia,0.25,Safe
+hlp,Hualapai,Hokan,Yuman,North America,0.0,
+hlu,Halkomelem (Upriver),Salishan,Central Salish,North America,0.1,Safe
+hma,Hmar,Sino-Tibetan,Kuki-Chin,Eurasia,0.25,Safe
+hmb,Huambisa,Jivaroan,Jivaroan,South America,0.5,Vulnerable
+hmd,Hmong Daw,Hmong-Mien,Hmong-Mien,Eurasia,0.25,Safe
+hmi,Huitoto (Minica),Huitotoan,Huitoto,South America,0.0,
+hmo,Hmong Njua,Hmong-Mien,Hmong-Mien,Eurasia,0.4,Vulnerable
+hmr,Hamer,Afro-Asiatic,South Omotic,Africa,0.65,Endangered
+hmu,Huitoto (Muinane),Huitotoan,Huitoto,South America,0.1,Safe
+hna,Mina,Afro-Asiatic,Biu-Mandara,Africa,0.15,Safe
+hnd,Hunde,Niger-Congo,Bantoid,Africa,0.15,Safe
+hnk,Hinuq,Nakh-Daghestanian,Avar-Andic-Tsezic,Eurasia,0.25,Safe
+hnn,Hanunóo,Austronesian,Greater Central Philippine,Papunesia,0.25,Safe
+hno,Haida (Northern),Haida,Haida,North America,0.5,Vulnerable
+ho,Ho,Austro-Asiatic,Munda,Eurasia,0.25,Safe
+hoa,Hoava,Austronesian,Oceanic,Papunesia,0.25,Safe
+hok,Hokkien,Sino-Tibetan,Chinese,Eurasia,0.25,Safe
+hol,Holoholo,Niger-Congo,Bantoid,Africa,0.15,Safe
+hop,Hopi,Uto-Aztecan,Hopi,North America,0.4,Vulnerable
+hpd,Hup,Nadahup,Nadahup,South America,0.4,Vulnerable
+hre,Hre,Austro-Asiatic,Bahnaric,Eurasia,0.25,Safe
+hrr,Harari,Afro-Asiatic,Semitic,Africa,0.25,Safe
+hrs,Harsusi,Afro-Asiatic,Semitic,Eurasia,0.25,Safe
+hsl,Haisla,Wakashan,Northern Wakashan,North America,0.5,Vulnerable
+htc,Huastec,Mayan,Mayan,North America,0.0,
+htt,Huitoto,Huitotoan,Huitoto,South America,0.1,Safe
+hua,Hua,Trans-New Guinea,Eastern Highlands,Papunesia,0.15,Safe
+huc,=|Hoan,Kxa,=|Hoan,Africa,0.55,Endangered
+hui,Huichol,Uto-Aztecan,Corachol,North America,0.4,Vulnerable
+hum,Huitoto (Murui),Huitotoan,Huitoto,South America,0.0,
+hun,Hungarian,Uralic,Ugric,Eurasia,0.9,Severely Endangered
+hup,Hupa,Na-Dene,Athapaskan,North America,0.25,Safe
+hve,Huave (San Mateo del Mar),Huavean,Huavean,North America,0.4,Vulnerable
+hwc,Hawaiian Creole,other,Creoles and Pidgins,North America,0.1,Safe
+hwr,Hawrami,Indo-European,Iranian,Eurasia,0.25,Safe
+hya,Haya,Niger-Congo,Bantoid,Africa,0.15,Safe
+hyo,Hyow,Sino-Tibetan,Kuki-Chin,Eurasia,0.25,Safe
+hzb,Hunzib,Nakh-Daghestanian,Avar-Andic-Tsezic,Eurasia,0.4,Vulnerable
+iaa,Iaai,Austronesian,Oceanic,Papunesia,0.4,Vulnerable
+iat,Iatmul,Sepik,Middle Sepik,Papunesia,0.15,Safe
+iau,Iau,Lakes Plain,Lakes Plain,Papunesia,0.25,Safe
+iba,Iban,Austronesian,Malayo-Sumbawan,Papunesia,0.15,Safe
+ibi,Ibibio,Niger-Congo,Cross River,Africa,0.25,Safe
+ibn,Ibanag,Austronesian,Northern Luzon,Papunesia,0.25,Safe
+ice,Icelandic,Indo-European,Germanic,Eurasia,0.15,Safe
+ics,Icelandic Sign Language,other,Sign Languages,Eurasia,0.25,Safe
+idn,Iduna,Austronesian,Oceanic,Papunesia,0.15,Safe
+ido,Idoma,Niger-Congo,Idomoid,Africa,0.65,Endangered
+idu,Idu,Sino-Tibetan,Digaroan,Eurasia,0.65,Endangered
+ifi,Italian (Fiorentino),Indo-European,Romance,Eurasia,0.25,Safe
+ifm,Ifumu,Niger-Congo,Bantoid,Africa,0.15,Safe
+ifu,Ifugao (Batad),Austronesian,Northern Luzon,Papunesia,0.25,Safe
+iga,Inga,Quechuan,Quechuan,South America,0.1,Safe
+igb,Igbo,Niger-Congo,Igboid,Africa,0.8,Severely Endangered
+ige,Igede,Niger-Congo,Idomoid,Africa,0.55,Endangered
+ign,Ignaciano,Arawakan,Bolivia-Parana,South America,0.5,Vulnerable
+igs,Ingessana,Eastern Sudanic,Eastern Jebel,Africa,0.55,Endangered
+iha,Iha,West Bomberai,West Bomberai,Papunesia,0.55,Endangered
+iir,Indonesian (Papuan),Austronesian,Malayo-Sumbawan,Papunesia,0.25,Safe
+ijo,Ijo (Kolokuma),Ijoid,Ijoid,Africa,0.65,Endangered
+ik,Ik,Eastern Sudanic,Kuliak,Africa,0.9,Severely Endangered
+ika,Ika,Chibchan,Arhuacic,South America,0.5,Vulnerable
+ila,Ila,Niger-Congo,Bantoid,Africa,0.15,Safe
+ill,Illinois,Algic,Algonquian,North America,0.1,Safe
+ilo,Ilocano,Austronesian,Northern Luzon,Papunesia,0.25,Safe
+imo,Imonda,Border,Border,Papunesia,0.35,Vulnerable
+ina,Inanwatan,Marind,South Bird's Head,Papunesia,0.65,Endangered
+ind,Indonesian,Austronesian,Malayo-Sumbawan,Papunesia,0.15,Safe
+ing,Ingush,Nakh-Daghestanian,Nakh,Eurasia,0.8,Severely Endangered
+inj,Indonesian (Jakarta),Austronesian,Malayo-Sumbawan,Papunesia,0.25,Safe
+inn,Innamincka,Pama-Nyungan,Central Pama-Nyungan,Australia,0.0,
+inr,Inuktitut (Rankin Inlet),Eskimo-Aleut,Eskimo,North America,0.1,Safe
+ins,Inuktitut (Salluit),Eskimo-Aleut,Eskimo,North America,0.1,Safe
+inu,Iñupiaq,Eskimo-Aleut,Eskimo,North America,0.1,Safe
+ipi,Indo-Pakistani Sign Language (Indian dialects),other,Sign Languages,Eurasia,0.25,Safe
+ipk,Indo-Pakistani Sign Language (Karachi dialect),other,Sign Languages,Eurasia,0.25,Safe
+iql,Inuktitut (Quebec-Labrador),Eskimo-Aleut,Eskimo,North America,0.1,Safe
+iqu,Iquito,Zaparoan,Zaparoan,South America,0.4,Vulnerable
+ird,Irish (Donegal),Indo-European,Celtic,Eurasia,0.4,Vulnerable
+iri,Irish,Indo-European,Celtic,Eurasia,0.25,Safe
+irm,Irish (Munster),Indo-European,Celtic,Eurasia,0.25,Safe
+irq,Iraqw,Afro-Asiatic,Southern Cushitic,Africa,0.3,Vulnerable
+irr,Irarutu,Austronesian,South Halmahera - West New Guinea,Papunesia,0.25,Safe
+irs,Irish Sign Language,other,Sign Languages,Eurasia,0.25,Safe
+irx,Iranxe,Iranxe,Iranxe,South America,0.4,Vulnerable
+isa,I'saka,Skou,Krisa,Papunesia,0.55,Endangered
+ise,Isekiri,Niger-Congo,Defoid,Africa,0.65,Endangered
+ish,Ishkashmi,Indo-European,Iranian,Eurasia,0.25,Safe
+isi,Isirawa,Kwerba,Kwerba,Papunesia,0.55,Endangered
+isl,International Sign,other,Sign Languages,North America,0.1,Safe
+isn,Isnag,Austronesian,Northern Luzon,Papunesia,0.25,Safe
+iso,Isoko,Niger-Congo,Edoid,Africa,0.5,Vulnerable
+iss,Israeli Sign Language,other,Sign Languages,Eurasia,0.25,Safe
+ita,Italian,Indo-European,Romance,Eurasia,0.15,Safe
+itb,Italian (Bologna),Indo-European,Romance,Eurasia,0.25,Safe
+ite,Itelmen,Chukotko-Kamchatkan,Southern Chukotko-Kamchatkan,Eurasia,0.7000000000000001,Endangered
+itg,Italian (Genoa),Indo-European,Romance,Eurasia,0.25,Safe
+itn,Italian (Napolitanian),Indo-European,Romance,Eurasia,0.25,Safe
+ito,Itonama,Itonama,Itonama,South America,0.4,Vulnerable
+itu,Italian (Turinese),Indo-European,Romance,Eurasia,0.25,Safe
+itw,Itawis,Austronesian,Northern Luzon,Papunesia,0.25,Safe
+itz,Itzaj,Mayan,Mayan,North America,0.1,Safe
+iva,Ivatan,Austronesian,Batanic,Papunesia,0.65,Endangered
+ivs,Ivatan (Southern),Austronesian,Batanic,Papunesia,0.65,Endangered
+iwa,Iwaidja,Iwaidjan,Iwaidjan,Australia,0.4,Vulnerable
+iwm,Iwam,Sepik,Upper Sepik,Papunesia,0.55,Endangered
+ixc,Ixcatec,Oto-Manguean,Popolocan,North America,0.1,Safe
+ixi,Ixil,Mayan,Mayan,North America,0.1,Safe
+izh,Izhor,Uralic,Finnic,Eurasia,0.25,Safe
+izi,Izi,Niger-Congo,Igboid,Africa,0.55,Endangered
+jab,Jabêm,Austronesian,Oceanic,Papunesia,0.15,Safe
+jad,Jad,Sino-Tibetan,Bodic,Eurasia,0.15,Safe
+jah,Jahai,Austro-Asiatic,Aslian,Eurasia,0.25,Safe
+jak,Jakaltek,Mayan,Mayan,North America,0.25,Safe
+jam,Jaminjung,Mirndi,Jaminjungan,Australia,0.5,Vulnerable
+jaq,Jaqaru,Aymaran,Aymaran,South America,0.65,Endangered
+jar,Jarawa (in Nigeria),Niger-Congo,Bantoid,Africa,0.15,Safe
+jav,Javanese,Austronesian,Javanese,Papunesia,0.75,Endangered
+jbt,Jabutí,Jabutí,Jabutí,South America,0.4,Vulnerable
+jcr,Jamaican Creole,other,Creoles and Pidgins,North America,0.1,Safe
+jeb,Jebero,Cahuapanan,Cahuapanan,South America,0.5,Vulnerable
+jeh,Jeh,Austro-Asiatic,Bahnaric,Eurasia,0.5,Vulnerable
+jel,Jeli,Mande,Western Mande,Africa,0.25,Safe
+jem,Jemez,Kiowa-Tanoan,Kiowa-Tanoan,North America,0.1,Safe
+jia,Jiarong,Sino-Tibetan,rGyalrong,Eurasia,0.65,Endangered
+jib,Jibbali,Afro-Asiatic,Semitic,Eurasia,0.25,Safe
+jin,Jino,Sino-Tibetan,Burmese-Lolo,Eurasia,0.15,Safe
+jiv,Jivaro,Jivaroan,Jivaroan,South America,0.4,Vulnerable
+jlu,Luwo,Eastern Sudanic,Nilotic,Africa,0.25,Safe
+jmm,Jamamadi,Arauan,Arauan,South America,0.1,Safe
+jmo,Jur Mödö,Central Sudanic,Bongo-Bagirmi,Africa,0.15,Safe
+jms,Jamsay,Dogon,Dogon,Africa,0.55,Endangered
+jng,Jingpho,Sino-Tibetan,Jingpho,Eurasia,0.65,Endangered
+joh,Johari,Sino-Tibetan,Bodic,,0.0,
+jom,Jomang,Kordofanian,Talodi,Africa,0.75,Endangered
+jpn,Japanese,Japanese,Japanese,Eurasia,0.55,Endangered
+jpr,Japreria,Cariban,Cariban,South America,0.1,Safe
+jrn,Juruna,Tupian,Tupi-Guaraní,South America,0.1,Safe
+jrw,Jarawa (in Andamans),South Andamanese,South Andamanese,Eurasia,0.55,Endangered
+jua,Juat,Pama-Nyungan,Western Pama-Nyungan,,0.1,Safe
+jug,Jugli,Sino-Tibetan,Northern Naga,Eurasia,0.25,Safe
+juh,Ju|'hoan,Kxa,Ju-Kung,Africa,0.8,Severely Endangered
+juk,Jukun,Niger-Congo,Platoid,Africa,0.15,Safe
+jum,Júma,Tupian,Tupi-Guaraní,South America,0.1,Safe
+jun,Juang,Austro-Asiatic,Munda,Eurasia,0.25,Safe
+jur,Jurchen,Altaic,Tungusic,Eurasia,0.25,Safe
+jva,Karajá,Macro-Ge,Karajá,South America,0.4,Vulnerable
+jwr,Jarawara,Arauan,Arauan,South America,0.1,Safe
+kaa,Karó (Arára),Tupian,Ramarama,South America,0.4,Vulnerable
+kab,Kabardian,Northwest Caucasian,Northwest Caucasian,Eurasia,0.3,Vulnerable
+kac,Kachari,Sino-Tibetan,Bodo-Garo,Eurasia,0.15,Safe
+kad,Kadugli,Kadu,Kadugli,Africa,0.65,Endangered
+kae,Kaki Ae,Eleman,Tate,Papunesia,0.55,Endangered
+kag,Komering,Austronesian,Lampungic,Papunesia,0.65,Endangered
+kai,Kaian,Lower Sepik-Ramu,Lower Ramu,Papunesia,0.65,Endangered
+kaj,Kaure,Kaure,Kaure,Papunesia,0.65,Endangered
+kak,Kamano-Kafe,Trans-New Guinea,Eastern Highlands,Papunesia,0.25,Safe
+kal,Kalami,Indo-European,Indic,Eurasia,0.4,Vulnerable
+kam,Kambera,Austronesian,Central Malayo-Polynesian,Papunesia,0.25,Safe
+kan,Kana,Niger-Congo,Cross River,Africa,0.15,Safe
+kao,Karao,Austronesian,Northern Luzon,Papunesia,0.25,Safe
+kap,Kela (Apoze),Austronesian,Oceanic,Papunesia,0.25,Safe
+kaq,Kaurna,Pama-Nyungan,Central Pama-Nyungan,Australia,0.1,Safe
+kar,Kara (in Central African Republic),Central Sudanic,Bongo-Bagirmi,Africa,0.15,Safe
+kas,Kashmiri,Indo-European,Indic,Eurasia,0.4,Vulnerable
+kat,Kâte,Trans-New Guinea,Finisterre-Huon,Papunesia,0.25,Safe
+kau,Kaulong,Austronesian,Oceanic,Papunesia,0.15,Safe
+kaw,Kaiwá,Tupian,Tupi-Guaraní,South America,0.1,Safe
+kay,Kayardild,Tangkic,Tangkic,Australia,0.5,Vulnerable
+kaz,Kazakh,Altaic,Turkic,Eurasia,0.25,Safe
+kba,Kamba,Niger-Congo,Bantoid,Africa,0.15,Safe
+kbi,Kabui,Sino-Tibetan,Kuki-Chin,Eurasia,0.25,Safe
+kbl,Kabyle,Afro-Asiatic,Berber,Africa,0.25,Safe
+kbo,Kambot,Lower Sepik-Ramu,Botin,Papunesia,0.55,Endangered
+kbr,Kayan (Baram),Austronesian,North Borneo,Papunesia,0.25,Safe
+kbt,Kabatei,Indo-European,Iranian,Eurasia,0.25,Safe
+kbu,Kanembu,Saharan,Western Saharan,Africa,0.55,Endangered
+kbw,Karen (Bwe),Sino-Tibetan,Karen,Eurasia,0.15,Safe
+kby,Kabiyé,Niger-Congo,Gur,Africa,0.15,Safe
+kch,Koyra Chiini,Songhay,Songhay,Africa,0.55,Endangered
+kda,Konda,Dravidian,South-Central Dravidian,Eurasia,0.25,Safe
+kdg,Karipuna do Guapore,Panoan,Panoan,South America,0.1,Safe
+kdw,Kadiwéu,Guaicuruan,Kadiwéu,South America,0.4,Vulnerable
+kdz,Kadazan,Austronesian,North Borneo,Papunesia,0.25,Safe
+kea,Kanjobal (Eastern),Mayan,Mayan,North America,0.1,Safe
+ked,Kedang,Austronesian,Central Malayo-Polynesian,Papunesia,0.25,Safe
+kef,Kefa,Afro-Asiatic,South Omotic,Africa,0.65,Endangered
+kei,Kei,Austronesian,Central Malayo-Polynesian,Papunesia,0.25,Safe
+kek,K'ekchí,Mayan,Mayan,North America,0.1,Safe
+kel,Kele,Austronesian,Oceanic,Papunesia,0.15,Safe
+kem,Kemant,Afro-Asiatic,Central Cushitic,Africa,0.55,Endangered
+ken,Kenga,Central Sudanic,Bongo-Bagirmi,Africa,0.15,Safe
+keo,Keo,Austronesian,Central Malayo-Polynesian,Papunesia,0.25,Safe
+ker,Kera,Afro-Asiatic,East Chadic,Africa,0.25,Safe
+ket,Ket,Yeniseian,Yeniseian,Eurasia,0.65,Endangered
+keu,Kenyah (Uma' Lung),Austronesian,North Borneo,,0.1,Safe
+kew,Kewa,Trans-New Guinea,Engan,Papunesia,0.55,Endangered
+kfc,Kriol (Fitzroy Crossing),other,Creoles and Pidgins,,0.1,Safe
+kfe,Koromfe,Niger-Congo,Gur,Africa,0.25,Safe
+kfy,Kirghiz (Fu-Yu),Altaic,Turkic,Eurasia,0.25,Safe
+kga,Kinga,Niger-Congo,Bantoid,Africa,0.15,Safe
+kgi,Konyagi,Niger-Congo,Northern Atlantic,Africa,0.4,Vulnerable
+kgl,Umbu Ungu,Trans-New Guinea,Chimbu,Papunesia,0.25,Safe
+kgm,Kagoma,Niger-Congo,Platoid,Africa,0.25,Safe
+kgr,Kagulu,Niger-Congo,Bantoid,Africa,0.25,Safe
+kgt,Kangiryuarmiut,Eskimo-Aleut,Eskimo,North America,0.1,Safe
+kgu,Kalkatungu,Pama-Nyungan,Northern Pama-Nyungan,Australia,0.0,
+kgy,Kyirong,Sino-Tibetan,Bodic,Eurasia,0.25,Safe
+kgz,Kirghiz,Altaic,Turkic,Eurasia,0.35,Vulnerable
+kha,Khalkha,Altaic,Mongolic,Eurasia,0.25,Safe
+khd,Kham (Dege),Sino-Tibetan,Bodic,Eurasia,0.15,Safe
+khg,Khaling,Sino-Tibetan,Mahakiranti,Eurasia,0.15,Safe
+khi,Khinalug,Nakh-Daghestanian,Lezgic,Eurasia,0.25,Safe
+khk,Khakas,Altaic,Turkic,Eurasia,0.25,Safe
+khl,Khalaj,Altaic,Turkic,Eurasia,0.15,Safe
+khm,Khmer,Austro-Asiatic,Khmer,Eurasia,0.65,Endangered
+khn,Khün,Tai-Kadai,Kam-Tai,Eurasia,0.15,Safe
+kho,Khoekhoe,Khoe-Kwadi,Khoe-Kwadi,Africa,0.4,Vulnerable
+khr,Kharia,Austro-Asiatic,Munda,Eurasia,0.4,Vulnerable
+khs,Khasi,Austro-Asiatic,Khasian,Eurasia,0.55,Endangered
+khu,Khumi,Sino-Tibetan,Kuki-Chin,Eurasia,0.25,Safe
+khv, Khwarshi,Nakh-Daghestanian,Avar-Andic-Tsezic,Eurasia,0.25,Safe
+khw,Khowar,Indo-European,Indic,Eurasia,0.15,Safe
+kic,Kickapoo,Algic,Algonquian,North America,0.1,Safe
+kie,Kire,Lower Sepik-Ramu,Mikarew,Papunesia,0.55,Endangered
+kij,Kitja,Jarrakan,Jarrakan,Australia,0.5,Vulnerable
+kik,Kikuyu,Niger-Congo,Bantoid,Africa,0.15,Safe
+kil,Kiluba,Niger-Congo,Bantoid,Africa,0.15,Safe
+kim,Kimaghama,Kolopom,Kolopom,Papunesia,0.55,Endangered
+kin,Kinyarwanda,Niger-Congo,Bantoid,Africa,0.15,Safe
+kio,Kiowa,Kiowa-Tanoan,Kiowa-Tanoan,North America,0.0,
+kiq,Kalmyk (Issyk-Kul),Altaic,Mongolic,Eurasia,0.25,Safe
+kir,Kirma,Niger-Congo,Gur,Africa,0.15,Safe
+kis,Kisi,Niger-Congo,Mel,Africa,0.25,Safe
+kit,Kitsai,Caddoan,Caddoan,North America,0.1,Safe
+kiu,Kui (in Indonesia),Timor-Alor-Pantar,Greater Alor,Papunesia,0.65,Endangered
+kiw, Kiwai (Southern),Kiwaian,Kiwaian,Papunesia,0.55,Endangered
+kje,Koreguaje,Tucanoan,Tucanoan,South America,0.1,Safe
+kji,Kurmanji,Indo-European,Iranian,Eurasia,0.25,Safe
+kjn,Kunjen,Pama-Nyungan,Northern Pama-Nyungan,Australia,0.1,Safe
+kjo,Konjo,Austronesian,South Sulawesi,Papunesia,0.25,Safe
+kjr,Koorete,Afro-Asiatic,North Omotic,Africa,0.25,Safe
+kkb,Konkomba,Niger-Congo,Gur,Africa,0.25,Safe
+kkl,Kata Kolok,other,Sign Languages,Papunesia,0.25,Safe
+kkn,Konkani,Indo-European,Indic,Eurasia,0.35,Vulnerable
+kko,Koranko,Mande,Western Mande,Africa,0.25,Safe
+kkp,Karakalpak,Altaic,Turkic,Eurasia,0.15,Safe
+kkq,Kuikúro,Cariban,Cariban,South America,0.1,Safe
+kkr,Kirikiri,Lakes Plain,Lakes Plain,Papunesia,0.25,Safe
+kkt,Kokota,Austronesian,Oceanic,Papunesia,0.25,Safe
+kku,Korku,Austro-Asiatic,Munda,Eurasia,0.15,Safe
+kkv,Lusi,Austronesian,Oceanic,Papunesia,0.15,Safe
+kkw,Karankawa,Karankawa,Karankawa,North America,0.5,Vulnerable
+kky,Kankanay,Austronesian,Northern Luzon,Papunesia,0.25,Safe
+kkz,Kokni,Indo-European,Indic,Eurasia,0.25,Safe
+kla,Klao,Niger-Congo,Kru,Africa,0.35,Vulnerable
+klb,Kilba,Afro-Asiatic,Biu-Mandara,Africa,0.25,Safe
+klg,Kulung,Sino-Tibetan,Mahakiranti,Eurasia,0.25,Safe
+klh,Kalasha,Indo-European,Indic,Eurasia,0.25,Safe
+kli,Kaili,Austronesian,Celebic,Papunesia,0.25,Safe
+klk,Koh (Lakka),Niger-Congo,Adamawa,Africa,0.25,Safe
+kll,Kaluli,Bosavi,Bosavi,Papunesia,0.55,Endangered
+klm,Klamath,Penutian,Klamath-Modoc,North America,0.65,Endangered
+kln,Kolana,Timor-Alor-Pantar,Kolana-Tanglapui,Papunesia,0.65,Endangered
+klp,Kalapuya,Kalapuyan,Kalapuyan,North America,0.5,Vulnerable
+klq,Kalam,Trans-New Guinea,Madang,Papunesia,0.25,Safe
+klr,Koluri,Indo-European,Iranian,Eurasia,0.25,Safe
+kls,Kalispel,Salishan,Interior Salish,North America,0.1,Safe
+klt,Kelabit,Austronesian,North Borneo,Papunesia,0.25,Safe
+klv,Kilivila,Austronesian,Oceanic,Papunesia,0.25,Safe
+klw,Kiliwa,Hokan,Yuman,North America,0.0,
+kly,Kala Lagaw Ya,Pama-Nyungan,Northern Pama-Nyungan,Papunesia,0.25,Safe
+klz,Kalanga,Niger-Congo,Bantoid,Africa,0.25,Safe
+kma,Kamaiurá,Tupian,Tupi-Guaraní,South America,0.0,
+kmb,Kombai,Trans-New Guinea,Awju-Dumut,Papunesia,0.15,Safe
+kmh,Kham,Sino-Tibetan,Mahakiranti,Eurasia,0.15,Safe
+kmi,Kami,Niger-Congo,Bantoid,Africa,0.25,Safe
+kmj,Karimojong,Eastern Sudanic,Nilotic,Africa,0.25,Safe
+kmk,Kalmyk,Altaic,Mongolic,Eurasia,0.25,Safe
+kmn,Kuman,Trans-New Guinea,Chimbu,Papunesia,0.15,Safe
+kmo,Koiali (Mountain),Trans-New Guinea,Koiarian,Papunesia,0.15,Safe
+kmp,Kunimaipa,Trans-New Guinea,Goilalan,Papunesia,0.55,Endangered
+kmr,Kamoro,Trans-New Guinea,Asmat-Kamoro,Papunesia,0.55,Endangered
+kms,Kamass,Uralic,Samoyedic,Eurasia,0.15,Safe
+kmt,Kemtuik,Nimboran,Nimboran,Papunesia,0.65,Endangered
+kmu,Khmu',Austro-Asiatic,Palaung-Khmuic,Eurasia,0.25,Safe
+kmw,Kamu,Eastern Daly,Eastern Daly,Australia,0.5,Vulnerable
+kmz,Kamasau,Torricelli,Marienberg,Papunesia,0.55,Endangered
+kna,Karitiâna,Tupian,Arikem,South America,0.5,Vulnerable
+knb,Kanum (Bädi),Morehead and Upper Maro Rivers,Morehead and Upper Maro Rivers,Papunesia,0.55,Endangered
+knc,Kugu Nganhcara,Pama-Nyungan,Northern Pama-Nyungan,Australia,0.1,Safe
+knd,Kannada,Dravidian,Southern Dravidian,Eurasia,0.3,Vulnerable
+kng,Kaingang,Macro-Ge,Ge-Kaingang,South America,0.1,Safe
+kni,Konni,Niger-Congo,Gur,Africa,0.15,Safe
+knk,Kanakuru,Afro-Asiatic,West Chadic,Africa,0.15,Safe
+knm,Kunama,Kunama,Kunama,Africa,0.55,Endangered
+knn,Kinnauri,Sino-Tibetan,Bodic,Eurasia,0.15,Safe
+kno,Kanoê,Kapixana,Kapixana,South America,0.4,Vulnerable
+knp,Kanum (Ngkâlmpw),Morehead and Upper Maro Rivers,Morehead and Upper Maro Rivers,Papunesia,0.65,Endangered
+knq,Kriol (Ngukurr),other,Creoles and Pidgins,Australia,0.1,Safe
+knr,Kanuri,Saharan,Western Saharan,Africa,0.65,Endangered
+knu,Konua,West Bougainville,West Bougainville,Papunesia,0.65,Endangered
+knw,Konkow,Penutian,Maiduan,North America,0.5,Vulnerable
+knz,Kham (Tibetan) (Nangchen),Sino-Tibetan,Bodic,Eurasia,0.15,Safe
+koa,Koasati,Muskogean,Muskogean,North America,0.1,Safe
+kob,Kobon,Trans-New Guinea,Madang,Papunesia,0.25,Safe
+kod,Kodava,Dravidian,Southern Dravidian,Eurasia,0.25,Safe
+koe,Koegu,Eastern Sudanic,Surmic,Africa,0.15,Safe
+koh,Kohumono,Niger-Congo,Cross River,Africa,0.6,Endangered
+koi,Koiari,Trans-New Guinea,Koiarian,Papunesia,0.25,Safe
+kok,Kokborok,Sino-Tibetan,Bodo-Garo,Eurasia,0.15,Safe
+kol,Kolami,Dravidian,Central Dravidian,Eurasia,0.55,Endangered
+kom,Komo,Koman,Koman,Africa,0.75,Endangered
+kon,Kongo,Niger-Congo,Bantoid,Africa,0.15,Safe
+koo,Kola,Austronesian,Central Malayo-Polynesian,Papunesia,0.25,Safe
+kop,Komi-Permyak,Uralic,Permic,Eurasia,0.65,Endangered
+kor,Korean,Korean,Korean,Eurasia,0.65,Endangered
+kos,Kosraean,Austronesian,Oceanic,Papunesia,0.15,Safe
+kot,Kota,Dravidian,Southern Dravidian,Eurasia,0.25,Safe
+kou,Kom,Niger-Congo,Bantoid,Africa,0.25,Safe
+kow,Ko (Winye),Niger-Congo,Gur,Africa,0.25,Safe
+koy,Koya,Dravidian,South-Central Dravidian,Eurasia,0.15,Safe
+kpa,Kpan,Niger-Congo,Platoid,Africa,0.35,Vulnerable
+kpe,Kpelle,Mande,Western Mande,Africa,0.45000000000000007,Vulnerable
+kpm,Kapampangan,Austronesian,Central Luzon,Papunesia,0.65,Endangered
+kpn,Kapingamarangi,Austronesian,Oceanic,Papunesia,0.25,Safe
+kpo,Kposo,Niger-Congo,Kwa,Africa,0.25,Safe
+kpw,Karen (Pwo),Sino-Tibetan,Karen,Eurasia,0.15,Safe
+kqq,Krenak,Macro-Ge,Botocudo,South America,0.4,Vulnerable
+kra,Kara (in Papua New Guinea),Austronesian,Oceanic,Papunesia,0.25,Safe
+krb,Kiribati,Austronesian,Oceanic,Papunesia,0.25,Safe
+krc,Karachay-Balkar,Altaic,Turkic,Eurasia,0.15,Safe
+krd,Kurdish (Central),Indo-European,Iranian,Eurasia,0.4,Vulnerable
+kre,Kresh,Central Sudanic,Kresh,Africa,0.55,Endangered
+krf,Korafe,Trans-New Guinea,Binanderean,Papunesia,0.25,Safe
+krg,Karanga,Niger-Congo,Bantoid,Africa,0.25,Safe
+krh,Krahô,Macro-Ge,Ge-Kaingang,South America,0.0,
+kri,Kipea,Kariri,Kariri,South America,0.5,Vulnerable
+krj,Karadjeri,Pama-Nyungan,Western Pama-Nyungan,Australia,0.1,Safe
+krk,Karok,Karok,Karok,North America,0.5,Vulnerable
+krl,Karelian,Uralic,Finnic,Eurasia,0.25,Safe
+krm,Karaim,Altaic,Turkic,Eurasia,0.25,Safe
+krn,Korana,Khoe-Kwadi,Khoe-Kwadi,Africa,0.25,Safe
+kro,Krongo,Kadu,Kadugli,Africa,0.75,Endangered
+krq,Kerek,Chukotko-Kamchatkan,Northern Chukotko-Kamchatkan,Eurasia,0.65,Endangered
+krr,Kairiru,Austronesian,Oceanic,Papunesia,0.15,Safe
+krt,Karata,Nakh-Daghestanian,Avar-Andic-Tsezic,Eurasia,0.25,Safe
+krw,Korowai,Trans-New Guinea,Awju-Dumut,Papunesia,0.15,Safe
+kry,Koryak,Chukotko-Kamchatkan,Northern Chukotko-Kamchatkan,Eurasia,0.55,Endangered
+krz,Kryz,Nakh-Daghestanian,Lezgic,Eurasia,0.15,Safe
+ksa,Keresan (Santa Ana),Keresan,Keresan,North America,0.5,Vulnerable
+kse,Koyraboro Senni,Songhay,Songhay,Africa,0.55,Endangered
+ksg,Karen (Sgaw),Sino-Tibetan,Karen,Eurasia,0.5,Vulnerable
+ksh,Kashaya,Hokan,Pomoan,North America,0.1,Safe
+ksi,Ksingmul,Austro-Asiatic,Palaung-Khmuic,Eurasia,0.25,Safe
+ksl,Kenyan Sign Language,other,Sign Languages,Africa,0.25,Safe
+ksm,Kasem,Niger-Congo,Gur,Africa,0.25,Safe
+ksn,Kasong,Austro-Asiatic,Pearic,Eurasia,0.55,Endangered
+ksp,Kosop,Niger-Congo,Adamawa,Africa,0.25,Safe
+ksr,Kisar,Austronesian,Central Malayo-Polynesian,Papunesia,0.25,Safe
+kss,Kisi (Southern),Niger-Congo,Mel,Africa,0.35,Vulnerable
+ksu,Kashubian,Indo-European,Slavic,Eurasia,0.25,Safe
+kta,Koita,Trans-New Guinea,Koiarian,Papunesia,0.15,Safe
+ktb,Kituba,other,Creoles and Pidgins,Africa,0.25,Safe
+ktc,Katcha,Kadu,Kadugli,Africa,0.55,Endangered
+kte,Kete,Niger-Congo,Bantoid,Africa,0.15,Safe
+kth,Kutchin,Na-Dene,Athapaskan,North America,0.1,Safe
+kti,"Kati (in West Papua, Indonesia)",Trans-New Guinea,Ok,Papunesia,0.55,Endangered
+ktk,Kotoko,Afro-Asiatic,Biu-Mandara,Africa,0.5,Vulnerable
+ktl,Katla,Kordofanian,Katla-Tima,Africa,0.55,Endangered
+ktn,Ketengban,Trans-New Guinea,Mek,Papunesia,0.65,Endangered
+kto,Kato,Na-Dene,Athapaskan,North America,0.1,Safe
+ktp,Ketapang,Austronesian,Malayo-Sumbawan,Eurasia,0.25,Safe
+ktt,Kott,Yeniseian,Yeniseian,Eurasia,0.65,Endangered
+ktu,Katu,Austro-Asiatic,Katuic,Eurasia,0.65,Endangered
+kty,Khanty,Uralic,Ugric,Eurasia,0.55,Endangered
+ktz,Kati (in Afghanistan),Indo-European,Nuristani,Eurasia,0.65,Endangered
+kua,Kualan,Austronesian,Land Dayak,,0.5,Vulnerable
+kug,Kunming,Sino-Tibetan,Chinese,Eurasia,0.25,Safe
+kui,Kui (in India),Dravidian,South-Central Dravidian,Eurasia,0.25,Safe
+kuk,Kukú,Eastern Sudanic,Nilotic,Africa,0.25,Safe
+kul,Kullo,Afro-Asiatic,North Omotic,Africa,0.25,Safe
+kum,Kumauni,Indo-European,Indic,Eurasia,0.15,Safe
+kun,Kuna,Chibchan,Kuna,South America,0.4,Vulnerable
+kuo,Kuot,Kuot,Kuot,Papunesia,0.65,Endangered
+kuq,Kumyk,Altaic,Turkic,Eurasia,0.25,Safe
+kur,Kurukh,Dravidian,Northern Dravidian,Eurasia,0.65,Endangered
+kus,Kusunda,Kusunda,Kusunda,Eurasia,0.55,Endangered
+kut,Kutenai,Kutenai,Kutenai,North America,0.65,Endangered
+kuu,Kuuku Ya'u,Pama-Nyungan,Northern Pama-Nyungan,Australia,0.1,Safe
+kuv,Kuvi,Dravidian,South-Central Dravidian,Eurasia,0.15,Safe
+kuy,Kutai,Austronesian,Malayo-Sumbawan,Papunesia,0.25,Safe
+kuz,Kulamanen,Austronesian,Greater Central Philippine,Papunesia,0.25,Safe
+kwa,Kwaio,Austronesian,Oceanic,Papunesia,0.15,Safe
+kwb,Kwerba,Kwerba,Kwerba,Papunesia,0.65,Endangered
+kwe,Kanjobal (Western),Mayan,Mayan,North America,0.1,Safe
+kwk,Kwakw'ala,Wakashan,Northern Wakashan,North America,0.65,Endangered
+kwm,Kwami,Afro-Asiatic,West Chadic,Africa,0.25,Safe
+kwn,Kwangali,Niger-Congo,Bantoid,Africa,0.15,Safe
+kwo,Kwoma,Sepik,Middle Sepik,Papunesia,0.25,Safe
+kwr,Kwamera,Austronesian,Oceanic,Papunesia,0.25,Safe
+kws,Kawaiisu,Uto-Aztecan,Numic,North America,0.1,Safe
+kwt,Kwomtari,Kwomtari-Baibai,Kwomtari,Papunesia,0.55,Endangered
+kwy,Iwoyo,Niger-Congo,Bantoid,Africa,0.15,Safe
+kwz,Kwaza,Kwaza,Kwaza,South America,0.5,Vulnerable
+kxo,Kxoe,Khoe-Kwadi,Khoe-Kwadi,Africa,0.25,Safe
+kya,Kuku-Yalanji,Pama-Nyungan,Northern Pama-Nyungan,Australia,0.0,
+kyg,Kenyang,Niger-Congo,Bantoid,Africa,0.25,Safe
+kyk,Kyaka,Trans-New Guinea,Engan,Papunesia,0.55,Endangered
+kyl,Kayah Li (Eastern),Sino-Tibetan,Karen,Eurasia,0.35,Vulnerable
+kym,Krymchak,Altaic,Turkic,Eurasia,0.25,Safe
+kyn,Koyukon,Na-Dene,Athapaskan,North America,0.1,Safe
+kyo,Kanyok,Niger-Congo,Bantoid,Africa,0.25,Safe
+kyp,Kayapó,Macro-Ge,Ge-Kaingang,South America,0.0,
+kyq,Kyuquot,Wakashan,Southern Wakashan,North America,0.5,Vulnerable
+kyr,Karkar-Yuri,Karkar-Yuri,Karkar-Yuri,Papunesia,0.55,Endangered
+kyt,Kaytej,Pama-Nyungan,Central Pama-Nyungan,Australia,0.1,Safe
+kyz,Kayabí,Tupian,Tupi-Guaraní,South America,0.0,
+kzh,Kam (Zhanglu),Tai-Kadai,Kam-Tai,Eurasia,0.45000000000000007,Vulnerable
+kzy,Komi-Zyrian,Uralic,Permic,Eurasia,0.8,Severely Endangered
+laa,Laal,Laal,Laal,Africa,0.55,Endangered
+lab,Labu,Austronesian,Oceanic,Papunesia,0.15,Safe
+lac,Lacandón,Mayan,Mayan,North America,0.1,Safe
+lad,Ladakhi,Sino-Tibetan,Bodic,Eurasia,0.3,Vulnerable
+laf,Lafofa,Kordofanian,Lafofa,Africa,0.65,Endangered
+lag,Lagwan,Afro-Asiatic,Biu-Mandara,Africa,0.15,Safe
+lah,Lahu,Sino-Tibetan,Burmese-Lolo,Eurasia,0.5,Vulnerable
+lai,Lai,Sino-Tibetan,Kuki-Chin,Eurasia,0.15,Safe
+lak,Lak,Nakh-Daghestanian,Lak-Dargwa,Eurasia,0.8,Severely Endangered
+lal,Lalo,Sino-Tibetan,Burmese-Lolo,Eurasia,0.15,Safe
+lam,Lamé,Afro-Asiatic,Masa,Africa,0.9,Severely Endangered
+lan,Lango,Eastern Sudanic,Nilotic,Africa,0.25,Safe
+lao,Lao,Tai-Kadai,Kam-Tai,Eurasia,0.15,Safe
+lar,Laragia,Darwin Region,Laragia,Australia,0.5,Vulnerable
+lat,Latvian,Indo-European,Baltic,Eurasia,0.7000000000000001,Endangered
+lau,Lau,Austronesian,Oceanic,Papunesia,0.25,Safe
+lav,Lavukaleve,Solomons East Papuan,Lavukaleve,Papunesia,0.55,Endangered
+laz,Laz,Kartvelian,Kartvelian,Eurasia,0.65,Endangered
+lbu,Lunda,Niger-Congo,Bantoid,Africa,0.15,Safe
+lch,Lachi,Tai-Kadai,Kadai,Eurasia,0.65,Endangered
+lcr,Lesser Antillean French Creole,other,Creoles and Pidgins,North America,0.1,Safe
+lda,Luganda,Niger-Congo,Bantoid,Africa,0.25,Safe
+ldn,Ladin,Indo-European,Romance,Eurasia,0.25,Safe
+ldo,Londo,Niger-Congo,Bantoid,Africa,0.15,Safe
+ldu,Lendu,Central Sudanic,Lendu,Africa,0.65,Endangered
+leb,Lebeo,Niger-Congo,Bantoid,Africa,0.15,Safe
+lec,Leko,Leko,Leko,South America,0.5,Vulnerable
+leg,Lega,Niger-Congo,Bantoid,Africa,0.15,Safe
+lel,Lele,Afro-Asiatic,East Chadic,Africa,0.15,Safe
+len,Lenakel,Austronesian,Oceanic,Papunesia,0.15,Safe
+lep,Lepcha,Sino-Tibetan,Lepcha,Eurasia,0.8,Severely Endangered
+les,Lese,Central Sudanic,Mangbutu-Efe,Africa,0.65,Endangered
+let,Leti,Austronesian,Central Malayo-Polynesian,Papunesia,0.15,Safe
+lew,Lewo,Austronesian,Oceanic,Papunesia,0.15,Safe
+lez,Lezgian,Nakh-Daghestanian,Lezgic,Eurasia,0.3,Vulnerable
+lga,Luangiua,Austronesian,Oceanic,Papunesia,0.25,Safe
+lge,Low German,Indo-European,Germanic,Eurasia,0.25,Safe
+lgh,Lughat al-Isharat al-Lubnaniya,other,Sign Languages,,0.1,Safe
+lgi,Langi,Niger-Congo,Bantoid,Africa,0.15,Safe
+lgp,Língua Gestual Portuguesa,other,Sign Languages,Eurasia,0.25,Safe
+lgt,Logoti,Central Sudanic,Moru-Ma'di,Africa,0.25,Safe
+lgu,Longgu,Austronesian,Oceanic,Papunesia,0.25,Safe
+lha,Laha,Tai-Kadai,Kadai,Eurasia,0.65,Endangered
+lho,Lhomi,Sino-Tibetan,Bodic,Eurasia,0.25,Safe
+lic,Hlai (Baoding),Tai-Kadai,Hlai,Eurasia,0.55,Endangered
+lii,Lingua Italiana dei Segni,other,Sign Languages,Eurasia,0.25,Safe
+lil,Lillooet,Salishan,Interior Salish,North America,0.1,Safe
+lim,Limbu,Sino-Tibetan,Mahakiranti,Eurasia,0.25,Safe
+lin,Lingala,Niger-Congo,Bantoid,Africa,0.15,Safe
+lis,Lisu,Sino-Tibetan,Burmese-Lolo,Eurasia,0.15,Safe
+lit,Lithuanian,Indo-European,Baltic,Eurasia,0.7000000000000001,Endangered
+liv,Liv,Uralic,Finnic,Eurasia,0.25,Safe
+lje,Lauje,Austronesian,Celebic,Papunesia,0.25,Safe
+lkk,Lakkia,Tai-Kadai,Kadai,Eurasia,0.9,Severely Endangered
+lkt,Lakhota,Siouan,Core Siouan,North America,0.0,
+lla,Lamu-Lamu,Pama-Nyungan,Northern Pama-Nyungan,Australia,0.1,Safe
+llm,Lelemi,Niger-Congo,Kwa,Africa,0.25,Safe
+lma,Loma,Mande,Western Mande,Africa,0.25,Safe
+lmb,Lamba,Niger-Congo,Bantoid,Africa,0.25,Safe
+lmg,Lamang,Afro-Asiatic,Biu-Mandara,Africa,0.25,Safe
+lmh,Lamaholot,Austronesian,Central Malayo-Polynesian,Papunesia,0.15,Safe
+lml,Limilngan,Darwin Region,Limilngan,Australia,0.5,Vulnerable
+lmn,Lamani,Indo-European,Indic,Eurasia,0.15,Safe
+lmp,Lampung,Austronesian,Lampungic,Papunesia,0.55,Endangered
+lmu,Lamen,Austronesian,Oceanic,Papunesia,0.15,Safe
+lnd,Linda,Niger-Congo,Ubangi,Africa,0.15,Safe
+lng,Lengua,Mascoian,Mascoian,South America,0.5,Vulnerable
+lnj,Linngithig,Pama-Nyungan,Northern Pama-Nyungan,Australia,0.1,Safe
+lno,Ladino,Indo-European,Romance,Eurasia,0.25,Safe
+lns,Lamnso',Niger-Congo,Bantoid,Africa,0.25,Safe
+lnw,Lonwolwol,Austronesian,Oceanic,Papunesia,0.25,Safe
+lob,Lobi,Niger-Congo,Gur,Africa,0.25,Safe
+lok,Loko,Mande,Western Mande,Africa,0.25,Safe
+lon,Loniu,Austronesian,Oceanic,Papunesia,0.15,Safe
+lot,Lotha,Sino-Tibetan,Kuki-Chin,Eurasia,0.15,Safe
+lou,Lou,Austronesian,Oceanic,Papunesia,0.15,Safe
+lov,Loven,Austro-Asiatic,Bahnaric,Eurasia,0.25,Safe
+loz,Lozi,Niger-Congo,Bantoid,Africa,0.25,Safe
+lrd,Lardil,Tangkic,Tangkic,Australia,0.5,Vulnerable
+lrk,Larike,Austronesian,Central Malayo-Polynesian,Papunesia,0.25,Safe
+lsa,Lengua de Señas Argentina,other,Sign Languages,South America,0.1,Safe
+lsb,Língua de Sinais Brasileira,other,Sign Languages,South America,0.1,Safe
+lse,Lengua de Señas Española,other,Sign Languages,Eurasia,0.25,Safe
+lsf,Langue des Signes Française,other,Sign Languages,Eurasia,0.25,Safe
+lsq,Langue des Signes Québecoise,other,Sign Languages,North America,0.1,Safe
+lu,Lü,Tai-Kadai,Kam-Tai,Eurasia,0.45000000000000007,Vulnerable
+lua,Lua,Niger-Congo,Adamawa,Africa,0.45000000000000007,Vulnerable
+luc,Lucazi,Niger-Congo,Bantoid,Africa,0.15,Safe
+lud,Lun Dayeh,Austronesian,North Borneo,Papunesia,0.25,Safe
+lug,Lugbara,Central Sudanic,Moru-Ma'di,Africa,0.6,Endangered
+lui,Luiseño,Uto-Aztecan,California Uto-Aztecan,North America,0.1,Safe
+lul,Lule,Lule,Lule,South America,0.5,Vulnerable
+lum,Lummi,Salishan,Central Salish,North America,0.1,Safe
+lun,Lungchang,Sino-Tibetan,Northern Naga,Eurasia,0.25,Safe
+luo,Luo,Eastern Sudanic,Nilotic,Africa,0.4,Vulnerable
+lur,Luri,Indo-European,Iranian,Eurasia,0.25,Safe
+lus,Lushootseed,Salishan,Central Salish,North America,0.25,Safe
+luv,Luvale,Niger-Congo,Bantoid,Africa,0.15,Safe
+lux,Luxemburgeois,Indo-European,Germanic,Eurasia,0.25,Safe
+luy,Luyia,Niger-Congo,Bantoid,Africa,0.25,Safe
+lye,Lyele,Niger-Congo,Gur,Africa,0.25,Safe
+ma,Ma,Niger-Congo,Ubangi,Africa,0.15,Safe
+maa,Maasai,Eastern Sudanic,Nilotic,Africa,0.35,Vulnerable
+mab,Maba,Maban,Maban,Africa,0.65,Endangered
+mac,Macushi,Cariban,Cariban,South America,0.1,Safe
+mad,Ma'di,Central Sudanic,Moru-Ma'di,Africa,0.25,Safe
+mae,Mae,Austronesian,Oceanic,Papunesia,0.15,Safe
+mag,Magar,Sino-Tibetan,Mahakiranti,Eurasia,0.15,Safe
+mah,Mari (Hill),Uralic,Mari,Eurasia,0.65,Endangered
+mai,Maithili,Indo-European,Indic,Eurasia,0.25,Safe
+maj,Majang,Eastern Sudanic,Surmic,Africa,0.25,Safe
+mak,Makah,Wakashan,Southern Wakashan,North America,0.5,Vulnerable
+mal,Malagasy,Austronesian,Barito,Africa,0.8,Severely Endangered
+mam,Mam,Mayan,Mayan,North America,0.1,Safe
+man,Mano,Mande,Eastern Mande,Africa,0.15,Safe
+mao,Maori,Austronesian,Oceanic,Papunesia,0.25,Safe
+map,Mapudungun,Araucanian,Araucanian,South America,0.4,Vulnerable
+mar,Maricopa,Hokan,Yuman,North America,0.0,
+mas,Masa,Afro-Asiatic,Masa,Africa,0.55,Endangered
+mau,Maung,Iwaidjan,Iwaidjan,Australia,0.4,Vulnerable
+mav,Maring,Trans-New Guinea,Chimbu,Papunesia,0.25,Safe
+maw,Maninka (Western),Mande,Western Mande,Africa,0.15,Safe
+max,Maxakalí,Macro-Ge,Maxakalí,South America,0.4,Vulnerable
+may,Maybrat,West Papuan,North-Central Bird's Head,Papunesia,0.55,Endangered
+maz,Mazahua,Oto-Manguean,Otomian,North America,0.25,Safe
+mba,Mba,Niger-Congo,Ubangi,Africa,0.35,Vulnerable
+mbb,Mbabaram,Pama-Nyungan,Northern Pama-Nyungan,Australia,0.1,Safe
+mbe,Mbere,Niger-Congo,Bantoid,Africa,0.15,Safe
+mbg,Mbugu,Afro-Asiatic,Southern Cushitic,Africa,0.25,Safe
+mbi,Mbili,Niger-Congo,Bantoid,Africa,0.15,Safe
+mbl,Mbole,Niger-Congo,Bantoid,Africa,0.25,Safe
+mbm,Mbum,Niger-Congo,Adamawa,Africa,0.3,Vulnerable
+mbo,Monumbo,Monumbo,Monumbo,Papunesia,0.65,Endangered
+mbr,Mbara,Afro-Asiatic,Biu-Mandara,Africa,0.15,Safe
+mbt,Mangbetu,Central Sudanic,Mangbetu,Africa,0.55,Endangered
+mbu,Manambu,Sepik,Middle Sepik,Papunesia,0.25,Safe
+mby,Mbay,Central Sudanic,Bongo-Bagirmi,Africa,0.15,Safe
+mbz,Mbe',Niger-Congo,Bantoid,Africa,0.25,Safe
+mca,Maca,Matacoan,Matacoan,South America,0.5,Vulnerable
+mcc,Mochica,Chimúan,Chimúan,South America,0.5,Vulnerable
+mcd,Macedonian,Indo-European,Slavic,Eurasia,0.15,Safe
+mce,Mískito Coast English Creole,other,Creoles and Pidgins,North America,0.1,Safe
+mcf,Michif,Algic,Algonquian,North America,0.1,Safe
+mcg,Macaguán,Guahiban,Guahiban,South America,0.1,Safe
+mch,Machiguenga,Arawakan,Pre-Andine Arawakan,South America,0.5,Vulnerable
+mcn,Macuna,Tucanoan,Tucanoan,South America,0.1,Safe
+mco,Mixe (Coatlán),Mixe-Zoque,Mixe-Zoque,North America,0.1,Safe
+mcr,Mauritian Creole,other,Creoles and Pidgins,Africa,0.25,Safe
+mcs,Miwok (Central Sierra),Penutian,Miwok,North America,0.1,Safe
+mcv,Mocoví,Guaicuruan,South Guaicuruan,South America,0.4,Vulnerable
+mda,Mada (in Cameroon),Afro-Asiatic,Biu-Mandara,Africa,0.15,Safe
+mdb,Mudburra,Pama-Nyungan,Western Pama-Nyungan,Australia,0.1,Safe
+mde,Mende,Mande,Western Mande,Africa,0.15,Safe
+mdg,Mundang,Niger-Congo,Adamawa,Africa,0.15,Safe
+mdk,Mandinka,Mande,Western Mande,Africa,0.25,Safe
+mdl,Matngele,Eastern Daly,Eastern Daly,Australia,0.4,Vulnerable
+mdm,Madimadi,Pama-Nyungan,Southeastern Pama-Nyungan,,0.1,Safe
+mdn,Mandan,Siouan,Core Siouan,North America,0.0,
+mdo,Mbodomo,Niger-Congo,Gbaya-Manza-Ngbaka,Africa,0.55,Endangered
+mdr,Madurese,Austronesian,Malayo-Sumbawan,Papunesia,0.25,Safe
+mds,Manadonese,Austronesian,Malayo-Sumbawan,Papunesia,0.15,Safe
+mdu,Mündü,Niger-Congo,Ubangi,Africa,0.25,Safe
+mdw,Mbosi,Niger-Congo,Bantoid,Africa,0.15,Safe
+mdz,Mada (in Nigeria),Niger-Congo,Platoid,Africa,0.25,Safe
+mea,Meyah,East Bird's Head,East Bird's Head,Papunesia,0.55,Endangered
+meb,Melayu Betawi,other,Creoles and Pidgins,Papunesia,0.25,Safe
+mee,Me'en,Eastern Sudanic,Surmic,Africa,0.15,Safe
+meh,Mehri,Afro-Asiatic,Semitic,Eurasia,0.25,Safe
+mei,Meithei,Sino-Tibetan,Kuki-Chin,Eurasia,0.25,Safe
+mek,Mekens,Tupian,Tupari,South America,0.4,Vulnerable
+mel,Melanau,Austronesian,North Borneo,Papunesia,0.25,Safe
+mem,Manem,Border,Border,Papunesia,0.15,Safe
+men,Menomini,Algic,Algonquian,North America,0.1,Safe
+mer,Meryam Mir,Western Fly,Western Fly,Papunesia,0.55,Endangered
+mey,Menya,Trans-New Guinea,Angan,Papunesia,0.15,Safe
+mga,Mondunga,Niger-Congo,Ubangi,Africa,0.15,Safe
+mgd,Mongondow,Austronesian,Greater Central Philippine,Papunesia,0.25,Safe
+mge,Mnong (Eastern),Austro-Asiatic,Bahnaric,Eurasia,0.25,Safe
+mgg,Mangghuer,Altaic,Mongolic,Eurasia,0.15,Safe
+mgh,Magahi,Indo-European,Indic,Eurasia,0.15,Safe
+mgi,Magi,Trans-New Guinea,Mailuan,Papunesia,0.55,Endangered
+mgk,Mungaka,Niger-Congo,Bantoid,Africa,0.15,Safe
+mgl,Mingrelian,Kartvelian,Kartvelian,Eurasia,0.65,Endangered
+mgn,Magindanao,Austronesian,Greater Central Philippine,Papunesia,0.25,Safe
+mgo,Mongo,Niger-Congo,Bantoid,Africa,0.15,Safe
+mgq,Mango,Central Sudanic,Bongo-Bagirmi,Africa,0.25,Safe
+mgu,Musgu,Afro-Asiatic,Biu-Mandara,Africa,0.15,Safe
+mhc,Mahican,Algic,Algonquian,North America,0.1,Safe
+mhi,Marathi,Indo-European,Indic,Eurasia,0.15,Safe
+mhk,Mehek,Sepik,Tama Sepik,Papunesia,0.65,Endangered
+mhl,Miri (Hill):,Sino-Tibetan,Tani,Eurasia,0.25,Safe
+mhm,Mah Meri,Austro-Asiatic,Aslian,Eurasia,0.25,Safe
+mhu,Mbalanhu,Niger-Congo,Bantoid,Africa,0.15,Safe
+mic,Micmac,Algic,Algonquian,North America,0.1,Safe
+mid,Midob,Eastern Sudanic,Nubian,Africa,0.25,Safe
+mie,Mien,Hmong-Mien,Hmong-Mien,Eurasia,0.5,Vulnerable
+mig,Migama,Afro-Asiatic,East Chadic,Africa,0.25,Safe
+mii,Miisiirii,Eastern Sudanic,Taman,Africa,0.65,Endangered
+mij,Miju,Sino-Tibetan,Tani,Eurasia,0.15,Safe
+mik,Mikir,Sino-Tibetan,Kuki-Chin,Eurasia,0.15,Safe
+mil,Milang,Sino-Tibetan,Tani,Eurasia,0.25,Safe
+min,Minangkabau,Austronesian,Malayo-Sumbawan,Papunesia,0.25,Safe
+mir,Miriwung,Jarrakan,Jarrakan,Australia,0.5,Vulnerable
+mis,Miskito,Misumalpan,Misumalpan,North America,0.4,Vulnerable
+mit,Mituku,Niger-Congo,Bantoid,Africa,0.25,Safe
+miy,Miya,Afro-Asiatic,West Chadic,Africa,0.25,Safe
+miz,Mizo,Sino-Tibetan,Kuki-Chin,Eurasia,0.15,Safe
+mja,Mixtec (Jamiltepec),Oto-Manguean,Mixtecan,North America,0.1,Safe
+mjc,Mixtec (San Juan Colorado),Oto-Manguean,Mixtecan,North America,0.1,Safe
+mjk,Manjaku,Niger-Congo,Northern Atlantic,Africa,0.25,Safe
+mka,Mauka,Mande,Western Mande,Africa,0.15,Safe
+mkb,Miwok (Bodega),Penutian,Miwok,North America,0.1,Safe
+mkd,Makonde,Niger-Congo,Bantoid,Africa,0.15,Safe
+mke,Mekeo,Austronesian,Oceanic,Papunesia,0.25,Safe
+mkg,Mandinka (Gambian),Mande,Western Mande,Africa,0.15,Safe
+mkh,Mongol (Khamnigan),Altaic,Mongolic,,0.0,
+mki,Mikasuki,Muskogean,Muskogean,North America,0.0,
+mkj,Makasae,Timor-Alor-Pantar,Makasae-Fataluku-Oirata,Papunesia,0.55,Endangered
+mkl,Maklew,Bulaka River,Bulaka River,Papunesia,0.55,Endangered
+mkn,Mankanya,Niger-Congo,Northern Atlantic,Africa,0.25,Safe
+mko,Mokilko,Afro-Asiatic,East Chadic,Africa,0.25,Safe
+mkq,Mankon,Niger-Congo,Bantoid,Africa,0.15,Safe
+mkr,Mikarew,Lower Sepik-Ramu,Mikarew,Papunesia,0.65,Endangered
+mks,Makassar,Austronesian,South Sulawesi,Papunesia,0.25,Safe
+mku,Maranungku,Western Daly,Wagaydy,Australia,0.4,Vulnerable
+mkw,Máku,Máku,Máku,South America,0.5,Vulnerable
+mkz,Makaa,Niger-Congo,Bantoid,Africa,0.15,Safe
+mla,Mambila,Niger-Congo,Bantoid,Africa,0.35,Vulnerable
+mlc,Malacca Creole,other,Creoles and Pidgins,Eurasia,0.25,Safe
+mle,Maale,Afro-Asiatic,North Omotic,Africa,0.25,Safe
+mlg,Malgwa,Afro-Asiatic,Biu-Mandara,Africa,0.15,Safe
+mli,Mali,Baining-Taulil,Baining,Papunesia,0.65,Endangered
+mlk,Malakmalak,Northern Daly,Northern Daly,Australia,0.5,Vulnerable
+mll,Molala,Penutian,Molala,North America,0.5,Vulnerable
+mlm,Mlabri (Minor),Austro-Asiatic,Palaung-Khmuic,Eurasia,0.15,Safe
+mlt,Maltese,Afro-Asiatic,Semitic,Eurasia,0.25,Safe
+mlu,Maleu,Austronesian,Oceanic,Papunesia,0.15,Safe
+mly,Malay,Austronesian,Malayo-Sumbawan,Eurasia,0.25,Safe
+mma,Mandaic (Modern),Afro-Asiatic,Semitic,Eurasia,0.25,Safe
+mmb,Mangap-Mbula,Austronesian,Oceanic,Papunesia,0.15,Safe
+mme,Mari (Meadow),Uralic,Mari,Eurasia,0.75,Endangered
+mmi,Mambai,Niger-Congo,Adamawa,Africa,0.25,Safe
+mmn,Mamanwa,Austronesian,Greater Central Philippine,Papunesia,0.25,Safe
+mmo,Mordvin (Moksha),Uralic,Mordvin,Eurasia,0.65,Endangered
+mmp,Mampruli,Niger-Congo,Gur,Africa,0.25,Safe
+mms,Mamasa,Austronesian,South Sulawesi,Papunesia,0.25,Safe
+mmu,Malay (Ulu Muar),Austronesian,Malayo-Sumbawan,Eurasia,0.25,Safe
+mmv,Mamvu,Central Sudanic,Mangbutu-Efe,Africa,0.55,Endangered
+mmw,Mambwe,Niger-Congo,Bantoid,Africa,0.25,Safe
+mmz,Mam (Southern),Mayan,Mayan,North America,0.1,Safe
+mna,Muna,Austronesian,Celebic,Papunesia,0.15,Safe
+mnc,Manchu,Altaic,Tungusic,Eurasia,0.15,Safe
+mnd,Mandarin,Sino-Tibetan,Chinese,Eurasia,0.25,Safe
+mne,Maidu (Northeast),Penutian,Maiduan,North America,0.4,Vulnerable
+mng,Manggarai,Austronesian,Central Malayo-Polynesian,Papunesia,0.15,Safe
+mni,Moni,Trans-New Guinea,Wissel Lakes-Kemandoga,Papunesia,0.55,Endangered
+mnj,Mantjiltjara,Pama-Nyungan,Western Pama-Nyungan,Australia,0.1,Safe
+mnk,Maninka,Mande,Western Mande,Africa,0.25,Safe
+mnm,Manam,Austronesian,Oceanic,Papunesia,0.15,Safe
+mno,Mono (in United States),Uto-Aztecan,Numic,North America,0.0,
+mnr,Mandar,Austronesian,South Sulawesi,Papunesia,0.25,Safe
+mns,Mansi,Uralic,Ugric,Eurasia,0.55,Endangered
+mnt,Mentawai,Austronesian,Northwest Sumatra-Barrier Islands,Papunesia,0.25,Safe
+mnu,Mun,Hmong-Mien,Hmong-Mien,Eurasia,0.25,Safe
+mnv,Minaveha,Austronesian,Oceanic,Papunesia,0.15,Safe
+mnx,Manx,Indo-European,Celtic,Eurasia,0.25,Safe
+mny,Margany,Pama-Nyungan,Northern Pama-Nyungan,Australia,0.0,
+mnz,Munzombo,Niger-Congo,Ubangi,Africa,0.25,Safe
+moa,Mono-Alu,Austronesian,Oceanic,Papunesia,0.25,Safe
+moc,Moca,Afro-Asiatic,North Omotic,Africa,0.25,Safe
+moe,Mordvin (Erzya),Uralic,Mordvin,Eurasia,0.55,Endangered
+mof,Mofu-Gudur,Afro-Asiatic,Biu-Mandara,Africa,0.15,Safe
+mog,Moghol,Altaic,Mongolic,Eurasia,0.15,Safe
+moh,Mohawk,Iroquoian,Northern Iroquoian,North America,0.1,Safe
+moj,Mojave,Hokan,Yuman,North America,0.1,Safe
+mok,Mokilese,Austronesian,Oceanic,Papunesia,0.15,Safe
+mol,Moldavian,Indo-European,Romance,Eurasia,0.25,Safe
+mom,Mombum,Mombum,Mombum,Papunesia,0.55,Endangered
+mon,Mon,Austro-Asiatic,Monic,Eurasia,0.55,Endangered
+moo,Mooré,Niger-Congo,Gur,Africa,0.15,Safe
+mop,Mopan,Mayan,Mayan,North America,0.1,Safe
+mor,Mor,Austronesian,South Halmahera - West New Guinea,Papunesia,0.15,Safe
+mos,Mosetén,Mosetenan,Mosetenan,South America,0.4,Vulnerable
+mot,Motuna,East Bougainville,East Bougainville,Papunesia,0.65,Endangered
+mou,Moru,Central Sudanic,Moru-Ma'di,Africa,0.25,Safe
+mov,Movima,Movima,Movima,South America,0.5,Vulnerable
+mpa,Murrinh-Patha,Southern Daly,Murrinh-Patha,Australia,0.4,Vulnerable
+mpo,Mpongwe,Niger-Congo,Bantoid,Africa,0.25,Safe
+mpr,Maipure,Arawakan,Alto-Orinoco,South America,0.4,Vulnerable
+mpt,Mian,Trans-New Guinea,Ok,Papunesia,0.55,Endangered
+mpu,Mpur,West Papuan,Kebar,Papunesia,0.55,Endangered
+mpy,Mapoyo,Cariban,Cariban,South America,0.1,Safe
+mqc,Martinique Creole,other,Creoles and Pidgins,North America,0.1,Safe
+mqf,Momuna,Trans-New Guinea,Momuna,Papunesia,0.55,Endangered
+mra,Mara,Mangarrayi-Maran,Mara,Australia,0.5,Vulnerable
+mrc,Marchha,Sino-Tibetan,Bodic,Eurasia,0.15,Safe
+mrd,Marind,Marind,Marind Proper,Papunesia,0.55,Endangered
+mrg,Margi,Afro-Asiatic,Biu-Mandara,Africa,0.3,Vulnerable
+mrh,Marrithiyel,Western Daly,Bringen,Australia,0.4,Vulnerable
+mri,Moraori,Moraori,Moraori,Papunesia,0.55,Endangered
+mrj,Mirniny,Pama-Nyungan,Western Pama-Nyungan,Australia,0.1,Safe
+mrk,Murik,Lower Sepik-Ramu,Lower Sepik,Papunesia,0.65,Endangered
+mrl,Murle,Eastern Sudanic,Surmic,Africa,0.35,Vulnerable
+mrn,Maranao,Austronesian,Greater Central Philippine,Papunesia,0.25,Safe
+mro,Moro,Kordofanian,Heiban,Africa,0.65,Endangered
+mrq,Marquesan,Austronesian,Oceanic,Papunesia,0.25,Safe
+mrr,Maringarr,Western Daly,Bringen,Australia,0.4,Vulnerable
+mrs,Mairasi,Trans-New Guinea,Mairasi-Tanahmerah,Papunesia,0.55,Endangered
+mrt,Martuthunira,Pama-Nyungan,Western Pama-Nyungan,Australia,0.0,
+mru,Maru,Sino-Tibetan,Burmese-Lolo,Eurasia,0.15,Safe
+mrw,Muruwari,Pama-Nyungan,Southeastern Pama-Nyungan,Australia,0.1,Safe
+msc,Muisca,Chibchan,Chibcha-Duit,South America,0.4,Vulnerable
+mse,Munsee,Algic,Algonquian,North America,0.1,Safe
+msg,Mising,Sino-Tibetan,Tani,Eurasia,0.15,Safe
+msh,Marshallese,Austronesian,Oceanic,Papunesia,0.25,Safe
+msk,Masakin,Kordofanian,Talodi,Africa,0.65,Endangered
+msl,Masalit,Maban,Maban,Africa,0.55,Endangered
+msm,Musom,Austronesian,Oceanic,Papunesia,0.15,Safe
+msn,Maisin,Austronesian,Oceanic,Papunesia,0.15,Safe
+msq,Musqueam,Salishan,Central Salish,North America,0.1,Safe
+mss,Miwok (Southern Sierra),Penutian,Miwok,North America,0.1,Safe
+msy,Magar (Syangja),Sino-Tibetan,Mahakiranti,Eurasia,0.25,Safe
+mta,Mentuh Tapuh,Austronesian,Land Dayak,Papunesia,0.65,Endangered
+mtb,Matuumbi,Niger-Congo,Bantoid,Africa,0.15,Safe
+mtg,Montagnais,Algic,Algonquian,North America,0.1,Safe
+mth,Mixe (Tlahuitoltepec),Mixe-Zoque,Mixe-Zoque,North America,0.1,Safe
+mti,Barí,Chibchan,Motilon,South America,0.5,Vulnerable
+mtk,Matukar,Austronesian,Oceanic,Papunesia,0.25,Safe
+mtl,Mattole,Na-Dene,Athapaskan,North America,0.1,Safe
+mto,Malto,Dravidian,Northern Dravidian,Eurasia,0.55,Endangered
+mtp,Mixe (Totontepec),Mixe-Zoque,Mixe-Zoque,North America,0.2,Safe
+mts,Matis,Panoan,Panoan,South America,0.0,
+mtt,Massachusett,Algic,Algonquian,North America,0.1,Safe
+mtu,Motu,Austronesian,Oceanic,Papunesia,0.15,Safe
+mua,Makua,Niger-Congo,Bantoid,Africa,0.15,Safe
+mud,Mundani,Niger-Congo,Bantoid,Africa,0.25,Safe
+mug,Bargam,Trans-New Guinea,Madang,Papunesia,0.25,Safe
+muh,Muher,Afro-Asiatic,Semitic,Africa,0.25,Safe
+mui,Muinane,Huitotoan,Boran,South America,0.5,Vulnerable
+mul,Mulao,Tai-Kadai,Kam-Tai,Eurasia,0.25,Safe
+mum,Mumuye,Niger-Congo,Adamawa,Africa,0.25,Safe
+mun,Mundari,Austro-Asiatic,Munda,Eurasia,0.3,Vulnerable
+muo,Muong,Austro-Asiatic,Viet-Muong,Eurasia,0.65,Endangered
+mup,Mupun,Afro-Asiatic,West Chadic,Africa,0.15,Safe
+mur,Mursi,Eastern Sudanic,Surmic,Africa,0.15,Safe
+mus,Mussau,Austronesian,Oceanic,Papunesia,0.15,Safe
+mut,Mutsun,Penutian,Costanoan,North America,0.4,Vulnerable
+muu,Mundurukú,Tupian,Munduruku,South America,0.4,Vulnerable
+muy,Muyuw,Austronesian,Oceanic,Papunesia,0.25,Safe
+mwa,Martu Wangka,Pama-Nyungan,Western Pama-Nyungan,Australia,0.1,Safe
+mwb,Manobo (Western Bukidnon),Austronesian,Greater Central Philippine,Papunesia,0.25,Safe
+mwc,Mawchi,Indo-European,Indic,Eurasia,0.25,Safe
+mwe,Mwera,Niger-Congo,Bantoid,Africa,0.15,Safe
+mwl,Miwok (Lake),Penutian,Miwok,North America,0.1,Safe
+mwn,Miwok (Northern Sierra),Penutian,Miwok,North America,0.1,Safe
+mwo,Mwotlap,Austronesian,Oceanic,Papunesia,0.15,Safe
+mwp,Miwok (Plains),Penutian,Miwok,North America,0.1,Safe
+mxa,Mixtec (Atatlahuca),Oto-Manguean,Mixtecan,North America,0.1,Safe
+mxc,Mixtec (Chalcatongo),Oto-Manguean,Mixtecan,North America,0.2,Safe
+mxe,Ifira-Mele,Austronesian,Oceanic,Papunesia,0.15,Safe
+mxg,Mixtec (San Miguel el Grande),Oto-Manguean,Mixtecan,North America,0.1,Safe
+mxj,Mixtec (Jicaltepec),Oto-Manguean,Mixtecan,North America,0.1,Safe
+mxl,Mixtec (Alacatlatzala),Oto-Manguean,Mixtecan,North America,0.1,Safe
+mxm,Mixtec (Molinos),Oto-Manguean,Mixtecan,North America,0.2,Safe
+mxo,Mixtec (Ocotepec),Oto-Manguean,Mixtecan,North America,0.1,Safe
+mxp,Mixtec (Peñoles),Oto-Manguean,Mixtecan,North America,0.1,Safe
+mxs,Mixtec (Silacayoapan),Oto-Manguean,Mixtecan,North America,0.1,Safe
+mxt,Mixtec (Ayutla),Oto-Manguean,Mixtecan,North America,0.1,Safe
+mxu,Mixtec (Chayuco),Oto-Manguean,Mixtecan,North America,0.1,Safe
+mxx,Mixe (Ayutla),Mixe-Zoque,Mixe-Zoque,North America,0.1,Safe
+mxy,Mixtec (Yosondúa),Oto-Manguean,Mixtecan,North America,0.1,Safe
+mxz,Mixtec (Coatzospan),Oto-Manguean,Mixtecan,North America,0.1,Safe
+mya,Ma'ya,Austronesian,South Halmahera - West New Guinea,Papunesia,0.35,Vulnerable
+myg,Mayogo,Niger-Congo,Ubangi,Africa,0.15,Safe
+myi,Mangarrayi,Mangarrayi-Maran,Mangarrayi,Australia,0.5,Vulnerable
+myk,Malay (Kuala Lumpur),Austronesian,Malayo-Sumbawan,Eurasia,0.25,Safe
+mym,Malayalam,Dravidian,Southern Dravidian,Eurasia,0.15,Safe
+myn,Ma'anyan,Austronesian,Barito,Papunesia,0.55,Endangered
+myo,Mayo,Uto-Aztecan,Cahita,North America,0.5,Vulnerable
+myr,Matsés,Panoan,Panoan,South America,0.0,
+myy,Mayi-Yapi,Pama-Nyungan,Northern Pama-Nyungan,Australia,0.1,Safe
+mzc,Mazatec (Chiquihuitlán),Oto-Manguean,Popolocan,North America,0.2,Safe
+mzh,Mazatec (Huautla),Oto-Manguean,Popolocan,North America,0.1,Safe
+mzn,Mazanderani,Indo-European,Iranian,Eurasia,0.25,Safe
+naa,Neo-Aramaic (Amadiya),Afro-Asiatic,Semitic,Eurasia,0.25,Safe
+nab,Nabak,Trans-New Guinea,Finisterre-Huon,Papunesia,0.15,Safe
+nad,Nadëb,Nadahup,Nadahup,South America,0.5,Vulnerable
+naf,Nafaanra,Niger-Congo,Gur,Africa,0.25,Safe
+nag,Nagatman,Yale,Yale,Papunesia,0.55,Endangered
+nah,Nahali,Nahali,Nahali,Eurasia,0.65,Endangered
+nai,Nanai,Altaic,Tungusic,Eurasia,0.25,Safe
+naj,Neo-Aramaic (Arbel Jewish),Afro-Asiatic,Semitic,Eurasia,0.15,Safe
+nak,Nakanai,Austronesian,Oceanic,Papunesia,0.15,Safe
+nal,Nalik,Austronesian,Oceanic,Papunesia,0.15,Safe
+nam,Namia,Sepik,Yellow River,Papunesia,0.55,Endangered
+,Nandi,Eastern Sudanic,Nilotic,Africa,0.35,Vulnerable
+nap,Neo-Aramaic (Persian Azerbaijan),Afro-Asiatic,Semitic,Eurasia,0.25,Safe
+nar,Nara (in Ethiopia),Eastern Sudanic,Nara,Africa,0.55,Endangered
+nas,Nasioi,East Bougainville,East Bougainville,Papunesia,0.55,Endangered
+nat,Natchez,Natchez,Natchez,North America,0.4,Vulnerable
+nau,Nauruan,Austronesian,Oceanic,Papunesia,0.25,Safe
+nav,Navajo,Na-Dene,Athapaskan,North America,0.15,Safe
+nax,Naxi,Sino-Tibetan,Naxi,Eurasia,1.0,Severely Endangered
+nbb,Nambas (Big),Austronesian,Oceanic,Papunesia,0.25,Safe
+nbd,Nubian (Dongolese),Eastern Sudanic,Nubian,Africa,0.15,Safe
+nbe,Ngombe,Niger-Congo,Bantoid,Africa,0.15,Safe
+nbh,Ghulfan,Eastern Sudanic,Nubian,Africa,0.25,Safe
+nbk,Natügu,Austronesian,Oceanic,Papunesia,0.5,Vulnerable
+nbm,Ngbaka (Ma'bo),Niger-Congo,Ubangi,Africa,0.15,Safe
+nbo,Nyambo,Niger-Congo,Bantoid,Africa,0.25,Safe
+nbr,Ngäbere,Chibchan,Guaymiic,North America,0.4,Vulnerable
+nca,Nicobarese (Car),Austro-Asiatic,Nicobarese,Eurasia,0.65,Endangered
+ncm,Ncàm,Niger-Congo,Gur,Africa,0.15,Safe
+ndb,Ndebele (in South Africa),Niger-Congo,Bantoid,Africa,0.15,Safe
+nde,Nande,Niger-Congo,Bantoid,Africa,0.25,Safe
+ndg,Ndogo,Niger-Congo,Ubangi,Africa,0.25,Safe
+ndi,Ngbandi,Niger-Congo,Ubangi,Africa,0.15,Safe
+ndj,Ndjébbana,Mangrida,Ndjébbana,Australia,0.5,Vulnerable
+ndo,Ndonga,Niger-Congo,Bantoid,Africa,0.15,Safe
+ndr,Nadroga,Austronesian,Oceanic,Papunesia,0.25,Safe
+ndt,Ndut,Niger-Congo,Northern Atlantic,Africa,0.5,Vulnerable
+ndu,Ndumu,Niger-Congo,Bantoid,Africa,0.15,Safe
+ndy,Ndyuka,other,Creoles and Pidgins,South America,0.0,
+ned,Nederlandse Gebarentaal,other,Sign Languages,Eurasia,0.25,Safe
+neg,Negidal,Altaic,Tungusic,Eurasia,0.25,Safe
+neh,Nehan,Austronesian,Oceanic,Papunesia,0.15,Safe
+nel,Nelemwa,Austronesian,Oceanic,Papunesia,0.25,Safe
+nen,Nenets,Uralic,Samoyedic,Eurasia,0.3,Vulnerable
+nep,Nepali,Indo-European,Indic,Eurasia,0.3,Vulnerable
+nev,Nevome,Uto-Aztecan,Tepiman,North America,0.0,
+new,Newari (Kathmandu),Sino-Tibetan,Mahakiranti,Eurasia,0.15,Safe
+ney,Neyo,Niger-Congo,Kru,Africa,0.25,Safe
+nez,Nez Perce,Penutian,Sahaptian,North America,0.65,Endangered
+nga,Nganasan,Uralic,Samoyedic,Eurasia,0.25,Safe
+ngb,Ngbaka (Minagende),Niger-Congo,Gbaya-Manza-Ngbaka,Africa,0.55,Endangered
+ngd,Ngad'a,Austronesian,Central Malayo-Polynesian,Papunesia,0.15,Safe
+nge,Ngemba,Niger-Congo,Bantoid,Africa,0.25,Safe
+ngg,Ngan'gityemerri,Southern Daly,Ngankikurungkurr,Australia,0.5,Vulnerable
+ngi,Ngiyambaa,Pama-Nyungan,Southeastern Pama-Nyungan,Australia,0.1,Safe
+ngj,Ngadjumaja,Pama-Nyungan,Western Pama-Nyungan,Australia,0.1,Safe
+ngk,Ngankikurungkurr,Southern Daly,Ngankikurungkurr,Australia,0.5,Vulnerable
+ngl,Ngalakan,Gunwinyguan,Ngalakan,Australia,0.5,Vulnerable
+ngm,Ngambay,Central Sudanic,Bongo-Bagirmi,Africa,0.15,Safe
+ngn,Ngandi,Gunwinyguan,Ngandi,Australia,0.5,Vulnerable
+ngo,Ngoni,Niger-Congo,Bantoid,Africa,0.15,Safe
+ngr,Ngarinyeri,Pama-Nyungan,Southeastern Pama-Nyungan,Australia,0.1,Safe
+ngt,Naga (Tangkhul),Sino-Tibetan,Kuki-Chin,Eurasia,0.15,Safe
+ngu,Nguna,Austronesian,Oceanic,Papunesia,0.15,Safe
+ngw,Ngawun,Pama-Nyungan,Northern Pama-Nyungan,Australia,0.0,
+ngy,Ngarinyman,Pama-Nyungan,Western Pama-Nyungan,Australia,0.1,Safe
+ngz,Ngizim,Afro-Asiatic,West Chadic,Africa,0.3,Vulnerable
+nha,Nhanda,Pama-Nyungan,Western Pama-Nyungan,Australia,0.1,Safe
+nhc,Nahuatl (Central),Uto-Aztecan,Aztecan,North America,0.1,Safe
+nhh,Nahuatl (Huasteca),Uto-Aztecan,Aztecan,North America,0.1,Safe
+nhm,Nahuatl (Michoacán),Uto-Aztecan,Aztecan,North America,0.0,
+nhn,Nahuatl (North Puebla),Uto-Aztecan,Aztecan,North America,0.0,
+nhp,Nahuatl (Pochutla),Uto-Aztecan,Aztecan,North America,0.1,Safe
+nht,Nahuatl (Tetelcingo),Uto-Aztecan,Aztecan,North America,0.0,
+nhu,Nahuatl (Huauchinango),Uto-Aztecan,Aztecan,,0.1,Safe
+nhx,Nahuatl (Xalitla),Uto-Aztecan,Aztecan,North America,0.1,Safe
+nia,Nias,Austronesian,Northwest Sumatra-Barrier Islands,Papunesia,0.25,Safe
+nic,Nicobarese,Austro-Asiatic,Nicobarese,Eurasia,0.65,Endangered
+nif,Niuafo'ou,Austronesian,Oceanic,Papunesia,0.25,Safe
+nih,Nihon Shuwa (Japanese Sign Language),other,Sign Languages,Eurasia,0.25,Safe
+nim,Nimboran,Nimboran,Nimboran,Papunesia,0.65,Endangered
+nin,Ningil,Torricelli,Wapei-Palei,Papunesia,0.25,Safe
+nis,Nyishi,Sino-Tibetan,Tani,Eurasia,0.35,Vulnerable
+nit,Nitinaht,Wakashan,Southern Wakashan,North America,0.5,Vulnerable
+niu,Niuean,Austronesian,Oceanic,Papunesia,0.25,Safe
+niv,Nivkh,Nivkh,Nivkh,Eurasia,0.7000000000000001,Endangered
+nju,Nyungar,Pama-Nyungan,Western Pama-Nyungan,Australia,0.1,Safe
+nkb,Ngalkbun,Gunwinyguan,Gunwinygic,Australia,0.4,Vulnerable
+nke,Nkem,Niger-Congo,Bantoid,Africa,0.15,Safe
+nkk,Nakkara,Mangrida,Nakkara,Australia,0.5,Vulnerable
+nkn,Nkonya,Niger-Congo,Kwa,Africa,0.15,Safe
+nko,Nkore-Kiga,Niger-Congo,Bantoid,Africa,0.15,Safe
+nkr,Nukuoro,Austronesian,Oceanic,Papunesia,0.25,Safe
+nkt,Nyah Kur (Tha Pong),Austro-Asiatic,Monic,Eurasia,0.9,Severely Endangered
+nku,Nubian (Kunuz),Eastern Sudanic,Nubian,Africa,0.15,Safe
+nlr,Ngarla,Pama-Nyungan,Western Pama-Nyungan,Australia,0.1,Safe
+nlu,Ngarluma,Pama-Nyungan,Western Pama-Nyungan,Australia,0.1,Safe
+nly,Nyamal,Pama-Nyungan,Western Pama-Nyungan,Australia,0.1,Safe
+nma,Naga (Mao),Sino-Tibetan,Kuki-Chin,Eurasia,0.15,Safe
+nmb,Nambikuára (Southern),Nambikuaran,Nambikuaran,South America,0.5,Vulnerable
+nmd,Nomad,East Strickland,East Strickland,Papunesia,0.55,Endangered
+nmi,Nahuatl (Mecayapan Isthmus),Uto-Aztecan,Aztecan,North America,0.1,Safe
+nmm,Manange,Sino-Tibetan,Bodic,Eurasia,0.25,Safe
+nmp,Nahuatl (Milpa Alta),Uto-Aztecan,Aztecan,,0.1,Safe
+nnc,Nancowry,Austro-Asiatic,Nicobarese,Eurasia,0.75,Endangered
+nnd,Nend,Trans-New Guinea,Madang,Papunesia,0.15,Safe
+nne,Nengone,Austronesian,Oceanic,Papunesia,0.15,Safe
+nng,Nyanga,Niger-Congo,Bantoid,Africa,0.15,Safe
+nnk,Nankina,Trans-New Guinea,Finisterre-Huon,Papunesia,0.15,Safe
+nnm,Nanumea,Austronesian,Oceanic,Papunesia,0.25,Safe
+nnn,Nuni (Northern),Niger-Congo,Gur,Africa,0.25,Safe
+nnt,Nanticoke,Algic,Algonquian,North America,0.1,Safe
+nob,Nobiin,Eastern Sudanic,Nubian,Africa,0.25,Safe
+noc,Nocte,Sino-Tibetan,Northern Naga,Eurasia,0.15,Safe
+nog,Noghay,Altaic,Turkic,Eurasia,0.15,Safe
+nok,Noghay (Karagash),Altaic,Turkic,Eurasia,0.25,Safe
+nom,Nomatsiguenga,Arawakan,Pre-Andine Arawakan,South America,0.5,Vulnerable
+non,Noni,Niger-Congo,Bantoid,Africa,0.35,Vulnerable
+noo,Noon,Niger-Congo,Northern Atlantic,Africa,0.15,Safe
+nor,Norwegian,Indo-European,Germanic,Eurasia,0.25,Safe
+npa,Nahuatl (Pajapan),Uto-Aztecan,Aztecan,North America,0.1,Safe
+nph,Nar-Phu,Sino-Tibetan,Bodic,Eurasia,0.25,Safe
+npi,Nigerian Pidgin,other,Creoles and Pidgins,Africa,0.25,Safe
+npn,Naga Pidgin,other,Creoles and Pidgins,Eurasia,0.25,Safe
+npu,Napu,Austronesian,Celebic,Papunesia,0.25,Safe
+nrg,Nanerge,Niger-Congo,Gur,Africa,0.25,Safe
+nrm,Narom,Austronesian,North Borneo,Papunesia,0.25,Safe
+nro,Nharo,Khoe-Kwadi,Khoe-Kwadi,Africa,0.25,Safe
+nse,Nsenga,Niger-Congo,Bantoid,Africa,0.15,Safe
+nsg,Nisgha,Penutian,Tsimshianic,North America,0.5,Vulnerable
+nsk,Naskapi,Algic,Algonquian,North America,0.1,Safe
+nsn,Nisenan,Penutian,Maiduan,North America,0.5,Vulnerable
+nsy,Neo-Aramaic (Assyrian),Afro-Asiatic,Semitic,Eurasia,0.25,Safe
+nsz,Nahuatl (Sierra de Zacapoaxtla),Uto-Aztecan,Aztecan,North America,0.1,Safe
+nte,Norsk Tegnspråk,other,Sign Languages,Eurasia,0.25,Safe
+nti,Ngiti,Central Sudanic,Lendu,Africa,1.0,Severely Endangered
+ntj,Ngaanyatjarra,Pama-Nyungan,Western Pama-Nyungan,Australia,0.0,
+ntn,Nateni,Niger-Congo,Gur,Africa,0.25,Safe
+nto,Ntomba,Niger-Congo,Bantoid,Africa,0.15,Safe
+ntu,Nenets (Tundra),Uralic,Samoyedic,Eurasia,0.25,Safe
+nua,Nuaulu,Austronesian,Central Malayo-Polynesian,Papunesia,0.15,Safe
+nub,Nubi,other,Creoles and Pidgins,Africa,0.25,Safe
+nue,Nuer,Eastern Sudanic,Nilotic,Africa,0.25,Safe
+nug,Nunggubuyu,Gunwinyguan,Nunggubuyu,Australia,0.5,Vulnerable
+nuk,Nukak,Cacua-Nukak,Cacua-Nukak,South America,0.5,Vulnerable
+nun,Nung (in Vietnam),Tai-Kadai,Kam-Tai,Eurasia,0.25,Safe
+nup,Nupe,Niger-Congo,Nupoid,Africa,0.55,Endangered
+nus,Nusu,Sino-Tibetan,Burmese-Lolo,Eurasia,0.15,Safe
+nuu,Nuuchahnulth,Wakashan,Southern Wakashan,North America,0.65,Endangered
+nvs,Nivkh (South Sakhalin),Nivkh,Nivkh,Eurasia,0.65,Endangered
+nwd,Newar (Dolakha),Sino-Tibetan,Mahakiranti,Eurasia,0.15,Safe
+nya,Nyawaygi,Pama-Nyungan,Northern Pama-Nyungan,Australia,0.1,Safe
+nyg,Nyangi,Eastern Sudanic,Kuliak,Africa,0.75,Endangered
+nyh,Nyiha,Niger-Congo,Bantoid,Africa,0.25,Safe
+nyi,Nyimang,Eastern Sudanic,Nyimang,Africa,0.75,Endangered
+nyk,Nyamkad,Sino-Tibetan,Bodic,Eurasia,0.15,Safe
+nyl,Nyelâyu,Austronesian,Oceanic,Papunesia,0.25,Safe
+nym,Nyamwezi,Niger-Congo,Bantoid,Africa,0.25,Safe
+nyn,Nyigina,Nyulnyulan,Nyulnyulan,Australia,0.1,Safe
+nyr,Nyangumarda,Pama-Nyungan,Western Pama-Nyungan,Australia,0.1,Safe
+nyu,Nyulnyul,Nyulnyulan,Nyulnyulan,Australia,0.1,Safe
+nza,Nzakara,Niger-Congo,Ubangi,Africa,0.15,Safe
+nze,Naga (Zeme),Sino-Tibetan,Kuki-Chin,Eurasia,0.25,Safe
+nzs,New Zealand Sign Language,other,Sign Languages,Papunesia,0.25,Safe
+obg,Ogbronuagum,Niger-Congo,Cross River,Africa,0.15,Safe
+obk,Obokuitai,Lakes Plain,Lakes Plain,Papunesia,0.25,Safe
+obo,Obolo,Niger-Congo,Cross River,Africa,0.15,Safe
+oca,Ocaina,Huitotoan,Huitoto,South America,0.25,Safe
+occ,Occitan,Indo-European,Romance,Eurasia,0.25,Safe
+ocu,Ocuilteco,Oto-Manguean,Matlatzincan,North America,0.4,Vulnerable
+ogb,Ogbia,Niger-Congo,Cross River,Africa,0.35,Vulnerable
+oi,Oi,Austro-Asiatic,Bahnaric,Eurasia,0.25,Safe
+oir,Oirat,Altaic,Mongolic,Eurasia,0.15,Safe
+oix,Otomí (Ixtenco),Oto-Manguean,Otomian,North America,0.1,Safe
+oji,Ojibwa (Eastern),Algic,Algonquian,North America,0.1,Safe
+ojm,Ojibwe (Minnesota),Algic,Algonquian,North America,0.1,Safe
+ojs,Ojibwa (Severn),Algic,Algonquian,North America,0.1,Safe
+oka,Okanagan,Salishan,Interior Salish,North America,0.1,Safe
+oko,Oriya (Kotia),Indo-European,Indic,Eurasia,0.25,Safe
+oks,Oksapmin,Oksapmin,Oksapmin,Papunesia,0.55,Endangered
+oku,Oku,Niger-Congo,Bantoid,Africa,0.25,Safe
+olm,Oloh Mangtangai,Austronesian,Barito,Papunesia,0.65,Endangered
+olo,Olo,Torricelli,Wapei-Palei,Papunesia,0.15,Safe
+olu,Olutec,Mixe-Zoque,Mixe-Zoque,North America,0.1,Safe
+oma,Omagua,Tupian,Tupi-Guaraní,South America,0.1,Safe
+omh,Omaha,Siouan,Core Siouan,North America,0.0,
+omi,Ömie,Trans-New Guinea,Koiarian,Papunesia,0.25,Safe
+ond,Oneida,Iroquoian,Northern Iroquoian,North America,0.1,Safe
+one,One,Torricelli,West Wapei,Papunesia,0.55,Endangered
+ong,Onge,South Andamanese,South Andamanese,Eurasia,0.55,Endangered
+onn,Onondaga,Iroquoian,Northern Iroquoian,North America,0.1,Safe
+ono,Ono,Trans-New Guinea,Finisterre-Huon,Papunesia,0.25,Safe
+ood,O'odham,Uto-Aztecan,Tepiman,North America,0.1,Safe
+ora,Emai,Niger-Congo,Edoid,Africa,0.15,Safe
+orb,Oromo (Boraana),Afro-Asiatic,Lowland East Cushitic,Africa,0.25,Safe
+orc,Oroch,Altaic,Tungusic,Eurasia,0.25,Safe
+ord,Ordos,Altaic,Mongolic,Eurasia,0.15,Safe
+ore,Orejón,Tucanoan,Tucanoan,South America,0.1,Safe
+orh,Oromo (Harar),Afro-Asiatic,Lowland East Cushitic,Africa,0.4,Vulnerable
+ori,Orig,Kordofanian,Rashad,Africa,0.55,Endangered
+ork,Orok,Altaic,Tungusic,Eurasia,0.25,Safe
+orl,Orokolo,Eleman,Eleman Proper,Papunesia,0.65,Endangered
+orm,Ormuri,Indo-European,Iranian,Eurasia,0.25,Safe
+oro,Orokaiva,Trans-New Guinea,Binanderean,Papunesia,0.15,Safe
+orw,Oromo (Waata),Afro-Asiatic,Lowland East Cushitic,Africa,0.15,Safe
+ory,Orya,Tor-Orya,Orya,Papunesia,0.55,Endangered
+osa,Osage,Siouan,Core Siouan,North America,0.0,
+osm,Otomí (Santiago Mexquititlan),Oto-Manguean,Otomian,North America,0.1,Safe
+oss,Ossetic,Indo-European,Iranian,Eurasia,0.15,Safe
+otm,Otomí (Mezquital),Oto-Manguean,Otomian,North America,0.2,Safe
+oto,Oto,Siouan,Core Siouan,North America,0.1,Safe
+otr,Otoro,Kordofanian,Heiban,Africa,0.55,Endangered
+ots,Otomí (Sierra),Oto-Manguean,Otomian,North America,0.1,Safe
+owc,Oromo (West-Central),Afro-Asiatic,Lowland East Cushitic,Africa,0.25,Safe
+owi,Owininga,Left May,Left May,Papunesia,0.55,Endangered
+oya,Oriya,Indo-European,Indic,Eurasia,0.15,Safe
+paa,Pa'a,Afro-Asiatic,West Chadic,Africa,0.15,Safe
+pac,Pacoh,Austro-Asiatic,Katuic,Eurasia,0.75,Endangered
+pad,Padoe,Austronesian,Celebic,Papunesia,0.25,Safe
+pae,Páez,Páezan,Páezan,South America,0.55,Endangered
+pag,Pagu,West Papuan,North Halmaheran,Papunesia,0.25,Safe
+pai,Paiwan,Austronesian,Paiwan,Papunesia,0.65,Endangered
+pak,Pakanha,Pama-Nyungan,Northern Pama-Nyungan,Australia,0.1,Safe
+pal,Palauan,Austronesian,Palauan,Papunesia,0.55,Endangered
+pam,Pame,Oto-Manguean,Pamean,North America,0.4,Vulnerable
+pan,Panjabi,Indo-European,Indic,Eurasia,0.15,Safe
+pap,Papiamentu,other,Creoles and Pidgins,North America,0.1,Safe
+par,Päri,Eastern Sudanic,Nilotic,Africa,0.25,Safe
+pat,Patep,Austronesian,Oceanic,Papunesia,0.15,Safe
+pau,Paumarí,Arauan,Arauan,South America,0.0,
+paw,Pawaian,Teberan-Pawaian,Pawaian,Papunesia,0.55,Endangered
+pba,Pima Bajo,Uto-Aztecan,Tepiman,North America,0.0,
+pcm,Poqomam,Mayan,Mayan,North America,0.1,Safe
+pdp,Folopa,Teberan-Pawaian,Teberan,Papunesia,0.55,Endangered
+pec,Pech,Chibchan,Paya,North America,0.5,Vulnerable
+pem,Pemon,Cariban,Cariban,South America,0.1,Safe
+pen,Pengo,Dravidian,South-Central Dravidian,Eurasia,0.25,Safe
+per,Pero,Afro-Asiatic,West Chadic,Africa,0.15,Safe
+pga,Pilagá,Guaicuruan,South Guaicuruan,South America,0.4,Vulnerable
+pgl,Pingilapese,Austronesian,Oceanic,Papunesia,0.25,Safe
+phl,Phlong,Sino-Tibetan,Karen,Eurasia,0.45000000000000007,Vulnerable
+pia,Piaroa,Sáliban,Piaroa,South America,0.5,Vulnerable
+pil,Pileni,Austronesian,Oceanic,Papunesia,0.25,Safe
+pin,Pintupi,Pama-Nyungan,Western Pama-Nyungan,Australia,0.1,Safe
+pip,Pipil,Uto-Aztecan,Aztecan,North America,0.1,Safe
+pir,Piro,Arawakan,Purus,South America,0.4,Vulnerable
+pis,Pisa,Trans-New Guinea,Awju-Dumut,Papunesia,0.15,Safe
+pit,Pitjantjatjara,Pama-Nyungan,Western Pama-Nyungan,Australia,0.1,Safe
+pkm,Pokomchí,Mayan,Mayan,North America,0.1,Safe
+pkn,Paakantyi,Pama-Nyungan,Central Pama-Nyungan,Australia,0.0,
+pkt,Pokot,Eastern Sudanic,Nilotic,Africa,0.25,Safe
+pla,Playero,Guahiban,Guahiban,South America,0.1,Safe
+plb,Polabian,Indo-European,Slavic,Eurasia,0.25,Safe
+plg,Palaung,Austro-Asiatic,Palaung-Khmuic,Eurasia,0.15,Safe
+plh,Paulohi,Austronesian,Central Malayo-Polynesian,Papunesia,0.15,Safe
+plk,Palikur,Arawakan,Eastern Arawakan,South America,0.4,Vulnerable
+plp,Pulopetak,Austronesian,Barito,Papunesia,0.65,Endangered
+plr,Palor,Niger-Congo,Northern Atlantic,Africa,0.25,Safe
+pmc,Pomo (Central),Hokan,Pomoan,North America,0.1,Safe
+pme,Pomo (Eastern),Hokan,Pomoan,North America,0.0,
+pmn,Pomo (Northern),Hokan,Pomoan,North America,0.1,Safe
+pms,Paamese,Austronesian,Oceanic,Papunesia,0.15,Safe
+pna,Pamona,Austronesian,Celebic,Papunesia,0.25,Safe
+png,Pangwa,Niger-Congo,Bantoid,Africa,0.15,Safe
+pnn,Pangasinan,Austronesian,Northern Luzon,Papunesia,0.25,Safe
+pno,Paiute (Northern),Uto-Aztecan,Numic,North America,0.0,
+pnr,Panare,Cariban,Cariban,South America,0.2,Safe
+pnu,Bunu (Younuo),Hmong-Mien,Hmong-Mien,Eurasia,0.15,Safe
+pnx,Panará,Macro-Ge,Ge-Kaingang,South America,0.1,Safe
+pny,Panyjima,Pama-Nyungan,Western Pama-Nyungan,Australia,0.1,Safe
+poa,Po-Ai,Austronesian,Oceanic,Papunesia,0.45000000000000007,Vulnerable
+poc,Pocomam Oriental,Mayan,Mayan,North America,0.1,Safe
+pod,Podoko,Afro-Asiatic,Biu-Mandara,Africa,0.25,Safe
+pog,Pogoro,Niger-Congo,Bantoid,Africa,0.15,Safe
+poh,Pohnpeian,Austronesian,Oceanic,Papunesia,0.25,Safe
+pok,Poko-Rawo,Skou,Serra Hills,Papunesia,0.65,Endangered
+pol,Polish,Indo-European,Slavic,Eurasia,0.3,Vulnerable
+pop,Popoloca (Metzontla),Oto-Manguean,Popolocan,North America,0.1,Safe
+por,Portuguese,Indo-European,Romance,Eurasia,0.15,Safe
+pot,Potawatomi,Algic,Algonquian,North America,0.1,Safe
+pow,Powhatan,Algic,Algonquian,North America,0.1,Safe
+ppc,Piapoco,Arawakan,Inland Northern Arawakan,South America,0.1,Safe
+ppi,Pitta Pitta,Pama-Nyungan,Central Pama-Nyungan,Australia,0.1,Safe
+pra,Prasuni,Indo-European,Nuristani,Eurasia,0.55,Endangered
+prc,Paresi,Arawakan,Central Arawakan,South America,0.5,Vulnerable
+prd,Parji (Dravidian),Dravidian,Central Dravidian,Eurasia,0.65,Endangered
+pre,Pare,Niger-Congo,Bantoid,Africa,0.15,Safe
+prh,Pirahã,Mura,Mura,South America,0.4,Vulnerable
+pri,Príncipense,other,Creoles and Pidgins,Africa,0.25,Safe
+prk,Purki,Sino-Tibetan,Bodic,Eurasia,0.15,Safe
+pro,Provençal,Indo-European,Romance,Eurasia,0.25,Safe
+prs,Persian,Indo-European,Iranian,Eurasia,0.15,Safe
+prt,Piratapuyo,Tucanoan,Tucanoan,South America,0.1,Safe
+psh,Pashto,Indo-European,Iranian,Eurasia,0.3,Vulnerable
+psj,Popoloca (San Juan Atzingo),Oto-Manguean,Popolocan,North America,0.1,Safe
+psl,Plains-Indians Sign Language,other,Sign Languages,North America,0.1,Safe
+psm,Passamaquoddy-Maliseet,Algic,Algonquian,North America,0.1,Safe
+pso,Pomo (Southeastern),Hokan,Pomoan,North America,0.15,Safe
+psv,Popoloca (San Vicente Coyotepec),Oto-Manguean,Popolocan,North America,0.1,Safe
+psw,Port Sandwich,Austronesian,Oceanic,Papunesia,0.15,Safe
+pta,Paita,Austronesian,Oceanic,Papunesia,0.25,Safe
+pte,Paite,Sino-Tibetan,Kuki-Chin,Eurasia,0.25,Safe
+ptp,Patpatar,Austronesian,Oceanic,Papunesia,0.25,Safe
+ptt,Pattani,Sino-Tibetan,Bodic,Eurasia,0.15,Safe
+ptw,Patwin,Penutian,Wintuan,North America,0.5,Vulnerable
+pui,Puinave,Puinave,Puinave,South America,0.5,Vulnerable
+puk,Parauk,Austro-Asiatic,Palaung-Khmuic,Eurasia,0.5,Vulnerable
+pul,Puluwat,Austronesian,Oceanic,Papunesia,0.15,Safe
+pum,Pumi,Sino-Tibetan,Qiangic,Eurasia,0.55,Endangered
+pun,Pungupungu,Anson Bay,Anson Bay,Australia,0.4,Vulnerable
+puq,Puquina,Puquina,Puquina,South America,0.5,Vulnerable
+pur,Purépecha,Tarascan,Tarascan,North America,0.55,Endangered
+put,Paiute (Southern),Uto-Aztecan,Numic,North America,0.1,Safe
+pwn,Pawnee,Caddoan,Caddoan,North America,0.1,Safe
+qaf,Qafar,Afro-Asiatic,Lowland East Cushitic,Africa,0.15,Safe
+qan,Quechua (Ancash),Quechuan,Quechuan,South America,0.1,Safe
+qaw,Qawasqar,Alacalufan,Alacalufan,South America,0.5,Vulnerable
+qay,Quechua (Ayacucho),Quechuan,Quechuan,South America,0.1,Safe
+qbo,Quechua (Bolivian),Quechuan,Quechuan,South America,0.1,Safe
+qca,Quechua (Cajamarca),Quechuan,Quechuan,South America,0.1,Safe
+qch,Quiché,Mayan,Mayan,North America,0.1,Safe
+qco,Quechua (Cochabamba),Quechuan,Quechuan,South America,0.25,Safe
+qcu,Quechua (Cuzco),Quechuan,Quechuan,South America,0.1,Safe
+qec,Quechua (Ecuadorean),Quechuan,Quechuan,South America,0.1,Safe
+qhu,Quechua (Huallaga),Quechuan,Quechuan,South America,0.0,
+qia,Qiang,Sino-Tibetan,Qiangic,Eurasia,0.65,Endangered
+qim,Quechua (Imbabura),Quechuan,Quechuan,South America,0.0,
+qta,Quechua (Tarma),Quechuan,Quechuan,South America,0.1,Safe
+que,Quechan,Hokan,Yuman,North America,0.1,Safe
+qui,Quileute,Chimakuan,Chimakuan,North America,0.65,Endangered
+qum,Sipakapense,Mayan,Mayan,North America,0.1,Safe
+rad,Rade,Austronesian,Malayo-Sumbawan,Eurasia,0.25,Safe
+rag,Raga,Austronesian,Oceanic,Papunesia,0.15,Safe
+ral,Ralte,Sino-Tibetan,Kuki-Chin,Eurasia,0.15,Safe
+ram,Rama,Chibchan,Rama,North America,0.4,Vulnerable
+rao,Rao,Lower Sepik-Ramu,Annaberg,Papunesia,0.55,Endangered
+rap,Rapanui,Austronesian,Oceanic,Papunesia,0.25,Safe
+ras,Rashad,Kordofanian,Rashad,Africa,0.55,Endangered
+rav,Romani (Ajia Varvara),Indo-European,Indic,Eurasia,0.25,Safe
+raw,Rawang,Sino-Tibetan,Nungish,Eurasia,0.55,Endangered
+rbg,Romani (Burgenland),Indo-European,Indic,Eurasia,0.25,Safe
+rbu,Romani (Bugurdzi),Indo-European,Indic,Eurasia,0.25,Safe
+rcp,Russian-Chinese Pidgin (Birobidjan),other,Creoles and Pidgins,,0.1,Safe
+rej,Rejang,Austronesian,Rejang,Papunesia,0.65,Endangered
+rem,Remo,Austro-Asiatic,Munda,Eurasia,0.25,Safe
+ren,Rendille,Afro-Asiatic,Lowland East Cushitic,Africa,0.25,Safe
+res,Resígaro,Arawakan,Inland Northern Arawakan,South America,0.15,Safe
+ret,Retuarã,Tucanoan,Tucanoan,South America,0.0,
+rga,Ronga,Niger-Congo,Bantoid,Africa,0.15,Safe
+rgc,rGyalrong (Caodeng),Sino-Tibetan,rGyalrong,Eurasia,0.55,Endangered
+rgn,Roglai (Northern),Austronesian,Malayo-Sumbawan,Eurasia,0.25,Safe
+ria,Riantana,Kolopom,Kolopom,Papunesia,0.55,Endangered
+rik,Rikbaktsa,Macro-Ge,Rikbaktsa,South America,0.4,Vulnerable
+rim,Rimi,Niger-Congo,Bantoid,Africa,0.15,Safe
+rit,Ritharngu,Pama-Nyungan,Western Pama-Nyungan,Australia,0.1,Safe
+rji,Raji,Sino-Tibetan,Raji-Raute,Eurasia,0.65,Endangered
+rka,Romani (Kalderash),Indo-European,Indic,Eurasia,0.25,Safe
+rlo,Romani (Lovari),Indo-European,Indic,Eurasia,0.25,Safe
+rmb,Rembarnga,Gunwinyguan,Rembarnga,Australia,0.4,Vulnerable
+rmc,Romansch,Indo-European,Romance,Eurasia,0.25,Safe
+rnd,Rundi,Niger-Congo,Bantoid,Africa,0.25,Safe
+rng,Rengao,Austro-Asiatic,Bahnaric,Eurasia,0.25,Safe
+rnn,Rennellese,Austronesian,Oceanic,Papunesia,0.25,Safe
+rnr,Romani (North Russian),Indo-European,Indic,Eurasia,0.25,Safe
+rny,Runyankore,Niger-Congo,Bantoid,Africa,0.15,Safe
+rom,Romanian,Indo-European,Romance,Eurasia,0.25,Safe
+ron,Ron,Afro-Asiatic,West Chadic,Africa,0.15,Safe
+ror,Roro,Austronesian,Oceanic,Papunesia,0.25,Safe
+rot,Rotuman,Austronesian,Oceanic,Papunesia,0.15,Safe
+rov,Roviana,Austronesian,Oceanic,Papunesia,0.25,Safe
+rpa,Rang Pas,Sino-Tibetan,Bodic,Eurasia,0.15,Safe
+rru,Runyoro-Rutooro,Niger-Congo,Bantoid,Africa,0.15,Safe
+rsc,Romansch (Scharans),Indo-European,Romance,Eurasia,0.25,Safe
+rse,Romani (Sepecides),Indo-European,Indic,,0.1,Safe
+rsh,Shughni,Indo-European,Iranian,Eurasia,0.25,Safe
+rsl,Russian Sign Language,other,Sign Languages,Eurasia,0.25,Safe
+rsm,Romansch (Surmeiran),Indo-European,Romance,Eurasia,0.25,Safe
+rsu,Romansch (Sursilvan),Indo-European,Romance,Eurasia,0.15,Safe
+rti,Roti,Austronesian,Central Malayo-Polynesian,Papunesia,0.25,Safe
+rtk,Rotokas,West Bougainville,West Bougainville,Papunesia,0.65,Endangered
+ruk,Rukai (Tanan),Austronesian,Rukai,Papunesia,0.65,Endangered
+rum,Rumu,Turama-Kikorian,Turama-Kikorian,Papunesia,0.55,Endangered
+run,Runga,Maban,Maban,Africa,0.55,Endangered
+rus,Russian,Indo-European,Slavic,Eurasia,0.3,Vulnerable
+rut,Rutul,Nakh-Daghestanian,Lezgic,Eurasia,0.3,Vulnerable
+rwa,Rawa,Trans-New Guinea,Finisterre-Huon,Papunesia,0.15,Safe
+rwe,Romani (Welsh),Indo-European,Indic,Eurasia,0.25,Safe
+ryu,Shuri,Japanese,Japanese,Eurasia,0.65,Endangered
+saa,Sa'a,Austronesian,Oceanic,Papunesia,0.25,Safe
+sab,Sa'ban,Austronesian,North Borneo,Papunesia,0.35,Vulnerable
+sae,Saek,Tai-Kadai,Kam-Tai,Eurasia,0.25,Safe
+sah,Sahu,West Papuan,North Halmaheran,Papunesia,0.15,Safe
+sak,Sakao,Austronesian,Oceanic,Papunesia,0.15,Safe
+sal,Salinan,Salinan,Salinan,North America,0.4,Vulnerable
+sam,Samoan,Austronesian,Oceanic,Papunesia,0.25,Safe
+san,Sango,Niger-Congo,Ubangi,Africa,0.4,Vulnerable
+sao,Saho,Afro-Asiatic,Lowland East Cushitic,Africa,0.25,Safe
+sap,Sapuan,Austro-Asiatic,Bahnaric,Eurasia,0.15,Safe
+sar,Sare,Sepik,Sepik Hill,Papunesia,0.55,Endangered
+sav,Savi,Indo-European,Indic,Eurasia,0.15,Safe
+saw,Sawu,Austronesian,Central Malayo-Polynesian,Papunesia,0.25,Safe
+say,Sayula Popoluca,Mixe-Zoque,Mixe-Zoque,North America,0.1,Safe
+sba,Sáliba (in Colombia),Sáliban,Sáliba,South America,0.5,Vulnerable
+sbg,Sama (Balangingi),Austronesian,Sama-Bajaw,Papunesia,0.25,Safe
+sch,Saanich,Salishan,Central Salish,North America,0.1,Safe
+scr,Serbian-Croatian,Indo-European,Slavic,Eurasia,0.15,Safe
+scs,Saami (Central-South),Uralic,Saami,Eurasia,0.8,Severely Endangered
+sdh,Sindhi,Indo-European,Indic,Eurasia,0.5,Vulnerable
+sdw,Sandawe,Sandawe,Sandawe,Africa,0.7000000000000001,Endangered
+sea,Southeast Ambrym,Austronesian,Oceanic,Papunesia,0.15,Safe
+seb,Sebei,Eastern Sudanic,Nilotic,Africa,0.25,Safe
+sec,Secoya,Tucanoan,Tucanoan,South America,0.1,Safe
+sed,Sedang,Austro-Asiatic,Bahnaric,Eurasia,0.4,Vulnerable
+see,Seediq,Austronesian,Atayalic,Papunesia,0.65,Endangered
+sel,Selknam,Chon,Chon Proper,South America,0.5,Vulnerable
+sem,Sema,Sino-Tibetan,Kuki-Chin,Eurasia,0.25,Safe
+sen,Sena,Niger-Congo,Bantoid,Africa,0.25,Safe
+ser,Seri,Hokan,Seri,North America,0.4,Vulnerable
+ses,Sesotho,Niger-Congo,Bantoid,Africa,0.15,Safe
+sey,Seychelles Creole,other,Creoles and Pidgins,Eurasia,0.25,Safe
+sgb,Sougb,East Bird's Head,East Bird's Head,Papunesia,0.55,Endangered
+sge,Songe,Niger-Congo,Bantoid,Africa,0.25,Safe
+sgl,Sengele,Niger-Congo,Bantoid,Africa,0.15,Safe
+sgr,Sangir,Austronesian,Sangiric,Papunesia,0.65,Endangered
+sgs,Songish,Salishan,Central Salish,North America,0.1,Safe
+sgu,Sangu,Niger-Congo,Bantoid,Africa,0.15,Safe
+sha,Shan,Tai-Kadai,Kam-Tai,Eurasia,0.25,Safe
+shb,Shabo,Shabo,Shabo,Africa,0.55,Endangered
+shd,Sherdukpen,Sino-Tibetan,Western Arunachal,Eurasia,0.65,Endangered
+she,Sherpa,Sino-Tibetan,Bodic,Eurasia,0.15,Safe
+shg,Shigatse,Sino-Tibetan,Bodic,Eurasia,0.25,Safe
+shh,Sharanahua,Panoan,Panoan,South America,0.0,
+shi,Shiriana,Yanomam,Yanomam,South America,0.4,Vulnerable
+shk,Shipibo-Konibo,Panoan,Panoan,South America,0.0,
+shl,Shilluk,Eastern Sudanic,Nilotic,Africa,0.15,Safe
+shm,Shambala,Niger-Congo,Bantoid,Africa,0.15,Safe
+shn,Shona,Niger-Congo,Bantoid,Africa,0.15,Safe
+sho,Shoshone,Uto-Aztecan,Numic,North America,0.0,
+shp,Sahaptin (Northern),Penutian,Sahaptian,North America,0.5,Vulnerable
+shr,Shor,Altaic,Turkic,Eurasia,0.25,Safe
+shs,Shasta,Hokan,Shasta,North America,0.5,Vulnerable
+sht,Shatt,Eastern Sudanic,Daju,Africa,0.55,Endangered
+shu,Shuswap,Salishan,Interior Salish,North America,0.25,Safe
+shw,Shawnee,Algic,Algonquian,North America,0.1,Safe
+shy,Shira Yughur,Altaic,Mongolic,Eurasia,0.25,Safe
+sia,Siane,Trans-New Guinea,Eastern Highlands,Papunesia,0.15,Safe
+sid,Sidaama,Afro-Asiatic,Highland East Cushitic,Africa,0.55,Endangered
+sik,Sika,Austronesian,Central Malayo-Polynesian,Papunesia,0.25,Safe
+sil,Sila,Eastern Sudanic,Daju,Africa,0.55,Endangered
+sim,Simeulue,Austronesian,Northwest Sumatra-Barrier Islands,Papunesia,0.25,Safe
+sin,Siona,Tucanoan,Tucanoan,South America,0.1,Safe
+sio,Sio,Austronesian,Oceanic,Papunesia,0.15,Safe
+sir,Siar,Austronesian,Oceanic,Papunesia,0.15,Safe
+sis,Sisiqa,Austronesian,Oceanic,Papunesia,0.15,Safe
+siu,Siuslaw,Oregon Coast,Siuslawan,North America,0.5,Vulnerable
+ski,Saami (Kildin),Uralic,Saami,Eurasia,0.65,Endangered
+skk,Sikkimese,Sino-Tibetan,Bodic,Eurasia,0.25,Safe
+skl,Sikule,Austronesian,Northwest Sumatra-Barrier Islands,Papunesia,0.25,Safe
+skm,Sukuma,Niger-Congo,Bantoid,Africa,0.15,Safe
+skn,Sikuani,Guahiban,Guahiban,South America,0.0,
+sko,Skou,Skou,Western Skou,Papunesia,0.55,Endangered
+skp,Selkup,Uralic,Samoyedic,Eurasia,0.25,Safe
+skr,Sikaritai,Lakes Plain,Lakes Plain,Papunesia,0.25,Safe
+sku,Suku,Niger-Congo,Bantoid,Africa,0.15,Safe
+skw,Shekhawati,Indo-European,Indic,Eurasia,0.15,Safe
+sla,Slave,Na-Dene,Athapaskan,North America,0.15,Safe
+slb,Saliba (in Papua New Guinea),Austronesian,Oceanic,Papunesia,0.15,Safe
+sle,Samba Leko,Niger-Congo,Adamawa,Africa,0.15,Safe
+slg,Sulung,Sulung,Sulung,Eurasia,0.65,Endangered
+slo,Slovene,Indo-European,Slavic,Eurasia,0.15,Safe
+slp,Selepet,Trans-New Guinea,Finisterre-Huon,Papunesia,0.25,Safe
+slr,Salar,Altaic,Turkic,Eurasia,0.25,Safe
+slv,Slavey,Na-Dene,Athapaskan,North America,0.1,Safe
+sly,Selayar,Austronesian,South Sulawesi,Papunesia,0.25,Safe
+smd,Semandang,Austronesian,Land Dayak,Papunesia,0.65,Endangered
+sme,Seme,Niger-Congo,Kru,Africa,0.15,Safe
+smj,Semai,Austro-Asiatic,Aslian,Eurasia,0.25,Safe
+sml,Semelai,Austro-Asiatic,Aslian,Eurasia,0.5,Vulnerable
+smn,Seminole,Muskogean,Muskogean,North America,0.0,
+smp,Shompen,Shompen,Shompen,Eurasia,0.65,Endangered
+smt,Sahaptin (Umatilla),Penutian,Sahaptian,North America,0.5,Vulnerable
+sna,Shina,Indo-European,Indic,Eurasia,0.15,Safe
+snc,Seneca,Iroquoian,Northern Iroquoian,North America,0.1,Safe
+snd,Senadi,Niger-Congo,Gur,Africa,0.45000000000000007,Vulnerable
+sng,Sinaugoro,Austronesian,Oceanic,Papunesia,0.15,Safe
+snh,Sinhala,Indo-European,Indic,Eurasia,0.25,Safe
+snm,Sanuma,Yanomam,Yanomam,South America,0.5,Vulnerable
+snn,Soninke,Mande,Western Mande,Africa,0.15,Safe
+sno,Saami (Northern),Uralic,Saami,Eurasia,0.55,Endangered
+snt,Sentani,Sentani,Sentani,Papunesia,0.65,Endangered
+so,So,Eastern Sudanic,Kuliak,Africa,0.65,Endangered
+sob,Sobei,Austronesian,Oceanic,Papunesia,0.15,Safe
+sod,Soddo,Afro-Asiatic,Semitic,Africa,0.15,Safe
+sol,Solon,Altaic,Tungusic,Eurasia,0.25,Safe
+som,Somali,Afro-Asiatic,Lowland East Cushitic,Africa,0.25,Safe
+son,Sonsorol-Tobi,Austronesian,Oceanic,Papunesia,0.15,Safe
+soo,Sooke,Salishan,Central Salish,North America,0.1,Safe
+soq,Soqotri,Afro-Asiatic,Semitic,Africa,0.4,Vulnerable
+sor,Sora,Austro-Asiatic,Munda,Eurasia,0.25,Safe
+sou,Sorbian (Upper),Indo-European,Slavic,Eurasia,0.25,Safe
+spa,Spanish,Indo-European,Romance,Eurasia,0.15,Safe
+spc,Spanish (Canary Islands),Indo-European,Romance,Eurasia,0.25,Safe
+spi,Spitian,Sino-Tibetan,Bodic,Eurasia,0.15,Safe
+spo,Spokane,Salishan,Interior Salish,North America,0.1,Safe
+sps,Salish (Southern Puget Sound),Salishan,Central Salish,North America,0.1,Safe
+squ,Squamish,Salishan,Central Salish,North America,0.25,Safe
+sra,Sranan,other,Creoles and Pidgins,South America,0.1,Safe
+srb,Sorbian,Indo-European,Slavic,Eurasia,0.15,Safe
+src,Sarcee,Na-Dene,Athapaskan,North America,0.0,
+srd,Sardinian,Indo-European,Romance,Eurasia,0.15,Safe
+sre,Sre,Austro-Asiatic,Bahnaric,Eurasia,0.4,Vulnerable
+sri,Siriano,Tucanoan,Tucanoan,South America,0.1,Safe
+srl,Sorbian (Lower),Indo-European,Slavic,Eurasia,0.25,Safe
+srm,Saramaccan,other,Creoles and Pidgins,South America,0.1,Safe
+srn,Sirionó,Tupian,Tupi-Guaraní,South America,0.1,Safe
+sro,Siroi,Trans-New Guinea,Madang,Papunesia,0.15,Safe
+srr,Serrano,Uto-Aztecan,California Uto-Aztecan,North America,0.1,Safe
+sru,Selaru,Austronesian,Central Malayo-Polynesian,Papunesia,0.25,Safe
+sry,Siraya,Austronesian,East Formosan,Papunesia,0.65,Endangered
+ssa,Sisaala,Niger-Congo,Gur,Africa,0.15,Safe
+ssh,Shinassha,Afro-Asiatic,North Omotic,Africa,0.25,Safe
+ssl,South Korean Sign Language,other,Sign Languages,Eurasia,0.25,Safe
+sss,Salish (Samish Straits),Salishan,Central Salish,North America,0.1,Safe
+sst,Salish (Straits),Salishan,Central Salish,North America,0.1,Safe
+sta,Santa,Altaic,Mongolic,Eurasia,0.15,Safe
+sti,Stieng,Austro-Asiatic,Bahnaric,Eurasia,0.15,Safe
+stl,Santali,Austro-Asiatic,Munda,Eurasia,0.15,Safe
+stn,Sotho (Northern),Niger-Congo,Bantoid,Africa,0.15,Safe
+sto,Stoney,Siouan,Core Siouan,North America,0.1,Safe
+sub,Subiya,Niger-Congo,Bantoid,Africa,0.25,Safe
+sud,Sudest,Austronesian,Oceanic,Papunesia,0.15,Safe
+sue,Suena,Trans-New Guinea,Binanderean,Papunesia,0.15,Safe
+sug,Sungor,Eastern Sudanic,Taman,Africa,0.65,Endangered
+sui,Sui,Tai-Kadai,Kam-Tai,Eurasia,0.6,Endangered
+suk,Suki,Gogodala-Suki,Suki,Papunesia,0.55,Endangered
+sul,Sulka,Sulka,Sulka,Papunesia,0.55,Endangered
+sum,Mayangna,Misumalpan,Misumalpan,North America,0.5,Vulnerable
+sun,Sundanese,Austronesian,Malayo-Sumbawan,Papunesia,0.15,Safe
+sup,Supyire,Niger-Congo,Gur,Africa,0.35,Vulnerable
+sur,Sursurunga,Austronesian,Oceanic,Papunesia,0.25,Safe
+sus,Susu,Mande,Western Mande,Africa,0.15,Safe
+sva,Svan,Kartvelian,Kartvelian,Eurasia,0.65,Endangered
+svc,Slovincian,Indo-European,Slavic,Eurasia,0.25,Safe
+svk,Slovak,Indo-European,Slavic,Eurasia,0.25,Safe
+svs,Savosavo,Solomons East Papuan,Savosavo,Papunesia,0.55,Endangered
+svt,Svenska Teckenspråket,other,Sign Languages,Eurasia,0.25,Safe
+swa,Swahili,Niger-Congo,Bantoid,Africa,0.3,Vulnerable
+swe,Swedish,Indo-European,Germanic,Eurasia,0.15,Safe
+swi,Sawai,Austronesian,South Halmahera - West New Guinea,Papunesia,0.25,Safe
+swr,Shoshone (Wind River),Uto-Aztecan,Numic,North America,0.1,Safe
+swt,Swati,Niger-Congo,Bantoid,Africa,0.25,Safe
+swv,Swedish (Västerbotten),Indo-European,Germanic,Eurasia,0.25,Safe
+syg,Saryg Yughur,Altaic,Turkic,Eurasia,0.25,Safe
+syu,Salt-Yui,Trans-New Guinea,Chimbu,Papunesia,0.15,Safe
+tab,Taba,Austronesian,South Halmahera - West New Guinea,Papunesia,0.15,Safe
+tac,Tacana,Tacanan,Tacanan,South America,0.5,Vulnerable
+taf,Taiof,Austronesian,Oceanic,Papunesia,0.15,Safe
+tag,Tagalog,Austronesian,Greater Central Philippine,Papunesia,0.25,Safe
+tah,Tahitian,Austronesian,Oceanic,Papunesia,0.25,Safe
+tai,Tuareg (Air),Afro-Asiatic,Berber,Africa,0.25,Safe
+taj,Tajik,Indo-European,Iranian,Eurasia,0.15,Safe
+tak,Takia,Austronesian,Oceanic,Papunesia,0.15,Safe
+tal,Talinga,Niger-Congo,Bantoid,Africa,0.15,Safe
+tam,Tamang (Eastern),Sino-Tibetan,Bodic,Eurasia,0.15,Safe
+tan,Tangale,Afro-Asiatic,West Chadic,Africa,0.15,Safe
+tao,Tarao,Sino-Tibetan,Kuki-Chin,Eurasia,0.15,Safe
+tap,Taiap,Gapun,Gapun,Papunesia,0.65,Endangered
+taq,Taiwanese,Sino-Tibetan,Chinese,Eurasia,0.25,Safe
+tar,Tariana,Arawakan,Inland Northern Arawakan,South America,0.0,
+tas,Tashlhiyt,Afro-Asiatic,Berber,Africa,0.25,Safe
+tat,Tatana',Austronesian,North Borneo,Papunesia,0.25,Safe
+tau,Tauya,Trans-New Guinea,Madang,Papunesia,0.15,Safe
+taw,Tawala,Austronesian,Oceanic,Papunesia,0.15,Safe
+tay,Tayo,other,Creoles and Pidgins,Papunesia,0.25,Safe
+taz,Talysh (Azerbaijan),Indo-European,Iranian,Eurasia,0.25,Safe
+tba,Tabare,Trans-New Guinea,Chimbu,Papunesia,0.15,Safe
+tbb,Tübatulabal,Uto-Aztecan,California Uto-Aztecan,North America,0.1,Safe
+tbe,Tigré (Beni Amer),Afro-Asiatic,Semitic,Africa,0.25,Safe
+tbl,Tabla,Sentani,Sentani,Papunesia,0.55,Endangered
+tbo,Tboli,Austronesian,Bilic,Papunesia,0.65,Endangered
+tbr,Tabaru,West Papuan,North Halmaheran,Papunesia,0.25,Safe
+tbs,Tabassaran,Nakh-Daghestanian,Lezgic,Eurasia,0.25,Safe
+tbt,Tobati,Austronesian,Oceanic,Papunesia,0.25,Safe
+tbu,Tubu,Saharan,Western Saharan,Africa,0.55,Endangered
+tbw,Tabwa,Niger-Congo,Bantoid,Africa,0.15,Safe
+tbx,Tangbe,Sino-Tibetan,Bodic,Eurasia,0.25,Safe
+tce,Tarahumara (Central),Uto-Aztecan,Tarahumaran,North America,0.4,Vulnerable
+tda,Toda,Dravidian,Southern Dravidian,Eurasia,0.25,Safe
+tdi,Tibetan (Dingri),Sino-Tibetan,Bodic,Eurasia,0.15,Safe
+tdr,Tibetan (Drokpa),Sino-Tibetan,Bodic,Eurasia,0.15,Safe
+tec,Tectiteco,Mayan,Mayan,North America,0.1,Safe
+tee,Tepehua (Huehuetla),Totonacan,Totonacan,North America,0.1,Safe
+teh,Tehuelche,Chon,Chon Proper,South America,0.65,Endangered
+tel,Telugu,Dravidian,South-Central Dravidian,Eurasia,0.3,Vulnerable
+tem,Tem,Niger-Congo,Gur,Africa,0.25,Safe
+ten,Tennet,Eastern Sudanic,Surmic,Africa,0.25,Safe
+teo,Teop,Austronesian,Oceanic,Papunesia,0.15,Safe
+tep,Tepehua (Tlachichilco),Totonacan,Totonacan,North America,0.0,
+ter,Tera,Afro-Asiatic,Biu-Mandara,Africa,0.4,Vulnerable
+tes,Teso,Eastern Sudanic,Nilotic,Africa,0.25,Safe
+tet,Tetela,Niger-Congo,Bantoid,Africa,0.15,Safe
+tew,Tewa (Arizona),Kiowa-Tanoan,Kiowa-Tanoan,North America,0.1,Safe
+tex,Turkic (East-Central Xorasan),Altaic,Turkic,Eurasia,0.25,Safe
+tga,Tangga,Austronesian,Oceanic,Papunesia,0.25,Safe
+tgb,Tagbanwa (Aborlan),Austronesian,Greater Central Philippine,Papunesia,0.25,Safe
+tgh,Tuareg (Ghat),Afro-Asiatic,Berber,Africa,0.25,Safe
+tgk,Tigak,Austronesian,Oceanic,Papunesia,0.15,Safe
+tgl,Tshangla,Sino-Tibetan,Bodic,Eurasia,0.15,Safe
+tgn,Tugun,Austronesian,Central Malayo-Polynesian,Papunesia,0.15,Safe
+tgo,Tsogo,Niger-Congo,Bantoid,Africa,0.25,Safe
+tgp,Tanglapui,Timor-Alor-Pantar,Kolana-Tanglapui,Papunesia,0.65,Endangered
+tgr,Tigré,Afro-Asiatic,Semitic,Africa,0.3,Vulnerable
+tgw,Tarangan (West),Austronesian,Central Malayo-Polynesian,Papunesia,0.25,Safe
+tha,Thai,Tai-Kadai,Kam-Tai,Eurasia,0.35,Vulnerable
+thd,Thadou,Sino-Tibetan,Kuki-Chin,Eurasia,0.25,Safe
+thk,Thakali,Sino-Tibetan,Bodic,Eurasia,0.15,Safe
+thn,Thangmi,Sino-Tibetan,Mahakiranti,Eurasia,0.15,Safe
+tho,Thompson,Salishan,Interior Salish,North America,0.1,Safe
+thp,Thaypan,Pama-Nyungan,Northern Pama-Nyungan,Australia,0.1,Safe
+ths,Thai Sign Language,other,Sign Languages,Eurasia,0.25,Safe
+tht,Tehit,West Papuan,West Bird's Head,Papunesia,0.65,Endangered
+thu,Thulung,Sino-Tibetan,Mahakiranti,Eurasia,0.15,Safe
+thw,Thao,Austronesian,Western Plains Austronesian,Papunesia,0.65,Endangered
+thy,Kuuk Thaayorre,Pama-Nyungan,Northern Pama-Nyungan,Australia,0.0,
+tia,Tima,Kordofanian,Katla-Tima,Africa,0.55,Endangered
+tib,Tibetan (Standard Spoken),Sino-Tibetan,Bodic,Eurasia,0.4,Vulnerable
+tic,Ticuna,Ticuna,Ticuna,South America,0.6,Endangered
+tid,Tidore,West Papuan,North Halmaheran,Papunesia,0.15,Safe
+tif,Tifal,Trans-New Guinea,Ok,Papunesia,0.65,Endangered
+tig,Tigrinya,Afro-Asiatic,Semitic,Africa,0.15,Safe
+tik,Tikar,Niger-Congo,Bantoid,Africa,0.25,Safe
+til,Tillamook,Salishan,Tillamook,North America,0.5,Vulnerable
+tim,Timugon,Austronesian,North Borneo,Papunesia,0.25,Safe
+tin,Tinrin,Austronesian,Oceanic,Papunesia,0.25,Safe
+tir,Tiriyo,Cariban,Cariban,South America,0.1,Safe
+tis,Tibetan (Shigatse),Sino-Tibetan,Bodic,Eurasia,0.25,Safe
+tiv,Tiv,Niger-Congo,Bantoid,Africa,0.15,Safe
+tiw,Tiwi,Tiwian,Tiwian,Australia,0.4,Vulnerable
+tja,Tiipay (Jamul),Hokan,Yuman,North America,0.0,
+tke,Tokelauan,Austronesian,Oceanic,Papunesia,0.25,Safe
+tki,Tuki,Niger-Congo,Bantoid,Africa,0.15,Safe
+tkl,Takelma,Takelma,Takelma,North America,0.4,Vulnerable
+tkm,Turkmen,Altaic,Turkic,Eurasia,0.15,Safe
+tks,Teke (Southern),Niger-Congo,Bantoid,Africa,0.35,Vulnerable
+tla,Tolai,Austronesian,Oceanic,Papunesia,0.15,Safe
+tlb,Tatar-Noghay (Alabugat),Altaic,Turkic,Eurasia,0.25,Safe
+tld,Talaud,Austronesian,Sangiric,Papunesia,0.65,Endangered
+tlf,Telefol,Trans-New Guinea,Ok,Papunesia,0.55,Endangered
+tli,Tlingit,Na-Dene,Tlingit,North America,0.55,Endangered
+tll,Taulil,Baining-Taulil,Taulil,Papunesia,0.65,Endangered
+tlo,Tobelo,West Papuan,North Halmaheran,Papunesia,0.15,Safe
+tlp,Tlapanec,Oto-Manguean,Subtiaba-Tlapanec,North America,0.6,Endangered
+tls,Talysh (Southern),Indo-European,Iranian,Eurasia,0.25,Safe
+tma,Tama,Eastern Sudanic,Taman,Africa,0.75,Endangered
+tmc,Timucua,Timucua,Timucua,North America,0.4,Vulnerable
+tmg,Tamagario,Kayagar,Kayagar,Papunesia,0.55,Endangered
+tmi,Tatar (Mishar),Altaic,Turkic,Eurasia,0.25,Safe
+tmk,Tumak,Afro-Asiatic,East Chadic,Africa,0.25,Safe
+tml,Tamil,Dravidian,Southern Dravidian,Eurasia,0.15,Safe
+tmm,Tamabo,Austronesian,Oceanic,Papunesia,0.15,Safe
+tmn,Temein,Eastern Sudanic,Temein,Africa,0.65,Endangered
+tmo,Tibetan (Modern Literary),Sino-Tibetan,Bodic,Eurasia,0.15,Safe
+tmp,Tampulma,Niger-Congo,Gur,Africa,0.35,Vulnerable
+tmr,Temiar,Austro-Asiatic,Aslian,Eurasia,0.15,Safe
+tms,Tommo So,Dogon,Dogon,,0.5,Vulnerable
+tmu,Tat (Muslim),Indo-European,Iranian,Eurasia,0.25,Safe
+tna,Turkana,Eastern Sudanic,Nilotic,Africa,0.25,Safe
+tnb,Tunebo,Chibchan,Tunebo,South America,0.5,Vulnerable
+tnc,Tanacross,Na-Dene,Athapaskan,North America,0.1,Safe
+tnd,Tindi,Nakh-Daghestanian,Avar-Andic-Tsezic,Eurasia,0.25,Safe
+tne,Temne,Niger-Congo,Mel,Africa,0.25,Safe
+tng,Tongan,Austronesian,Oceanic,Papunesia,0.25,Safe
+tni,Tinani,Sino-Tibetan,Bodic,Eurasia,0.15,Safe
+tnj,Tanaina,Na-Dene,Athapaskan,North America,0.1,Safe
+tnk,Tungak,Austronesian,Oceanic,Papunesia,0.15,Safe
+tnl,Tanana (Lower),Na-Dene,Athapaskan,North America,0.1,Safe
+tnn,Tunen,Niger-Congo,Bantoid,Africa,0.15,Safe
+tno,Tondano,Austronesian,Minahasan,Papunesia,0.65,Endangered
+tns,Tanna (Southwest),Austronesian,Oceanic,Papunesia,0.25,Safe
+tnt,Tontemboan,Austronesian,Minahasan,Papunesia,0.65,Endangered
+tny,Tenyer,Niger-Congo,Gur,Africa,0.25,Safe
+toa,Toaripi,Eleman,Eleman Proper,Papunesia,0.65,Endangered
+tob,Toba,Guaicuruan,South Guaicuruan,South America,0.5,Vulnerable
+tod,Tod,Sino-Tibetan,Bodic,Eurasia,0.15,Safe
+tof,Tofa,Altaic,Turkic,Eurasia,0.25,Safe
+toj,Tojolabal,Mayan,Mayan,North America,0.1,Safe
+tok,Tarok,Niger-Congo,Platoid,Africa,0.5,Vulnerable
+tol,Tol,Tol,Tol,North America,0.5,Vulnerable
+ton,Tonkawa,Tonkawa,Tonkawa,North America,0.5,Vulnerable
+toq,Toqabaqita,Austronesian,Oceanic,Papunesia,0.25,Safe
+tor,Toratán,Austronesian,Sangiric,Papunesia,0.65,Endangered
+tos,Totonac (Sierra),Totonacan,Totonacan,North America,0.1,Safe
+tot,Totonac (Misantla),Totonacan,Totonacan,North America,0.1,Safe
+tou,Toussian,Niger-Congo,Gur,Africa,0.25,Safe
+tow,Toussian (Win),Niger-Congo,Gur,Africa,0.25,Safe
+toy,Tasmanian (Oyster Bay to Pitwater),Tasmanian,Tasmanian,,0.5,Vulnerable
+toz,Tonga (in Zambia),Niger-Congo,Bantoid,Africa,0.15,Safe
+tpa,Totonac (Papantla),Totonacan,Totonacan,North America,0.1,Safe
+tpc,Tepecano,Uto-Aztecan,Tepiman,North America,0.1,Safe
+tpi,Tok Pisin,other,Creoles and Pidgins,Papunesia,0.25,Safe
+tpn,Tepehuan (Northern),Uto-Aztecan,Tepiman,North America,0.1,Safe
+tpr,Tupuri,Niger-Congo,Adamawa,Africa,0.15,Safe
+tps,Tepehuan (Southeastern),Uto-Aztecan,Tepiman,North America,0.1,Safe
+tpt,Tapieté,Tupian,Tupi-Guaraní,South America,0.0,
+trb,Teribe,Chibchan,Talamanca,North America,0.4,Vulnerable
+trc,Trique (Chicahuaxtla),Oto-Manguean,Mixtecan,North America,0.1,Safe
+trd,Toraja,Austronesian,South Sulawesi,Papunesia,0.25,Safe
+trg,Tewa (Rio Grande),Kiowa-Tanoan,Kiowa-Tanoan,North America,0.1,Safe
+tri,Trique (Copala),Oto-Manguean,Mixtecan,North America,0.1,Safe
+trm,Tirmaga,Eastern Sudanic,Surmic,Africa,0.15,Safe
+trn,Terêna,Arawakan,Bolivia-Parana,South America,0.5,Vulnerable
+trr,Tairora,Trans-New Guinea,Eastern Highlands,Papunesia,0.15,Safe
+trt,Ternate,West Papuan,North Halmaheran,Papunesia,0.25,Safe
+tru,Trumai,Trumai,Trumai,South America,0.5,Vulnerable
+trw,Torwali,Indo-European,Indic,Eurasia,0.15,Safe
+try,Tiruray,Austronesian,Bilic,Papunesia,0.65,Endangered
+tsa,Tsakhur,Nakh-Daghestanian,Lezgic,Eurasia,0.25,Safe
+tse,Timorese,Austronesian,Central Malayo-Polynesian,Papunesia,0.25,Safe
+tsf,Tsafiki,Barbacoan,Barbacoan,South America,0.4,Vulnerable
+tsg,Tausug,Austronesian,Greater Central Philippine,Papunesia,0.25,Safe
+tsh,Tümpisa Shoshone,Uto-Aztecan,Numic,North America,0.0,
+tsi,Tsimshian (Coast),Penutian,Tsimshianic,North America,0.65,Endangered
+tsj,Tewa (San Juan Pueblo),Kiowa-Tanoan,Kiowa-Tanoan,North America,0.1,Safe
+tsk,Tamashek,Afro-Asiatic,Berber,Africa,0.25,Safe
+tsl,Tanzania Sign Language,other,Sign Languages,Africa,0.25,Safe
+tsm,Tasmanian,Tasmanian,Tasmanian,,0.5,Vulnerable
+tsn,Tsonga,Niger-Congo,Bantoid,Africa,0.25,Safe
+tso,Tsou,Austronesian,Tsou,Papunesia,0.65,Endangered
+tsp,Tamil (Spoken),Dravidian,Southern Dravidian,Eurasia,0.25,Safe
+tsr,Taushiro,Taushiro,Taushiro,South America,0.5,Vulnerable
+tst,Tsat,Austronesian,Malayo-Sumbawan,Eurasia,0.25,Safe
+tsw,Tswana,Niger-Congo,Bantoid,Africa,0.25,Safe
+tsz,Tsez,Nakh-Daghestanian,Avar-Andic-Tsezic,Eurasia,0.15,Safe
+ttb,Tatar (Baraba),Altaic,Turkic,Eurasia,0.25,Safe
+ttd,Tetun Dili,Austronesian,Central Malayo-Polynesian,Papunesia,0.15,Safe
+tte,Tutelo,Siouan,Core Siouan,North America,0.0,
+ttn,Tetun,Austronesian,Central Malayo-Polynesian,Papunesia,0.15,Safe
+tts,Tati (Southern),Indo-European,Iranian,Eurasia,0.25,Safe
+ttu,Tsova-Tush,Nakh-Daghestanian,Nakh,Eurasia,0.7000000000000001,Endangered
+tty,Tatuyo,Tucanoan,Tucanoan,South America,0.1,Safe
+tua,Tuamotuan,Austronesian,Oceanic,Papunesia,0.25,Safe
+tub,Tubar,Uto-Aztecan,Tubar,North America,0.5,Vulnerable
+tuc,Tucano,Tucanoan,Tucanoan,South America,0.1,Safe
+tug,Tuareg (Ahaggar),Afro-Asiatic,Berber,Africa,0.35,Vulnerable
+tui,Türk Isaret Dili,other,Sign Languages,Eurasia,0.25,Safe
+tuk,Tukang Besi,Austronesian,Celebic,Papunesia,0.25,Safe
+tul,Tulu,Dravidian,Southern Dravidian,Eurasia,0.25,Safe
+tum,Tumleo,Austronesian,Oceanic,Papunesia,0.15,Safe
+tun,Tunica,Tunica,Tunica,North America,0.5,Vulnerable
+tup,Tupi,Tupian,Tupi-Guaraní,,0.1,Safe
+tur,Turkish,Altaic,Turkic,Eurasia,0.25,Safe
+tus,Tuscarora,Iroquoian,Northern Iroquoian,North America,0.1,Safe
+tut,Tutchone (Northern),Na-Dene,Athapaskan,North America,0.1,Safe
+tuv,Tuvan,Altaic,Turkic,Eurasia,0.25,Safe
+tuy,Tuyuca,Tucanoan,Tucanoan,South America,0.0,
+tvl,Tuvaluan,Austronesian,Oceanic,Papunesia,0.25,Safe
+tvo,Tatar,Altaic,Turkic,Eurasia,0.15,Safe
+tvt,Tutsa,Sino-Tibetan,Northern Naga,Eurasia,0.25,Safe
+twa,Twana,Salishan,Central Salish,North America,0.1,Safe
+twe,Tarahumara (Western),Uto-Aztecan,Tarahumaran,North America,0.4,Vulnerable
+twn,Tiwa (Northern),Kiowa-Tanoan,Kiowa-Tanoan,North America,0.25,Safe
+tws,Tiwa (Southern),Kiowa-Tanoan,Kiowa-Tanoan,North America,0.1,Safe
+twx,Turkic (West Xorasan),Altaic,Turkic,Eurasia,0.25,Safe
+txj,Totonac (Xicotepec de Juárez),Totonacan,Totonacan,North America,0.0,
+tye,Tyeraity,Northern Daly,Northern Daly,Australia,0.4,Vulnerable
+tza,Tzeltal (Aguacatenango),Mayan,Mayan,North America,0.1,Safe
+tzb,Tzeltal (Bachajón),Mayan,Mayan,North America,0.1,Safe
+tze,Tzeltal,Mayan,Mayan,North America,0.1,Safe
+tzi,Taiwanese Sign Language (Ziran Shouyu),other,Sign Languages,Papunesia,0.25,Safe
+tzo,Tzotzil,Mayan,Mayan,North America,0.1,Safe
+tzs,Tzotzil (San Andrés),Mayan,Mayan,North America,0.1,Safe
+tzt,Tzeltal (Tenejapa),Mayan,Mayan,North America,0.1,Safe
+tzu,Tzutujil,Mayan,Mayan,North America,0.1,Safe
+tzz,Tzotzil (Zinacantán),Mayan,Mayan,North America,0.1,Safe
+uby,Ubykh,Northwest Caucasian,Northwest Caucasian,Eurasia,0.15,Safe
+udh,Udihe,Altaic,Tungusic,Eurasia,0.15,Safe
+udi,Udi,Nakh-Daghestanian,Lezgic,Eurasia,0.15,Safe
+udm,Udmurt,Uralic,Permic,Eurasia,0.55,Endangered
+ugs,Ugandan Sign Language,other,Sign Languages,Africa,0.25,Safe
+uhi,Uradhi,Pama-Nyungan,Northern Pama-Nyungan,Australia,0.0,
+ukr,Ukrainian,Indo-European,Slavic,Eurasia,0.15,Safe
+uku,Upper Kuskokwim,Na-Dene,Athapaskan,North America,0.1,Safe
+ulc,Ulcha,Altaic,Tungusic,Eurasia,0.25,Safe
+uld,Uldeme,Afro-Asiatic,Biu-Mandara,Africa,0.15,Safe
+uli,Ulithian,Austronesian,Oceanic,Papunesia,0.15,Safe
+uma,Uma,Austronesian,Celebic,Papunesia,0.25,Safe
+umb,UMbundu,Niger-Congo,Bantoid,Africa,0.25,Safe
+ump,Umpila,Pama-Nyungan,Northern Pama-Nyungan,Australia,0.1,Safe
+umu,Umaua,Cariban,Cariban,South America,0.1,Safe
+una,Una,Trans-New Guinea,Mek,Papunesia,0.65,Endangered
+ung,Ungarinjin,Worrorran,Worrorran,Australia,0.5,Vulnerable
+unm,Unami,Algic,Algonquian,North America,0.1,Safe
+ura,Ura,Austronesian,Oceanic,Papunesia,0.15,Safe
+urd,Urdu,Indo-European,Indic,Eurasia,0.15,Safe
+urh,Urhobo,Niger-Congo,Edoid,Africa,0.25,Safe
+uri,Urim,Torricelli,Urim,Papunesia,0.65,Endangered
+urk,Urubú-Kaapor,Tupian,Tupi-Guaraní,South America,0.0,
+url,Urak Lawoi',Austronesian,Malayo-Sumbawan,Eurasia,0.15,Safe
+urm,Urum,Altaic,Turkic,Eurasia,0.25,Safe
+urn,Urarina,Urarina,Urarina,South America,0.5,Vulnerable
+urt,Urat,Torricelli,Wapei-Palei,Papunesia,0.15,Safe
+uru,Uru,Uru-Chipaya,Uru-Chipaya,South America,0.5,Vulnerable
+usa,Usan,Trans-New Guinea,Madang,Papunesia,0.15,Safe
+usl,Urubú Sign Language,other,Sign Languages,South America,0.1,Safe
+usr,Usarufa,Trans-New Guinea,Eastern Highlands,Papunesia,0.15,Safe
+ute,Ute,Uto-Aztecan,Numic,North America,0.1,Safe
+uyg,Uyghur,Altaic,Turkic,Eurasia,0.15,Safe
+uzb,Uzbek,Altaic,Turkic,Eurasia,0.15,Safe
+uzn,Uzbek (Northern),Altaic,Turkic,Eurasia,0.25,Safe
+vaf,Vafsi,Indo-European,Iranian,Eurasia,0.25,Safe
+vag,Vagla,Niger-Congo,Gur,Africa,0.25,Safe
+vai,Vai,Mande,Western Mande,Africa,0.15,Safe
+vas,Vasavi,Indo-European,Indic,Eurasia,0.25,Safe
+vat,Vata,Niger-Congo,Kru,Africa,0.25,Safe
+ved,Vedda,Indo-European,Indic,Eurasia,0.25,Safe
+ven,Venda,Niger-Congo,Bantoid,Africa,0.15,Safe
+vep,Veps,Uralic,Finnic,Eurasia,0.25,Safe
+vie,Vietnamese,Austro-Asiatic,Viet-Muong,Eurasia,0.75,Endangered
+vif,Vili,Niger-Congo,Bantoid,Africa,0.25,Safe
+vka,Kariera,Pama-Nyungan,Western Pama-Nyungan,Australia,0.1,Safe
+vla,Vlaamse Gebarentaal,other,Sign Languages,Eurasia,0.25,Safe
+vnm,Vinmavis,Austronesian,Oceanic,Papunesia,0.15,Safe
+vot,Votic,Uralic,Finnic,Eurasia,0.25,Safe
+wag,Wagiman,Wagiman,Wagiman,Australia,0.4,Vulnerable
+wah,Wahgi,Trans-New Guinea,Chimbu,Papunesia,0.15,Safe
+wai,Wai Wai,Cariban,Cariban,South America,0.1,Safe
+wak,Wakhi,Indo-European,Iranian,Eurasia,0.15,Safe
+wal,Walman,Torricelli,Wapei-Palei,Papunesia,0.15,Safe
+wam,Wambaya,Mirndi,Wambayan,Australia,0.5,Vulnerable
+wan,Wangkumara,Pama-Nyungan,Central Pama-Nyungan,Australia,0.1,Safe
+wao,Waorani,Waorani,Waorani,South America,0.4,Vulnerable
+wap,Wappo,Wappo-Yukian,Wappo,North America,0.55,Endangered
+war,Wari',Chapacura-Wanham,Chapacura-Wanham,South America,0.5,Vulnerable
+was,Washo,Washo,Washo,North America,0.4,Vulnerable
+wat,Watjarri,Pama-Nyungan,Western Pama-Nyungan,Australia,0.1,Safe
+wau,Waunana,Choco,Choco,South America,0.1,Safe
+way,Wayampi,Tupian,Tupi-Guaraní,South America,0.0,
+wbn,Wambon,Trans-New Guinea,Awju-Dumut,Papunesia,0.15,Safe
+wbt,Wanman,Pama-Nyungan,Western Pama-Nyungan,Australia,0.1,Safe
+wch,Wichí,Matacoan,Matacoan,South America,0.4,Vulnerable
+wdo,Western Desert (Ooldea),Pama-Nyungan,Western Pama-Nyungan,,0.1,Safe
+wec,Welsh (Colloquial),Indo-European,Celtic,Eurasia,0.25,Safe
+wed,Wedau,Austronesian,Oceanic,Papunesia,0.15,Safe
+wel,Welsh,Indo-European,Celtic,Eurasia,0.25,Safe
+wem,Wembawemba,Pama-Nyungan,Southeastern Pama-Nyungan,,0.1,Safe
+wer,Weri,Trans-New Guinea,Goilalan,Papunesia,0.65,Endangered
+wet,Wetan,Austronesian,Central Malayo-Polynesian,Papunesia,0.25,Safe
+wgg,Wangkangurru,Pama-Nyungan,Central Pama-Nyungan,Australia,0.1,Safe
+wgl,Waigali,Indo-European,Nuristani,Eurasia,0.65,Endangered
+wgu,Warrongo,Pama-Nyungan,Northern Pama-Nyungan,Australia,0.1,Safe
+wic,Wichita,Caddoan,Caddoan,North America,0.1,Safe
+wik,Wikchamni,Penutian,Yokuts,North America,0.5,Vulnerable
+win,Wintu,Penutian,Wintuan,North America,0.65,Endangered
+wir,Wirangu,Pama-Nyungan,Central Pama-Nyungan,Australia,0.1,Safe
+wiy,Wiyot,Algic,Wiyot,North America,0.5,Vulnerable
+wkw,Wagawaga,Pama-Nyungan,Southeastern Pama-Nyungan,Australia,0.1,Safe
+wlf,Wolof,Niger-Congo,Northern Atlantic,Africa,0.4,Vulnerable
+wll,Wallisian,Austronesian,Oceanic,Papunesia,0.25,Safe
+wlm,Walmatjari,Pama-Nyungan,Western Pama-Nyungan,Australia,0.1,Safe
+wlo,Wolio,Austronesian,Celebic,Papunesia,0.25,Safe
+wlw,Warluwara,Pama-Nyungan,Western Pama-Nyungan,Australia,0.0,
+wly,Wolaytta,Afro-Asiatic,North Omotic,Africa,0.15,Safe
+wma,West Makian,West Papuan,North Halmaheran,Papunesia,0.15,Safe
+wme,Wambule,Sino-Tibetan,Mahakiranti,Eurasia,0.15,Safe
+wmn,Wéménugbé,Niger-Congo,Kwa,Africa,0.25,Safe
+wmu,Wik Munkan,Pama-Nyungan,Northern Pama-Nyungan,Australia,0.0,
+wn,Wik Ngathana,Pama-Nyungan,Northern Pama-Nyungan,Australia,0.1,Safe
+wna,Wan,Mande,Eastern Mande,Africa,0.15,Safe
+wnb,Winnebago,Siouan,Core Siouan,North America,0.1,Safe
+wnt,Wantoat,Trans-New Guinea,Finisterre-Huon,Papunesia,0.35,Vulnerable
+wob,Wobe,Niger-Congo,Kru,Africa,0.25,Safe
+wog,Wogamusin,Sepik,Upper Sepik,Papunesia,0.65,Endangered
+woi,Woisika,Timor-Alor-Pantar,Greater Alor,Papunesia,0.75,Endangered
+wol,Woleaian,Austronesian,Oceanic,Papunesia,0.15,Safe
+wom,Womo,Skou,Serra Hills,Papunesia,0.55,Endangered
+wor,Worora,Worrorran,Worrorran,Australia,0.5,Vulnerable
+wps,Wapishana,Arawakan,Wapishanan,South America,0.5,Vulnerable
+wra,Warao,Warao,Warao,South America,0.5,Vulnerable
+wrb,Warrnambool,Pama-Nyungan,Southeastern Pama-Nyungan,Australia,0.1,Safe
+wrd,Wardaman,Yangmanic,Yangmanic,Australia,0.5,Vulnerable
+wrg,Warrgamay,Pama-Nyungan,Northern Pama-Nyungan,Australia,0.1,Safe
+wrk,Warekena,Arawakan,Inland Northern Arawakan,South America,0.0,
+wrl,Warlpiri,Pama-Nyungan,Western Pama-Nyungan,Australia,0.1,Safe
+wrm,Warembori,Austronesian,South Halmahera - West New Guinea,Papunesia,0.15,Safe
+wrn,Warndarang,Mangarrayi-Maran,Warndarang,Australia,0.4,Vulnerable
+wrp,Waropen,Austronesian,South Halmahera - West New Guinea,Papunesia,0.25,Safe
+wrs,Waris,Border,Border,Papunesia,0.35,Vulnerable
+wru,Warumungu,Pama-Nyungan,Western Pama-Nyungan,Australia,0.1,Safe
+wrw,Warrwa,Nyulnyulan,Nyulnyulan,Australia,0.1,Safe
+wry,Waray (in Australia),Gunwinyguan,Warayic,Australia,0.4,Vulnerable
+wsk,Waskia,Trans-New Guinea,Madang,Papunesia,0.15,Safe
+wth,Wathawurrung,Pama-Nyungan,Southeastern Pama-Nyungan,Australia,0.1,Safe
+wtm,Watam,Lower Sepik-Ramu,Lower Ramu,Papunesia,0.65,Endangered
+wuc,Wu,Sino-Tibetan,Chinese,Eurasia,0.45000000000000007,Vulnerable
+wur,Waurá,Arawakan,Central Arawakan,South America,0.5,Vulnerable
+wwa,Waama,Niger-Congo,Gur,Africa,0.15,Safe
+wwr,Woiwurrung,Pama-Nyungan,Southeastern Pama-Nyungan,Australia,0.1,Safe
+wwy,Waray-Waray,Austronesian,Greater Central Philippine,Papunesia,0.25,Safe
+wya,Wyandot,Iroquoian,Northern Iroquoian,North America,0.1,Safe
+wyn,Wayana,Cariban,Cariban,South America,0.1,Safe
+xam,/Xam,Tu,Tu,Africa,0.55,Endangered
+xar,Xârâcùù,Austronesian,Oceanic,Papunesia,0.15,Safe
+xas,Xasonga,Mande,Western Mande,Africa,0.15,Safe
+xav,Xavánte,Macro-Ge,Ge-Kaingang,South America,0.1,Safe
+xbi,Kombio,Torricelli,Kombio-Arapesh,Papunesia,0.55,Endangered
+xer,Xerénte,Macro-Ge,Ge-Kaingang,South America,0.0,
+xho,Xhosa,Niger-Congo,Bantoid,Africa,0.15,Safe
+xia,Xiamen,Sino-Tibetan,Chinese,Eurasia,0.35,Vulnerable
+xns,Kanashi,Sino-Tibetan,Bodic,Eurasia,0.15,Safe
+xok,Xokleng,Macro-Ge,Ge-Kaingang,South America,0.1,Safe
+xoo,!Xóõ,Tu,Tu,Africa,0.8,Severely Endangered
+xsm,Kàsim,Niger-Congo,Gur,Africa,0.15,Safe
+xun,!Xun (Ekoka),Kxa,Ju-Kung,Africa,0.65,Endangered
+yag,Yagua,Peba-Yaguan,Peba-Yaguan,South America,0.5,Vulnerable
+yah,Yahgan,Yámana,Yámana,South America,0.4,Vulnerable
+yak,Yaka,Niger-Congo,Bantoid,Africa,0.25,Safe
+yal,Yale (Kosarek),Trans-New Guinea,Mek,Papunesia,0.55,Endangered
+yam,Yaminahua,Panoan,Panoan,South America,0.0,
+yan,Yana,Hokan,Yana,North America,0.5,Vulnerable
+yao,Yao (in Malawi),Niger-Congo,Bantoid,Africa,0.15,Safe
+yap,Yapese,Austronesian,Yapese,Papunesia,0.75,Endangered
+yaq,Yaqui,Uto-Aztecan,Cahita,North America,0.4,Vulnerable
+yar,Yareba,Yareban,Yareban,Papunesia,0.55,Endangered
+yav,Yavapai,Hokan,Yuman,North America,0.1,Safe
+yaw,Yawa,Yawa,Yawa,Papunesia,0.65,Endangered
+yay,Yay,Tai-Kadai,Kam-Tai,Eurasia,0.25,Safe
+yaz,Yazgulyam,Indo-European,Iranian,Eurasia,0.25,Safe
+yba,Yamba,Niger-Congo,Bantoid,Africa,0.25,Safe
+ybi,Yamphu,Sino-Tibetan,Mahakiranti,Eurasia,0.25,Safe
+ych,Yup'ik (Chevak),Eskimo-Aleut,Eskimo,North America,0.1,Safe
+ycn,Yucuna,Arawakan,Inland Northern Arawakan,South America,0.0,
+yct,Yucatec,Mayan,Mayan,North America,0.1,Safe
+ydb,Yiddish (Bessarabian),Indo-European,Germanic,Eurasia,0.25,Safe
+ydd,Yiddish,Indo-European,Germanic,Eurasia,0.25,Safe
+ydl,Yiddish (Lodz),Indo-European,Germanic,Eurasia,0.25,Safe
+yei,Yei,Morehead and Upper Maro Rivers,Morehead and Upper Maro Rivers,Papunesia,0.55,Endangered
+yel,Yelî Dnye,Yele,Yele,Papunesia,0.8,Severely Endangered
+yem,Yemba,Niger-Congo,Bantoid,Africa,0.25,Safe
+yes,Yessan-Mayo,Sepik,Tama Sepik,Papunesia,0.65,Endangered
+yey,Yeyi,Niger-Congo,Bantoid,Africa,0.4,Vulnerable
+ygd,Dii,Niger-Congo,Adamawa,Africa,0.25,Safe
+ygn,Yaghnobi,Indo-European,Iranian,Eurasia,0.25,Safe
+ygr,Yagaria,Trans-New Guinea,Eastern Highlands,Papunesia,0.15,Safe
+yi,Yi,Sino-Tibetan,Burmese-Lolo,Eurasia,0.15,Safe
+yid,Yidiny,Pama-Nyungan,Northern Pama-Nyungan,Australia,0.0,
+yil,Yil,Torricelli,Wapei-Palei,Papunesia,0.25,Safe
+yim,Yimas,Lower Sepik-Ramu,Lower Sepik,Papunesia,0.65,Endangered
+yin,Yindjibarndi,Pama-Nyungan,Western Pama-Nyungan,Australia,0.0,
+yir,Yir Yiront,Pama-Nyungan,Northern Pama-Nyungan,Australia,0.1,Safe
+yki,Yuki,Wappo-Yukian,Yukian,North America,0.5,Vulnerable
+ykm,Yakoma,Niger-Congo,Ubangi,Africa,0.25,Safe
+ykn,Yakan,Austronesian,Sama-Bajaw,Papunesia,0.25,Safe
+yko,Yukaghir (Kolyma),Yukaghir,Yukaghir,Eurasia,0.55,Endangered
+ykp,Yukpa,Cariban,Cariban,South America,0.1,Safe
+ykt,Yakut,Altaic,Turkic,Eurasia,0.25,Safe
+ylb,Yulparija,Pama-Nyungan,Western Pama-Nyungan,Australia,0.1,Safe
+yli,Yali,Trans-New Guinea,Dani,Papunesia,0.65,Endangered
+ylm,Yelmek,Bulaka River,Bulaka River,Papunesia,0.55,Endangered
+ylr,Yalarnnga,Pama-Nyungan,Northern Pama-Nyungan,Australia,0.1,Safe
+ylt,Yiddish (Lithuanian),Indo-European,Germanic,Eurasia,0.25,Safe
+ymd,Yamdena,Austronesian,Central Malayo-Polynesian,Papunesia,0.25,Safe
+ymi,Yami,Austronesian,Batanic,Papunesia,0.65,Endangered
+yms,Yemsa,Afro-Asiatic,North Omotic,Africa,0.25,Safe
+yna,Yupik (Naukan),Eskimo-Aleut,Eskimo,Eurasia,0.25,Safe
+yng,Yingkarta,Pama-Nyungan,Western Pama-Nyungan,Australia,0.0,
+ynk,Yankuntjatjara,Pama-Nyungan,Western Pama-Nyungan,Australia,0.1,Safe
+ynm,Yanomámi,Yanomam,Yanomam,South America,0.5,Vulnerable
+yns,Yansi,Niger-Congo,Bantoid,Africa,0.25,Safe
+yny,Yanyuwa,Pama-Nyungan,Western Pama-Nyungan,Australia,0.25,Safe
+yok,Yokuts (Yaudanchi),Penutian,Yokuts,North America,0.5,Vulnerable
+yor,Yoruba,Niger-Congo,Defoid,Africa,0.75,Endangered
+ypk,Yup'ik (Central),Eskimo-Aleut,Eskimo,North America,0.1,Safe
+yqy,Yaqay,Marind,Marind Proper,Papunesia,0.55,Endangered
+yrc,Yuracare,Yuracare,Yuracare,South America,0.5,Vulnerable
+yrm,Yurimangí,Yurimangí,Yurimangí,South America,0.5,Vulnerable
+yrr,Yaruro,Yaruro,Yaruro,South America,0.5,Vulnerable
+yrt,Yuruti,Tucanoan,Tucanoan,South America,0.1,Safe
+ysi,Yupik (Sirenik),Eskimo-Aleut,Eskimo,Eurasia,0.25,Safe
+ysl,Yupik (St. Lawrence Island),Eskimo-Aleut,Eskimo,Eurasia,0.25,Safe
+yta,Yurt Tatar,Altaic,Turkic,Eurasia,0.25,Safe
+ytu,Yukaghir (Tundra),Yukaghir,Yukaghir,Eurasia,0.55,Endangered
+yuc,Yuchi,Yuchi,Yuchi,North America,0.55,Endangered
+yug,Yugh,Yeniseian,Yeniseian,Eurasia,0.65,Endangered
+yuk,Yukulta,Tangkic,Tangkic,Australia,0.4,Vulnerable
+yul,Yulu,Central Sudanic,Bongo-Bagirmi,Africa,0.5,Vulnerable
+yun,Yup'ik (Norton Sound),Eskimo-Aleut,Eskimo,North America,0.1,Safe
+yur,Yurok,Algic,Yurok,North America,0.65,Endangered
+yus,Yupik (Siberian),Eskimo-Aleut,Eskimo,Eurasia,0.4,Vulnerable
+yuw,Yuwaalaraay,Pama-Nyungan,Southeastern Pama-Nyungan,Australia,0.0,
+ywl,Yawelmani,Penutian,Yokuts,North America,0.5,Vulnerable
+ywr,Yawuru,Nyulnyulan,Nyulnyulan,Australia,0.1,Safe
+yyg,Yaygir,Pama-Nyungan,Southeastern Pama-Nyungan,Australia,0.1,Safe
+yyo,Yorta Yorta,Pama-Nyungan,Southeastern Pama-Nyungan,Australia,0.1,Safe
+yzv,Yazva,Uralic,Permic,Eurasia,0.65,Endangered
+zag,Beria,Saharan,Eastern Saharan,Africa,0.55,Endangered
+zai,Zapotec (Isthmus),Oto-Manguean,Zapotecan,North America,0.1,Safe
+zaj,Zapotec (Juárez),Oto-Manguean,Zapotecan,North America,0.1,Safe
+zam,Zapotec (Mixtepec),Oto-Manguean,Zapotecan,North America,0.1,Safe
+zan,Zande,Niger-Congo,Ubangi,Africa,0.25,Safe
+zap,Zapotec (Mitla),Oto-Manguean,Zapotecan,North America,0.1,Safe
+zaq,Zapotec (Quiegolani),Oto-Manguean,Zapotecan,North America,0.1,Safe
+zar,Zarma,Songhay,Songhay,Africa,0.65,Endangered
+zay,Zayse,Afro-Asiatic,North Omotic,Africa,0.15,Safe
+zaz,Zazaki,Indo-European,Iranian,Eurasia,0.15,Safe
+zch,Zoque (Chimalapa),Mixe-Zoque,Mixe-Zoque,North America,0.0,
+zen,Zenaga,Afro-Asiatic,Berber,Africa,0.25,Safe
+zfl,Zoque (Francisco León),Mixe-Zoque,Mixe-Zoque,North America,0.1,Safe
+zha,Zhang-Zhung,Sino-Tibetan,Bodic,Eurasia,0.15,Safe
+zhn,Zhuang (Northern),Tai-Kadai,Kam-Tai,Eurasia,0.15,Safe
+zim,Zimakani,Marind,Marind Proper,Papunesia,0.55,Endangered
+zno,Zulu (Northern),Niger-Congo,Bantoid,Africa,0.25,Safe
+zpi,Zapotec (Ixtlan),Oto-Manguean,Zapotecan,North America,0.1,Safe
+zpr,Zaparo,Zaparoan,Zaparoan,South America,0.4,Vulnerable
+zqc,Zoque (Copainalá),Mixe-Zoque,Mixe-Zoque,North America,0.1,Safe
+zqo,Zoque (Ostuacan),Mixe-Zoque,Mixe-Zoque,North America,0.1,Safe
+zqr,Zoque (Rayon),Mixe-Zoque,Mixe-Zoque,North America,0.1,Safe
+zqs,Popoluca (Sierra),Mixe-Zoque,Mixe-Zoque,North America,0.0,
+zso,Zulu (Southern),Niger-Congo,Bantoid,Africa,0.25,Safe
+zsq,Zapotec (San Lucas Quiaviní),Oto-Manguean,Zapotecan,North America,0.1,Safe
+zte,Zapotec (Texmelucan),Oto-Manguean,Zapotecan,North America,0.1,Safe
+zul,Zulu,Niger-Congo,Bantoid,Africa,0.3,Vulnerable
+zun,Zuni,Zuni,Zuni,North America,0.4,Vulnerable
+zya,Zapotec (Yatzachi),Oto-Manguean,Zapotecan,North America,0.1,Safe
+zzo,Zapotec (Zoogocho),Oto-Manguean,Zapotecan,North America,0.1,Safe

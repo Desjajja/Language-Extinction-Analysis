@@ -1,0 +1,50 @@
+Dataset
+Primary Dataset (sustainable_development_report_2023.csv)includes the following columns:
+
+Column Name	Description
+country_code	The country code of the respective country.
+country	The name of the country.
+region	The region to which the country belongs.
+overall_score	The overall sustainability (SDG index) score of the country.
+goal_1_score	The score for Goal 1: No Poverty.
+goal_2_score	The score for Goal 2: Zero Hunger.
+goal_3_score	The score for Goal 3: Good Health and Wellbeing.
+goal_4_score	The score for Goal 4: Quality Education.
+goal_5_score	The score for Goal 5: Gender Equality.
+goal_6_score	The score for Goal 6: Clean Water and Sanitation.
+goal_7_score	The score for Goal 7: Affordable and Clean Energy.
+goal_8_score	The score for Goal 8: Decent Work and Economic Growth.
+goal_9_score	The score for Goal 9: Industry, Innovation and Infrastructure.
+goal_10_score	The score for Goal 10: Reduced Inequalities.
+goal_11_score	The score for Goal 11: Sustainable Cities and Communities.
+goal_12_score	The score for Goal 12: Responsible Consumption and Production.
+goal_13_score	The score for Goal 13: Climate Action.
+goal_14_score	The score for Goal 14: Life Below Water.
+goal_15_score	The score for Goal 15: Life on Land.
+goal_16_score	The score for Goal 16: Peace, Justice and Strong Institutions
+goal_17_score	The score for Goal 17: Partnerships for the Goals.
+
+Supplementary Dataset (sdg_index_2000-2022.csv):
+
+Column Name	Description
+country_code	A unique identifier that links to the primary dataset.
+country	The name of the country.
+year	The year of the data entry.
+sdg_index_score	The overall SDG (Sustainable Development Goals) index score of the country.
+goal_1_score	The score for Goal 1: No Poverty.
+goal_2_score	The score for Goal 2: Zero Hunger.
+goal_3_score	The score for Goal 3: Good Health and Wellbeing.
+goal_4_score	The score for Goal 4: Quality Education.
+goal_5_score	The score for Goal 5: Gender Equality.
+goal_6_score	The score for Goal 6: Clean Water and Sanitation.
+goal_7_score	The score for Goal 7: Affordable and Clean Energy.
+goal_8_score	The score for Goal 8: Decent Work and Economic Growth.
+goal_9_score	The score for Goal 9: Industry, Innovation and Infrastructure.
+goal_10_score	The score for Goal 10: Reduced Inequalities.
+goal_11_score	The score for Goal 11: Sustainable Cities and Communities.
+goal_12_score	The score for Goal 12: Responsible Consumption and Production.
+goal_13_score	The score for Goal 13: Climate Action.
+goal_14_score	The score for Goal 14: Life Below Water.
+goal_15_score	The score for Goal 15: Life on Land.
+goal_16_score	The score for Goal 16: Peace, Justice and Strong Institutions.
+goal_17_score	The score for Goal 17: Partnerships for the Goals.
